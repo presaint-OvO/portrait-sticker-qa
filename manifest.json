@@ -142,5 +142,53 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0009_source.png",
     "sheet_sha256": "c8b18d3f334582e9ae0dbbf71df859800214ab3a87698b0bedc967cf85f6e921",
     "source_sha256": "3d3f9c1583ec950c84eaaa799c92494e2a973c8092cabed759adda6be623163a"
+  },
+  {
+    "id": "p0010",
+    "category": "Man",
+    "source_id": "v13_045263",
+    "author": "Robert de Bock",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm2.staticflickr.com/3191/2834796869_53efae051b_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/1962decb2c7d2771_ae9c5d87.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0010.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0010_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0010_source.png",
+    "sheet_sha256": "1c9db327495cad18754b2d7b559e4450827067135d11a3d9cd1d152a1a11ea47",
+    "source_sha256": "a27e87a3cca43209e5258be606517da7eaf70f8a7bcc243ebfee5b31574b7d7a"
+  },
+  {
+    "id": "p0011",
+    "category": "Girl",
+    "source_id": "v13_043922",
+    "author": "hairdresseronfire",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c5.staticflickr.com/3/2619/4120721792_1d289555dc_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/8a1589645b9cb1bc_26fa8686.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0011.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0011_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0011_source.png",
+    "sheet_sha256": "97b843f0f8eff8cb4b2133fb69e205ebc8edbbac8da87a5812aaa2ebafb0b138",
+    "source_sha256": "51c4cbb8fd435ec810b69ff6a3908a71120963dc1b3c92b7b4b58b83bd41e99d"
+  },
+  {
+    "id": "p0012",
+    "category": "Man",
+    "source_id": "v13_047030",
+    "author": "John Demke",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c1.staticflickr.com/4/3372/3326263479_3015ece94e_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/ceda1a23b3edc0d8_00a2da58.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0012.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0012_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0012_source.png",
+    "sheet_sha256": "adc54e11f7b713a5d1699568c3ec3c3652a133bd548ea39182bf5342b5293262",
+    "source_sha256": "bdcd5500b55ae536ce5b1878bfe5dcde181444b700d1e5044f1d41b205943a21"
   }
 ]
