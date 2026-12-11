@@ -50,6 +50,17 @@
               <div id="cells" role="group" aria-label="点击表情格选择标注项"></div>
             </div>
           </div>
+          <div class="judgment-bar">
+            <div class="selection" aria-live="polite">
+              <span class="micro">当前表情 <span id="number"></span></span>
+              <h2 id="emotion"></h2><span id="verdict"></span>
+            </div>
+            <div class="decisions" aria-label="判定当前表情">
+              <button data-verdict="pass"><kbd>1</kbd>通过<span>pass</span></button>
+              <button data-verdict="unsure"><kbd>2</kbd>待定<span>unsure</span></button>
+              <button data-verdict="failed"><kbd>3</kbd>失败<span>failed</span></button>
+            </div>
+          </div>
           <figcaption>
             <span id="credit"></span>
             <a id="full-png" target="_blank" rel="noopener" hidden>完整 PNG ↗</a>
@@ -65,13 +76,6 @@
             </div>
             <div class="sample-progress"><span id="sample-count"></span><progress id="sample-bar" max="15" value="0"></progress></div>
             <hr>
-            <div class="micro">当前表情 <span id="number"></span></div>
-            <div class="selection" aria-live="polite"><h2 id="emotion"></h2><span id="verdict"></span></div>
-            <div class="decisions" aria-label="判定当前表情">
-              <button data-verdict="pass"><kbd>1</kbd>通过<span>pass</span></button>
-              <button data-verdict="unsure"><kbd>2</kbd>待定<span>unsure</span></button>
-              <button data-verdict="failed"><kbd>3</kbd>失败<span>failed</span></button>
-            </div>
             <p class="guide">点击任一表情可查看或改判。按数字键判定后，绿点会移至下一项。</p>
             <button id="back" disabled>↶ 返回上次判定</button>
           </div>

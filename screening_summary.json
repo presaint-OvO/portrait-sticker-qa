@@ -1,0 +1,32 @@
+{
+  "accepted": 1000,
+  "target": 1000,
+  "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+  "eligible_files": 9989,
+  "by_category": {
+    "Boy": 276,
+    "Girl": 260,
+    "Man": 213,
+    "Woman": 251
+  },
+  "rejected_by_reason": {
+    "blurred_face": 13,
+    "chest_incomplete": 117,
+    "clipped_face": 16,
+    "face_mask_incomplete": 29,
+    "face_orientation": 206,
+    "insufficient_native_face_pixels": 31,
+    "low_face_confidence": 179,
+    "multiple_faces": 28,
+    "no_clear_face": 355,
+    "no_upper_body_pose": 51,
+    "pose_face_mismatch": 5,
+    "severely_underexposed_face": 2,
+    "shoulder_occluded": 37,
+    "shoulder_outside_mask": 269,
+    "subject_framing": 266,
+    "upper_body_geometry": 104
+  },
+  "unresolved_downloads": 0,
+  "stop_reason": "target_met"
+}
