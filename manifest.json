@@ -1390,5 +1390,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0087_source.png",
     "sheet_sha256": "3bfdb06384712e1542d5f3f2f6226f5223a40bc4716e7a57d629193976cf9304",
     "source_sha256": "2c1283395dec48e68c9b7875f83bcb55cd6388fe5117d2a0be56d6ae7bf819b9"
+  },
+  {
+    "id": "p0088",
+    "category": "Man",
+    "source_id": "v13_046173",
+    "author": "CPFL Cultura",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c6.staticflickr.com/4/3406/3488162801_b99a8a25d2_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/74908f701f879c4d_1f9d9669.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0088.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0088_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0088_source.png",
+    "sheet_sha256": "4c8fba25c26e336ed6968b8754f5db9c9e5cf2e967ea89f0aa26d3147c947cdc",
+    "source_sha256": "da07067301f7d0a83e3cb95be9dfa5a29429ed7ea09b4a14d75e5189608872c7"
   }
 ]
