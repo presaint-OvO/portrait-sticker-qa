@@ -1342,5 +1342,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0084_source.png",
     "sheet_sha256": "e18eae9bd8f7c5ffa9b3e2b9a77f545b9dac983a9a2ac297fa6757a45bbe2184",
     "source_sha256": "99a21d5403325592433c8b93f80f50dfd774b47bf17a8e89a37b4b3e40868961"
+  },
+  {
+    "id": "p0085",
+    "category": "Man",
+    "source_id": "v13_045966",
+    "author": "David Spender",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c7.staticflickr.com/3/2618/4028258129_1b9bcb9398_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/617ea46ca9521dfe_c3c29ac3.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0085.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0085_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0085_source.png",
+    "sheet_sha256": "4f322c4e7150f533b8f8e5676f60bbc38392347cee49372e4c4ffe5076356a94",
+    "source_sha256": "dd401e5783cfd99625ea002815a030f05ef6b95cc07b073bff1215365e5c7306"
   }
 ]
