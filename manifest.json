@@ -1374,5 +1374,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0086_source.png",
     "sheet_sha256": "6dbf357030b2fc36a6d856b938b08c64808de93cafb737a1c583ffea39d66ba6",
     "source_sha256": "725766a32ac75022b99e975ecfdf4580123ad81f624fe4ddae69adbd718423c6"
+  },
+  {
+    "id": "p0087",
+    "category": "Woman",
+    "source_id": "v13_049014",
+    "author": "Jessica Branstetter",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c7.staticflickr.com/6/5476/9149574272_d23043f7ac_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/97467550dbf861fe_f7cba241.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0087.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0087_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0087_source.png",
+    "sheet_sha256": "3bfdb06384712e1542d5f3f2f6226f5223a40bc4716e7a57d629193976cf9304",
+    "source_sha256": "2c1283395dec48e68c9b7875f83bcb55cd6388fe5117d2a0be56d6ae7bf819b9"
   }
 ]
