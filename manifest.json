@@ -94,5 +94,53 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0006_source.png",
     "sheet_sha256": "087e0f1e83c3800f6c29d4dddd63b17135734ab7f20af4be9d00e5a760c26fca",
     "source_sha256": "a33b352b90ef52f970be3f12c273534cf8627a4252a14ab584bfe2d1583e1479"
+  },
+  {
+    "id": "p0007",
+    "category": "Girl",
+    "source_id": "v13_042762",
+    "author": "Bin.Híp",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c4.staticflickr.com/9/8088/8531490324_0c2bfa1a91_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/1687cd3948fd092b_445f368a.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0007.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0007_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0007_source.png",
+    "sheet_sha256": "0639ad053ee6fd64b268fcd41d103d3dfc7dce5761860008b614175148ca1598",
+    "source_sha256": "765e4feb60fb7b51e9a3b41c9aac9a770dc12813913fb89afac6861879bee01a"
+  },
+  {
+    "id": "p0008",
+    "category": "Girl",
+    "source_id": "v13_043018",
+    "author": "Glenn Harper",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c1.staticflickr.com/1/27/49542925_1e0de9f4c4_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/2c7006ca579cc188_8fd923df.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0008.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0008_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0008_source.png",
+    "sheet_sha256": "a3a24662886955d6febe6e037dc62b99567ae7e022366017379387017d4b6b31",
+    "source_sha256": "ef6c9dfdeaf5b0b6b73fbc6102be28081f88d735840314d97dbbc6bfd031767d"
+  },
+  {
+    "id": "p0009",
+    "category": "Girl",
+    "source_id": "v13_042889",
+    "author": "Mitey Heroes",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c4.staticflickr.com/4/3354/4634890433_be7a6f0f78_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/200525122572882b_709b50c0.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0009.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0009_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0009_source.png",
+    "sheet_sha256": "c8b18d3f334582e9ae0dbbf71df859800214ab3a87698b0bedc967cf85f6e921",
+    "source_sha256": "3d3f9c1583ec950c84eaaa799c92494e2a973c8092cabed759adda6be623163a"
   }
 ]
