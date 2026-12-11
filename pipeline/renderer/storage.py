@@ -1,5 +1,6 @@
 import hashlib
 import json
+import logging
 import os
 from contextlib import contextmanager
 from datetime import datetime, timezone
@@ -23,6 +24,18 @@ def fingerprint(value):
 
 def read(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
+
+
+def checkpoint(path):
+    if path.is_file():
+        try:
+            value = read(path)
+            if not isinstance(value, dict):
+                raise ValueError("Expected a JSON object")
+            return value
+        except (ValueError, UnicodeError) as error:
+            logging.warning("Invalid checkpoint %s will be rebuilt: %s", path, error)
+    return {}
 
 
 def write(path, value):

@@ -296,6 +296,20 @@ def run(args):
         execute(args)
 
 
+def qualify(ident, row, data, screen, images, hashes, fingerprints):
+    m = row["metadata"]
+    require(data is not None and provenance(m), "missing_provenance")
+    require(row["sha256"] not in hashes and m["image_id"] not in images, "duplicate_source")
+    measure = screen.inspect(data,m)
+    ph,fh = (int(measure[k],16) for k in ("portrait_phash","face_phash"))
+    require(not any((ph^p).bit_count()<=6 and (fh^f).bit_count()<=9
+                    for p,f in fingerprints), "near_duplicate")
+    out = {k:row[k] for k in ("category","sha256","source_path")}
+    out.update({k:m[k] for k in ("author","original_url","license","image_id","segmentation_id")})
+    out.update(id=ident,revision=REV,source_id=m["sample_id"],screening=measure)
+    return out
+
+
 def execute(args):
     items = candidates()
     by_path = {r["source_path"]:r for r in items}
@@ -361,21 +375,12 @@ def execute(args):
                     failures.append(r)
                     logging.error("Download deferred: %s (%s)",path,type(exc).__name__)
                     continue
+                ident = f"p{len(screened)+1:04d}"
                 try:
-                    m = r["metadata"]
-                    require(data is not None, "missing_provenance")
-                    require(r["sha256"] not in hashes and m["image_id"] not in images, "duplicate_source")
-                    measure = screen.inspect(data,m)
-                    ph,fh = (int(measure[k],16) for k in ("portrait_phash","face_phash"))
-                    require(not any((ph^p).bit_count()<=6 and (fh^f).bit_count()<=9
-                                    for p,f in fingerprints), "near_duplicate")
+                    out = qualify(ident, r, data, screen, images, hashes, fingerprints)
                 except Unsuitable as e:
                     decision(path,"rejected",str(e))
                     continue
-                ident = f"p{len(screened)+1:04d}"
-                out = {k:r[k] for k in ("category","sha256","source_path")}
-                out.update({k:m[k] for k in ("author","original_url","license","image_id","segmentation_id")})
-                out.update(id=ident,revision=REV,source_id=m["sample_id"],screening=measure)
                 atomic(WORK/"inputs"/(ident+".png"),data)
                 put_json(WORK/"selected"/(ident+".json"),out)
                 register(out)

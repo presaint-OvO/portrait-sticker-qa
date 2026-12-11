@@ -105,6 +105,14 @@ def supervise():
                 remote_ready(cfg, rows)
                 save(WORK / "finished.json", {**progress, "commit": state["commit"], "pages": cfg["pages"]})
                 logging.info("Complete %s", progress)
+                if cfg.get("startup_link"):
+                    shortcut = Path(cfg["startup_link"])
+                    expected = Path(os.environ["APPDATA"]) / "Microsoft/Windows/Start Menu/Programs/Startup" / (cfg["task_name"] + ".lnk")
+                    if shortcut.resolve() == expected.resolve():
+                        shortcut.unlink(missing_ok=True)
+                elif cfg.get("task_name", "").startswith("PortraitStickerQA-"):
+                    subprocess.run(["schtasks", "/Delete", "/TN", cfg["task_name"], "/F"],
+                                   capture_output=True, creationflags=subprocess.CREATE_NO_WINDOW)
                 return
         except Exception:
             logging.exception("Supervisor check failed; retrying")

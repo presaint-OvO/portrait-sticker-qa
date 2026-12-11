@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import ImageFont
 
 from renderer import comfy, imaging
-from renderer.storage import WorkerBusy, fingerprint, lock, now, png, read, sha, valid, write
+from renderer.storage import WorkerBusy, checkpoint, fingerprint, lock, now, png, read, sha, valid, write
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -50,7 +50,7 @@ def draw_stage(comfy_path, folder, prefix, kind, reference, prompt, settings, re
     key = fingerprint([recipe_key, kind, ref_hash, prompt, settings])
     target = folder / (kind + ".png")
     if path.exists():
-        record = read(path)
+        record = checkpoint(path)
         if (record.get("fingerprint") == key and valid(target, record.get("output_sha256"))
                 and valid(evidence / "generation.json", record.get("generation_evidence_sha256"))
                 and valid(evidence / "cutout.json", record.get("cutout_evidence_sha256"))):
@@ -97,6 +97,8 @@ def remove_verified(path, digest, owned):
 def cleanup(comfy_path, folder, prefix, kinds):
     inputs = comfy_path / "input" / prefix
     outputs = comfy_path / "output" / prefix
+    if not (inputs.exists() or outputs.exists()):
+        return
     for kind in kinds:
         directory = folder / "evidence" / kind
         for stage in ("generation", "cutout"):
@@ -117,7 +119,8 @@ def cleanup(comfy_path, folder, prefix, kinds):
 
 def verified(folder, marker, source_hash, recipe_key, kinds):
     if not (marker.get("source_sha256") == source_hash and marker.get("recipe_fingerprint") == recipe_key
-            and set(marker.get("stage_fingerprints", {})) == set(kinds)):
+            and set(marker.get("stage_fingerprints", {})) == set(kinds)
+            and set(marker.get("stage_evidence_sha256", {})) == set(kinds)):
         return False
     sheet = folder / (folder.name + "_4x4.png")
     for kind in kinds:
@@ -125,14 +128,14 @@ def verified(folder, marker, source_hash, recipe_key, kinds):
         proof = directory / "tile.json"
         if not valid(proof, marker["stage_evidence_sha256"][kind]):
             return False
-        tile = read(proof)
-        if not (tile["fingerprint"] == marker["stage_fingerprints"][kind]
-                and valid(folder / (kind + ".png"), tile["output_sha256"])
-                and valid(directory / "generation.json", tile["generation_evidence_sha256"])
-                and valid(directory / "cutout.json", tile["cutout_evidence_sha256"])):
+        tile = checkpoint(proof)
+        if not (tile.get("fingerprint") == marker["stage_fingerprints"][kind]
+                and valid(folder / (kind + ".png"), tile.get("output_sha256"))
+                and valid(directory / "generation.json", tile.get("generation_evidence_sha256"))
+                and valid(directory / "cutout.json", tile.get("cutout_evidence_sha256"))):
             return False
-    return (valid(sheet, marker["sheet_sha256"]) and valid(folder / "input.png", marker["input_sha256"])
-            and valid(folder / "anchor_input.png", marker["anchor_input_sha256"]))
+    return (valid(sheet, marker.get("sheet_sha256")) and valid(folder / "input.png", marker.get("input_sha256"))
+            and valid(folder / "anchor_input.png", marker.get("anchor_input_sha256")))
 
 
 def generate(work, comfy_path, namespace, ident, config, font):
@@ -149,7 +152,7 @@ def generate(work, comfy_path, namespace, ident, config, font):
     emotions = read(ASSETS / "emotions.json")
     kinds = ["neutral", *emotions]
     if marker_path.exists():
-        if verified(folder, read(marker_path), source_hash, recipe_key, kinds):
+        if verified(folder, checkpoint(marker_path), source_hash, recipe_key, kinds):
             cleanup(comfy_path, folder, prefix, kinds)
             return
         marker_path.replace(folder / "invalidated.json")
@@ -202,6 +205,8 @@ def run(work, runtime, font_path):
         config = recipe(comfy_path / "models", font_path, comfy.server(comfy_path, work / "logs"))
         logging.info("Verified CUDA runtime %s and frozen assets", config["runtime"])
         font = ImageFont.truetype(str(font_path), 27)
+        kinds = ["neutral", *read(ASSETS / "emotions.json")]
+        recipe_key = fingerprint(config)
         done, retry = {}, {}
         last_wait_status = 0
         while True:
@@ -214,6 +219,7 @@ def run(work, runtime, font_path):
                 signature = (src.stat().st_size, src.stat().st_mtime_ns, info.stat().st_mtime_ns)
                 if done.get(ident) == signature:
                     continue
+                done.pop(ident, None)
                 try:
                     comfy.server(comfy_path, work / "logs")
                     write(state / "status.json", {"worker_pid": os.getpid(), "status": "processing",
@@ -228,6 +234,18 @@ def run(work, runtime, font_path):
             else:
                 sentinel = work / "selection_complete.json"
                 if sentinel.exists() and len(selected) == read(sentinel)["accepted"] and all(p.stem in done for p in selected):
+                    # Recheck durable artifacts from the first person through the last.
+                    # This also catches a file moved or edited during a multi-day run.
+                    for info in selected:
+                        folder = work / "completed" / info.stem
+                        source = work / "inputs" / (info.stem + ".png")
+                        source_hash = read(info)["sha256"]
+                        if not (valid(source, source_hash)
+                                and verified(folder, checkpoint(folder / "complete.json"), source_hash, recipe_key, kinds)):
+                            logging.error("%s failed final integrity check; queued for recovery", info.stem)
+                            done.pop(info.stem)
+                    if any(p.stem not in done for p in selected):
+                        continue
                     logging.info("All %s selected sheets verified", len(selected))
                     write(state / "finished.json", {"completed": len(selected), "finished_at": now()})
                     write(state / "status.json", {"worker_pid": os.getpid(), "status": "finished",

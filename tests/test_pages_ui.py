@@ -107,6 +107,9 @@ class BrowserTest(unittest.TestCase):
         for width, height in [(1280, 850), (375, 740)]:
             p.set_viewport_size(dict(width=width, height=height))
             sheet = p.locator("#sheet").bounding_box()
+            decisions = [button.bounding_box() for button in p.locator("[data-verdict]").all()]
+            self.assertTrue(all(button["y"] >= sheet["y"] + sheet["height"] for button in decisions))
+            self.assertTrue(all(abs(button["y"] - decisions[0]["y"]) <= 1 for button in decisions))
             ratio = sheet["width"] / 2082
             for i in (1, 6, 15):
                 x = sheet["x"] + (8 + (i % 4) * 518 + 250) * ratio

@@ -10,7 +10,7 @@ import urllib.request
 import uuid
 from pathlib import Path
 
-from .storage import now, png, read, valid, write
+from .storage import checkpoint, now, png, valid, write
 
 
 HTTP = urllib.request.build_opener(urllib.request.ProxyHandler({}))
@@ -81,7 +81,7 @@ def in_queue(job_id):
 
 def execute(comfy, graph, key, path, node, mode):
     prefix = graph[node]["inputs"]["filename_prefix"]
-    previous = read(path) if path.exists() else {}
+    previous = checkpoint(path)
     recover = previous.get("fingerprint") == key and previous.get("graph") == graph
     if recover and previous.get("status") == "success":
         result = output_path(comfy, previous)

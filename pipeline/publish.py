@@ -11,6 +11,7 @@ import time
 from pathlib import Path
 
 import requests
+from filelock import FileLock, Timeout
 from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -78,6 +79,10 @@ class Releases:
 
     def upload(self, tag, name, path, sha):
         upload_url, assets = self.release(tag)
+        if name in assets and assets[name]["state"] == "starter" and assets[name]["size"] == 0:
+            # GitHub can leave an empty placeholder after an interrupted binary upload.
+            self.session.delete(assets[name]["url"], timeout=40).raise_for_status()
+            del assets[name]
         if name not in assets:
             with path.open("rb") as f:
                 r = self.session.post(upload_url, params={"name": name}, data=f,
@@ -147,6 +152,15 @@ def publish(repo):
     # Page build may emit shared static datasets or assets at the root.
     public.extend(p.name for p in ROOT.glob("*.js"))
     public.extend(p.name for p in ROOT.glob("*.css"))
+    selection = WORK / "selection_complete.json"
+    if selection.exists():
+        stats = read(selection)
+        records = [read(f) for f in sorted((WORK / "selected").glob("p*.json"))]
+        if len(records) != stats["accepted"]:
+            raise ValueError("Selection manifest is incomplete")
+        write_json(ROOT / "selected.json", records)
+        write_json(ROOT / "screening_summary.json", stats)
+        public += ["selected.json", "screening_summary.json"]
     run("git", "add", "--", *public)
     if run("git", "diff", "--cached", "--name-only"):
         run("git", "commit", "-m", f"Publish annotation pages and {len(rows)} verified sheets")
@@ -166,7 +180,10 @@ if __name__ == "__main__":
     parser.add_argument("--repo", default=DEFAULT_REPO)
     args = parser.parse_args()
     try:
-        publish(args.repo)
+        with FileLock(WORK / "publish.lock", timeout=0):
+            publish(args.repo)
+    except Timeout:
+        print("Another publisher is active.", flush=True)
     except subprocess.CalledProcessError as exc:
         print(exc.stderr, flush=True)
         raise
