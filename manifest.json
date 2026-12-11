@@ -958,5 +958,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0060_source.png",
     "sheet_sha256": "4a85afdc7f584a5c2d1c975ee86d12449647946685c32487ae2f6a37393e97fd",
     "source_sha256": "6f8287a57c6d24c56e274395cbb8d6197543f30c4a23e757186b301bafa4700e"
+  },
+  {
+    "id": "p0061",
+    "category": "Boy",
+    "source_id": "v13_040584",
+    "author": "Leonid Mamchenkov",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c5.staticflickr.com/1/48/134631569_d56b0ba0ce_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/38d1ff538166db6c_7f44dac4.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0061.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0061_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0061_source.png",
+    "sheet_sha256": "cdaf3701ad944f19a6637d55c7ce13bad04fe63df3d4573d8a18821204f0695b",
+    "source_sha256": "20f340cb6d84874323fd982fddf4522ea60199aba7fbc37edc1587ac96e074f5"
   }
 ]
