@@ -170,7 +170,7 @@ def publish(repo):
         run("git", "commit", "-m", f"Publish annotation pages and {len(rows)} verified sheets")
     run("git", "push", "origin", "HEAD:main")
     local_head = run("git", "rev-parse", "HEAD")
-    online = requests.get(f"https://api.github.com/repos/{repo}/git/ref/heads/main", timeout=30)
+    online = releases.session.get(f"{releases.url}/git/ref/heads/main", timeout=30)
     online.raise_for_status()
     if online.json()["object"]["sha"] != local_head:
         raise RuntimeError("GitHub main has not confirmed the publication commit")
