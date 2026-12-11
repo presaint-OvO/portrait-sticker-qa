@@ -1326,5 +1326,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0083_source.png",
     "sheet_sha256": "a53b8e28cf0842c76c0e5a847711f3980808b0d4fd56477afc180d6776531675",
     "source_sha256": "676f89ce06b6651b60372d18cd8a81ef6cd7400e9469446785bde84f20b75a73"
+  },
+  {
+    "id": "p0084",
+    "category": "Girl",
+    "source_id": "v13_043817",
+    "author": "herman yahaya",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm1.staticflickr.com/8081/8319029144_a9e64b52d2_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/810bbfb5a0402410_7acaa96f.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0084.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0084_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0084_source.png",
+    "sheet_sha256": "e18eae9bd8f7c5ffa9b3e2b9a77f545b9dac983a9a2ac297fa6757a45bbe2184",
+    "source_sha256": "99a21d5403325592433c8b93f80f50dfd774b47bf17a8e89a37b4b3e40868961"
   }
 ]
