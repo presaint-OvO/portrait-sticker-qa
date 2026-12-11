@@ -113,7 +113,11 @@ def prepare_row(info, releases):
     with Image.open(sheet) as im:
         if im.size != (2082, 2282):
             raise ValueError("Unexpected sheet size for " + sample)
-        im.save(preview.with_suffix(".tmp"), format="WEBP", quality=84, method=5)
+        temp = preview.with_suffix(".tmp")
+        im.save(temp, format="WEBP", quality=84, method=5)
+        if temp.stat().st_size > 700_000:
+            # Keep the static site within the Pages size budget. The release keeps the full PNG.
+            im.resize((1041, 1141), Image.Resampling.LANCZOS).save(temp, format="WEBP", quality=84, method=5)
     preview.with_suffix(".tmp").replace(preview)
     task = (int(sample[1:]) - 1) // 100 + 1
     tag = f"sheets-{task:02d}"

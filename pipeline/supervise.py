@@ -85,7 +85,8 @@ def supervise():
             state = read(WORK / "publication.json") if (WORK / "publication.json").exists() else {}
             published = state.get("published", 0)
             finished = all(marker.exists() for marker, _, _ in workers.values())
-            if ready > published and (published == 0 or finished or ready-published >= 8 or time.time()-state.get("updated_epoch",0) >= 1200):
+            batch_size = 3 if published < 10 else 8
+            if ready > published and (published == 0 or finished or ready-published >= batch_size or time.time()-state.get("updated_epoch",0) >= 1200):
                 if time.monotonic() - last_publish_error > 60:
                     with (LOGS / "publication.log").open("ab") as log:
                         result = subprocess.run([sys.executable, "-u", "pipeline/publish.py", "--repo", cfg["repo"]],
