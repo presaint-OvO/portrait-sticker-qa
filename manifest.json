@@ -718,5 +718,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0045_source.png",
     "sheet_sha256": "7bdec6a317d651077dd1d6b3865f8a8eec108151fa1ab3c23c43e7b6f749a71c",
     "source_sha256": "5f6484dbd731524c1154cc8f4675b811107235fdf11783a71115ed0ffe81576a"
+  },
+  {
+    "id": "p0046",
+    "category": "Boy",
+    "source_id": "v13_041020",
+    "author": "Waifer X",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm3.staticflickr.com/7395/10163552666_a1f53fe828_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/66f5cf5492f849a2_4b80ad98.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0046.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0046_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0046_source.png",
+    "sheet_sha256": "6de03718c5df17ce8d943d9fd1879b02ddbe1cae0fc83521b8f4db0a5b719d40",
+    "source_sha256": "4bc970446361509fa9549ca8345e90cf85c48450db7e66ab5da2b3b998fc1833"
   }
 ]
