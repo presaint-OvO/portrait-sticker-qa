@@ -1406,5 +1406,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0088_source.png",
     "sheet_sha256": "4c8fba25c26e336ed6968b8754f5db9c9e5cf2e967ea89f0aa26d3147c947cdc",
     "source_sha256": "da07067301f7d0a83e3cb95be9dfa5a29429ed7ea09b4a14d75e5189608872c7"
+  },
+  {
+    "id": "p0089",
+    "category": "Woman",
+    "source_id": "v13_047722",
+    "author": "nathanmac87",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm4.staticflickr.com/5487/14336256076_189549353c_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/19b2fffd0b849ab3_355e4a69.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0089.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0089_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0089_source.png",
+    "sheet_sha256": "4b93522b48b8aebda415d5d8b34392642a0f7e8836bcc071d3729b0f7ca8ed8e",
+    "source_sha256": "ee92aab82042ddf816b32eb56c5b1cee929af9ebf5289085330ef93d622bcae8"
   }
 ]
