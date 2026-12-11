@@ -1,0 +1,172 @@
+"""Publish verified sheets, per-photo credits and progressively available static QA pages."""
+import argparse
+import csv
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import time
+from pathlib import Path
+
+import requests
+from PIL import Image
+
+ROOT = Path(__file__).resolve().parents[1]
+WORK = ROOT / ".work"
+DEFAULT_REPO = "presaint-OvO/portrait-sticker-qa"
+FIELDS = ["id", "task", "category", "source_id", "author", "license", "original_url",
+          "source_path", "revision", "source_sha256", "sheet", "sheet_png", "input_png", "sheet_sha256"]
+
+
+def run(*args):
+    env = dict(os.environ, GIT_TERMINAL_PROMPT="0", GH_PROMPT_DISABLED="1")
+    return subprocess.run(args, cwd=ROOT, env=env, check=True, capture_output=True,
+                          timeout=200, text=True, encoding="utf-8", errors="replace").stdout.strip()
+
+
+def read(path):
+    return json.loads(path.read_text("utf-8-sig"))
+
+
+def write_json(path, value):
+    tmp = path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(value, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    tmp.replace(path)
+
+
+def digest(path):
+    with path.open("rb") as f:
+        return hashlib.file_digest(f, "sha256").hexdigest()
+
+
+class Releases:
+    def __init__(self, repo):
+        gh = shutil.which("gh") or str(Path(os.environ.get("ProgramFiles", "")) / "GitHub CLI/gh.exe")
+        self.session = requests.Session()
+        token = os.environ.get("GH_TOKEN") or run(gh, "auth", "token")
+        self.session.headers.update({"Authorization": "Bearer " + token, "User-Agent": "portrait-sticker-qa"})
+        self.repo = repo
+        self.url = "https://api.github.com/repos/" + repo
+        self.tags = {}
+
+    def release(self, tag):
+        if tag in self.tags:
+            return self.tags[tag]
+        r = self.session.get(f"{self.url}/releases/tags/{tag}", timeout=40)
+        if r.status_code == 404:
+            r = self.session.post(f"{self.url}/releases", json={
+                "tag_name": tag, "target_commitish": "main", "name": "人物表情包 · " + tag,
+                "make_latest": "false",
+                "body": "同编号的 source PNG 为输入照片，4x4 PNG 为完整成品。每张照片的作者、原始链接、许可和两份文件的 SHA-256 均在 main 分支的 manifest.csv 中。图片含上游分割处理，表情由 FLUX.2 Klein 9B 生成。"
+            }, timeout=60)
+        r.raise_for_status()
+        release = r.json()
+        assets = {}
+        page = 1
+        while True:
+            result = self.session.get(release["assets_url"], params={"per_page": 100, "page": page}, timeout=40)
+            result.raise_for_status()
+            part = result.json()
+            assets.update({a["name"]: a for a in part})
+            if len(part) < 100:
+                break
+            page += 1
+        self.tags[tag] = release["upload_url"].split("{")[0], assets
+        return self.tags[tag]
+
+    def upload(self, tag, name, path, sha):
+        upload_url, assets = self.release(tag)
+        if name not in assets:
+            with path.open("rb") as f:
+                r = self.session.post(upload_url, params={"name": name}, data=f,
+                                      headers={"Content-Type": "image/png"}, timeout=(20, 160))
+            r.raise_for_status()
+            assets[name] = r.json()
+        a = assets[name]
+        if a.get("digest") != "sha256:" + sha or a["size"] != path.stat().st_size or a["state"] != "uploaded":
+            raise ValueError("Remote asset verification failed for " + name)
+        return a["browser_download_url"]
+
+
+def prepare_row(info, releases):
+    sample = info["id"]
+    if not re.fullmatch(r"p\d{4}", sample) or not 1 <= int(sample[1:]) <= 1000:
+        raise ValueError("Invalid sample id")
+    src = read(WORK / "selected" / (sample + ".json"))
+    original = WORK / "inputs" / (sample + ".png")
+    sheet = WORK / "completed" / sample / (sample + "_4x4.png")
+    if src["id"] != sample or not src["author"] or not src["original_url"].startswith(("http://", "https://")):
+        raise ValueError("Incomplete photo attribution for " + sample)
+    if not re.fullmatch(r"https?://creativecommons\.org/licenses/by/2\.0/?", src["license"]):
+        raise ValueError("Review source license for " + sample)
+    if digest(original) != info["source_sha256"] or info["source_sha256"] != src["sha256"] or digest(sheet) != info["sheet_sha256"]:
+        raise ValueError("Local image verification failed for " + sample)
+    preview = ROOT / "sheets" / (sample + ".webp")
+    preview.parent.mkdir(exist_ok=True)
+    with Image.open(sheet) as im:
+        if im.size != (2082, 2282):
+            raise ValueError("Unexpected sheet size for " + sample)
+        im.save(preview.with_suffix(".tmp"), format="WEBP", quality=84, method=5)
+    preview.with_suffix(".tmp").replace(preview)
+    task = (int(sample[1:]) - 1) // 100 + 1
+    tag = f"sheets-{task:02d}"
+    sheet_url = releases.upload(tag, sheet.name, sheet, info["sheet_sha256"])
+    source_url = releases.upload(tag, sample + "_source.png", original, info["source_sha256"])
+    return {**{k: src[k] for k in ["id", "category", "source_id", "author", "license", "original_url", "source_path", "revision"]},
+            "task": f"task{task:02d}", "sheet": preview.relative_to(ROOT).as_posix(),
+            "sheet_png": sheet_url, "input_png": source_url, "sheet_sha256": info["sheet_sha256"],
+            "source_sha256": info["source_sha256"]}
+
+
+def publish(repo):
+    from build_pages import build_pages
+    manifest = ROOT / "manifest.json"
+    rows = read(manifest) if manifest.exists() else []
+    by_id = {r["id"]: r for r in rows}
+    releases = Releases(repo)
+    ready = sorted((WORK / "completed").glob("*/complete.json"))
+    for marker in ready:
+        info = read(marker)
+        if info["id"] not in by_id:
+            by_id[info["id"]] = prepare_row(info, releases)
+    rows = sorted(by_id.values(), key=lambda r: r["id"])
+    build_pages(ROOT, rows)
+    write_json(manifest, rows)
+    csv_path = ROOT / "manifest.csv"
+    with csv_path.with_suffix(".tmp").open("w", encoding="utf-8-sig", newline="") as f:
+        writer = csv.DictWriter(f, FIELDS, extrasaction="ignore")
+        writer.writeheader()
+        writer.writerows(rows)
+    csv_path.with_suffix(".tmp").replace(csv_path)
+    public = ["manifest.json", "manifest.csv", "index.html", "web"]
+    if (ROOT / "sheets").is_dir():
+        public.append("sheets")
+    public.extend(sorted(p.name for p in ROOT.glob("task[0-9][0-9]") if p.is_dir()))
+    # Page build may emit shared static datasets or assets at the root.
+    public.extend(p.name for p in ROOT.glob("*.js"))
+    public.extend(p.name for p in ROOT.glob("*.css"))
+    run("git", "add", "--", *public)
+    if run("git", "diff", "--cached", "--name-only"):
+        run("git", "commit", "-m", f"Publish annotation pages and {len(rows)} verified sheets")
+    run("git", "push", "origin", "HEAD:main")
+    local_head = run("git", "rev-parse", "HEAD")
+    online = requests.get(f"https://api.github.com/repos/{repo}/git/ref/heads/main", timeout=30)
+    online.raise_for_status()
+    if online.json()["object"]["sha"] != local_head:
+        raise RuntimeError("GitHub main has not confirmed the publication commit")
+    state = {"published": len(rows), "commit": local_head, "updated_epoch": int(time.time())}
+    write_json(WORK / "publication.json", state)
+    print(json.dumps(state), flush=True)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--repo", default=DEFAULT_REPO)
+    args = parser.parse_args()
+    try:
+        publish(args.repo)
+    except subprocess.CalledProcessError as exc:
+        print(exc.stderr, flush=True)
+        raise
