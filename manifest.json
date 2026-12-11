@@ -1,0 +1,18 @@
+[
+  {
+    "id": "p0001",
+    "category": "Boy",
+    "source_id": "v13_040251",
+    "author": "Jessica Merz",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c4.staticflickr.com/1/116/300242661_d7f0d186e8_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/17931791585e43bb_bd2c96dd.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "sheets/p0001.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0001_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-01/p0001_source.png",
+    "sheet_sha256": "90ee8f50300b374a2c31b04e187eabedffd1d59085ba576e540e818e490444c0",
+    "source_sha256": "19137e2d5601d8424cd32f4d860695f1511069cb708d092ad36d605229aba3bf"
+  }
+]
