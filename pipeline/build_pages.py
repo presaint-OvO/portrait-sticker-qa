@@ -41,6 +41,7 @@ def build_pages(root: Path, rows: list[dict]):
         if not sample["sheet"]:
             raise ValueError(f"{key} 缺少图片路径")
         sample["sheet_png"] = str(row.get("sheet_png") or "")
+        sample["sheet_sha256"] = str(row.get("sheet_sha256") or "")
         sample["task"] = (int(key[1:]) - 1) // 100 + 1
         samples.append(sample)
 
@@ -55,10 +56,10 @@ def build_pages(root: Path, rows: list[dict]):
         if task:
             stream = io.StringIO(newline="")
             writer = csv.writer(stream)
-            writer.writerow(("id", "emotion", "label", "verdict"))
+            writer.writerow(("id", "emotion", "label", "verdict", "sheet_sha256"))
             for sample in samples:
                 if sample["task"] == task:
-                    writer.writerows((sample["id"], code, label, "") for code, label in EMOTIONS.items())
+                    writer.writerows((sample["id"], code, label, "", sample["sheet_sha256"]) for code, label in EMOTIONS.items())
             _write(folder / "manifest.csv", stream.getvalue().encode("utf-8-sig"))
     payload = json.dumps(catalog, ensure_ascii=False, separators=(",", ":"))
     _write(root / "catalog.js", ("window.PORTRAIT_QA = " + payload + ";\n").encode())

@@ -12,7 +12,9 @@ Start-Process -FilePath $pythonPath -WorkingDirectory (Get-Location).Path -Windo
 
 筛选端按顺序写入 .work/inputs/pNNNN.png 和 .work/selected/pNNNN.json。元数据中的 sha256 应与输入 PNG 完全一致。筛选结束后，.work/selection_complete.json 中的 accepted 表示实际入选人数。每个运行环境有一个由操作系统持有的排他文件锁。重复启动会直接退出。
 
-生成端复用新照片模式的自动面部裁剪，将中性提示词模板中的 person 留空。原版单参考 9B 图先生成中性锚点，随后以这一张已经抠图、加影的锚点分别生成十五种表情。每项记录两次实际 GPU 作业的工作流、prompt_id、服务端事件、PNG 哈希及上游引用。原始锚点模板的 SHA-256 为 313a602dfa1bbda6e681ec669f86f757a644338969748d5c10e45e1ca33921f6。
+生成端将原图自动裁为头肩参考，以第二张固定参考图提供 Q 版构图。19:20 的锚点模板保存在 `assets/neutral_prompt.txt`，SHA-256 为 `8c62234bcfa66aeba60c3f9142f22a4c7024f64666a8d155d1f3f465d2447524`。模板的人物描述来自与原图哈希匹配的外观记录。每种表情读取同一张已经抠图、加影的锚点。每项记录实际工作流、prompt_id、服务端事件、PNG 哈希及上游引用。
+
+已发布的外观描述随仓库保存。补充新照片时，`pipeline/describe_people.py` 在本机 CPU 上运行，照片由本地模型读取。它先使用人工核对过的描述，再对缺少记录的原图生成描述。外观模型权重约 4.3 GB，锁定的模型版本和 SHA-256 在脚本内。监督程序会同时照看描述、生成和发布。[外观描述模型](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct)
 
 ## 进度与证据
 

@@ -108,8 +108,22 @@ def prepare_row(info, releases):
         raise ValueError("Review source license for " + sample)
     if digest(original) != info["source_sha256"] or info["source_sha256"] != src["sha256"] or digest(sheet) != info["sheet_sha256"]:
         raise ValueError("Local image verification failed for " + sample)
-    preview = ROOT / "sheets" / (sample + ".webp")
-    preview.parent.mkdir(exist_ok=True)
+    if info["recipe"]["version"] != 2 or not info["appearance"]["description"].strip():
+        raise ValueError("Missing 19:20 recipe or appearance record for " + sample)
+    task = (int(sample[1:]) - 1) // 100 + 1
+    group = ROOT / f"task{task:02d}"
+    local_png = group / "png" / sheet.name
+    local_png.parent.mkdir(parents=True, exist_ok=True)
+    if not local_png.is_file() or digest(local_png) != info["sheet_sha256"]:
+        temp_link = local_png.with_suffix(".part")
+        temp_link.unlink(missing_ok=True)
+        try:
+            os.link(sheet, temp_link)
+        except OSError:
+            shutil.copyfile(sheet, temp_link)
+        temp_link.replace(local_png)
+    preview = group / "sheets" / (sample + ".webp")
+    preview.parent.mkdir(exist_ok=True, parents=True)
     with Image.open(sheet) as im:
         if im.size != (2082, 2282):
             raise ValueError("Unexpected sheet size for " + sample)
@@ -119,8 +133,7 @@ def prepare_row(info, releases):
             # Keep the static site within the Pages size budget. The release keeps the full PNG.
             im.resize((1041, 1141), Image.Resampling.LANCZOS).save(temp, format="WEBP", quality=84, method=5)
     preview.with_suffix(".tmp").replace(preview)
-    task = (int(sample[1:]) - 1) // 100 + 1
-    tag = f"sheets-{task:02d}"
+    tag = f"sheets-v2-{task:02d}"
     sheet_url = releases.upload(tag, sheet.name, sheet, info["sheet_sha256"])
     source_url = releases.upload(tag, sample + "_source.png", original, info["source_sha256"])
     return {**{k: src[k] for k in ["id", "category", "source_id", "author", "license", "original_url", "source_path", "revision"]},
@@ -138,7 +151,7 @@ def publish(repo):
     ready = sorted((WORK / "completed").glob("*/complete.json"))
     for marker in ready:
         info = read(marker)
-        if info["id"] not in by_id:
+        if by_id.get(info["id"], {}).get("sheet_sha256") != info["sheet_sha256"]:
             by_id[info["id"]] = prepare_row(info, releases)
     rows = sorted(by_id.values(), key=lambda r: r["id"])
     build_pages(ROOT, rows)
@@ -150,6 +163,8 @@ def publish(repo):
         writer.writerows(rows)
     csv_path.with_suffix(".tmp").replace(csv_path)
     public = ["manifest.json", "manifest.csv", "index.html", "web"]
+    if any((ROOT / "appearances").glob("*.json")):
+        public.append("appearances/*.json")
     if (ROOT / "sheets").is_dir():
         public.append("sheets")
     public.extend(sorted(p.name for p in ROOT.glob("task[0-9][0-9]") if p.is_dir()))

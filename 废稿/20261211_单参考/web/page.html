@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN" data-root="@@ROOT@@" data-task="@@TASK@@">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>人像贴纸 · 表情标注</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="@@ROOT@@web/style.css">
+  <script defer src="@@ROOT@@catalog.js"></script>
+  <script defer src="@@ROOT@@web/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="bar-inner">
+      <a class="brand" href="@@ROOT@@index.html" aria-label="人像贴纸任务总览">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>人像贴纸
+      </a>
+      <span class="section-name">表情标注</span>
+      <span id="storage" class="storage">浏览器本地保存</span>
+    </div>
+  </header>
+  <noscript>请启用 JavaScript 以进行逐格标注。</noscript>
+  <main>
+    <section id="home" hidden>
+      <div class="intro">
+        <h1>标注任务</h1>
+        <p>对照左上角原图，逐格判断表情、人物一致性和画面质量。</p>
+      </div>
+      <section class="summary" aria-label="数据集进度">
+        <div><span>已发布人像</span><strong id="published"></strong></div>
+        <div><span>已判定表情</span><strong id="total"></strong></div>
+        <div class="progress-metric"><span>本地标注进度</span><progress id="all-progress" max="100" value="0"></progress></div>
+      </section>
+      <h2 class="list-title">任务分组</h2>
+      <div id="tasks"></div>
+    </section>
+    <section id="work" hidden>
+      <div class="work-heading">
+        <a id="overview" href="@@ROOT@@index.html">← 任务总览</a>
+        <h1 id="task-name"></h1>
+        <span class="count" id="task-progress"></span>
+      </div>
+      <p id="empty" hidden>本组尚未发布人像。已发布的样本可以在任务总览中查看。</p>
+      <div class="work-grid" id="review">
+        <figure>
+          <div class="canvas">
+            <div class="sheet-frame">
+              <img id="sheet" width="2082" height="2282" alt="">
+              <div id="cells" role="group" aria-label="点击表情格选择标注项"></div>
+            </div>
+          </div>
+          <div class="judgment-bar">
+            <div class="selection" aria-live="polite">
+              <span class="micro">当前表情 <span id="number"></span></span>
+              <h2 id="emotion"></h2><span id="verdict"></span>
+            </div>
+            <div class="decisions" aria-label="判定当前表情">
+              <button data-verdict="pass"><kbd>1</kbd>通过<span>pass</span></button>
+              <button data-verdict="unsure"><kbd>2</kbd>待定<span>unsure</span></button>
+              <button data-verdict="failed"><kbd>3</kbd>失败<span>failed</span></button>
+            </div>
+          </div>
+          <figcaption>
+            <span id="credit"></span>
+            <a id="full-png" target="_blank" rel="noopener" hidden>完整 PNG ↗</a>
+          </figcaption>
+        </figure>
+        <aside>
+          <div class="panel">
+            <label for="sample">当前人像</label>
+            <div class="navigator">
+              <select id="sample"></select>
+              <button id="previous" aria-label="上一张">←</button>
+              <button id="next" aria-label="下一张">→</button>
+            </div>
+            <div class="sample-progress"><span id="sample-count"></span><progress id="sample-bar" max="15" value="0"></progress></div>
+            <hr>
+            <p class="guide">点击任一表情可查看或改判。按数字键判定后，绿点会移至下一项。</p>
+            <button id="back" disabled>↶ 返回上次判定</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+    <footer>
+      <div class="file-actions">
+        <label id="import-task-label" class="file-button" hidden>导入本组 CSV<input id="import-task" type="file" accept=".csv,text/csv"></label>
+        <label class="file-button">导入全部 CSV<input id="import" type="file" accept=".csv,text/csv"></label>
+        <button id="export-task" hidden>导出本组 CSV</button>
+        <button id="export-all">导出全部 CSV</button>
+      </div>
+      <span id="notice" role="status" aria-live="polite"></span>
+    </footer>
+  </main>
+</body>
+</html>

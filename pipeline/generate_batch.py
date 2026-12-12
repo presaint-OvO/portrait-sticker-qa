@@ -1,4 +1,4 @@
-"""Generate the selected portrait sheets using the original single-photo 9B workflow."""
+"""Generate sheets with the approved 19:20 two-reference anchor and a per-photo description."""
 
 import argparse
 import logging
@@ -9,7 +9,7 @@ import time
 import uuid
 from pathlib import Path
 
-from PIL import ImageFont
+from PIL import Image, ImageFont, ImageOps
 
 from renderer import comfy, imaging
 from renderer.storage import WorkerBusy, checkpoint, fingerprint, lock, now, png, read, sha, valid, write
@@ -17,20 +17,20 @@ from renderer.storage import WorkerBusy, checkpoint, fingerprint, lock, now, png
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = imaging.ASSETS
-ANCHOR_DIGEST = "313a602dfa1bbda6e681ec669f86f757a644338969748d5c10e45e1ca33921f6"
+ANCHOR_DIGEST = "8c62234bcfa66aeba60c3f9142f22a4c7024f64666a8d155d1f3f465d2447524"
 ID = re.compile(r"p[0-9]{4,}")
 
 
 def recipe(model_root, font_path, runtime):
     assets = {p.relative_to(ASSETS).as_posix(): sha(p) for p in sorted(ASSETS.rglob("*"))
-              if p.is_file() and p.suffix in {".txt", ".json", ".onnx"}}
-    if assets["photo_anchor_prompt.txt"] != ANCHOR_DIGEST:
-        raise ValueError("The original anchor prompt checksum does not match")
+              if p.is_file() and p.suffix in {".txt", ".json", ".onnx", ".png"}}
+    if assets["neutral_prompt.txt"] != ANCHOR_DIGEST or assets["style_reference.png"] != "fbb4127177c0bd89a73066d295c105931b89b79d891c7046964b893e366f1624":
+        raise ValueError("The approved 19:20 anchor assets do not match")
     for model in read(ASSETS / "models.lock.json"):
         file = model_root / model["destination"]
         if file.stat().st_size != model["size"] or sha(file) != model["sha256"]:
             raise ValueError(f"Model checksum mismatch: {model['destination']}")
-    return {"version": 1, "assets": assets, "font_sha256": sha(font_path),
+    return {"version": 2, "assets": assets, "font_sha256": sha(font_path),
             "imaging_sha256": sha(Path(imaging.__file__)), "runtime": runtime}
 
 
@@ -58,7 +58,13 @@ def draw_stage(comfy_path, folder, prefix, kind, reference, prompt, settings, re
     logging.info("%s %s started", folder.name, kind)
     ref_file = comfy_path / "input" / prefix / reference.name
     stage_copy(reference, ref_file)
-    graph = read(ASSETS / "workflows/expression.json")
+    workflow = "neutral" if kind == "neutral" else "expression"
+    graph = read(ASSETS / "workflows" / (workflow + ".json"))
+    if kind == "neutral":
+        with Image.open(ASSETS / "style_reference.png") as guide:
+            style = ImageOps.pad(guide.convert("RGB"), (768, 768), method=Image.Resampling.LANCZOS, color="white")
+            style.save(ref_file.with_name("style.png"))
+        graph["21"]["inputs"]["image"] = f"{prefix}/style.png"
     graph["1"]["inputs"]["image"] = f"{prefix}/{reference.name}"
     graph["5"]["inputs"]["text"] = prompt
     graph["17"]["inputs"]["filename_prefix"] = f"{prefix}/{kind}/generated"
@@ -112,6 +118,7 @@ def cleanup(comfy_path, folder, prefix, kinds):
             subfolder.rmdir()
     for name in ("anchor_input.png", "neutral.png"):
         remove_verified(inputs / name, sha(folder / name), inputs)
+    (inputs / "style.png").unlink(missing_ok=True)
     for subfolder in (inputs, outputs):
         if subfolder.exists() and not any(subfolder.iterdir()):
             subfolder.rmdir()
@@ -138,13 +145,15 @@ def verified(folder, marker, source_hash, recipe_key, kinds):
             and valid(folder / "anchor_input.png", marker.get("anchor_input_sha256")))
 
 
-def generate(work, comfy_path, namespace, ident, config, font):
+def generate(work, comfy_path, namespace, ident, config, font, appearance):
     source = work / "inputs" / (ident + ".png")
     metadata = read(work / "selected" / (ident + ".json"))
     source_hash = sha(source)
     if source_hash != metadata["sha256"]:
         raise ValueError(f"{ident}: selected source SHA-256 mismatch")
-    recipe_key = fingerprint(config)
+    if appearance["source_sha256"] != source_hash or not appearance["description"].strip():
+        raise ValueError(f"{ident}: invalid appearance record")
+    recipe_key = fingerprint([config, appearance])
     folder = work / "completed" / ident
     folder.mkdir(parents=True, exist_ok=True)
     prefix = f"psqa/{namespace}/{ident}"
@@ -156,7 +165,6 @@ def generate(work, comfy_path, namespace, ident, config, font):
             cleanup(comfy_path, folder, prefix, kinds)
             return
         marker_path.replace(folder / "invalidated.json")
-    # Match the CLI defaults: no explicit crop, no extra description, no historic style input.
     photo, reference, framing = imaging.prepare_photo(source, None, None)
     for image, name in ((photo, "input"), (reference, "anchor_input")):
         path = folder / (name + ".png")
@@ -164,7 +172,8 @@ def generate(work, comfy_path, namespace, ident, config, font):
         image.save(tmp)
         tmp.replace(path)
     logging.info("%s photo crop %s", ident, framing)
-    prompt = (ASSETS / "photo_anchor_prompt.txt").read_text(encoding="utf-8").format(person="", possessive="their")
+    prompt = (ASSETS / "neutral_prompt.txt").read_text(encoding="utf-8").format(
+        person=appearance["description"], possessive=appearance["possessive"])
     settings = read(ASSETS / "presentation.json")
     neutral = draw_stage(comfy_path, folder, prefix, "neutral", folder / "anchor_input.png",
                          prompt, settings, recipe_key)
@@ -177,7 +186,7 @@ def generate(work, comfy_path, namespace, ident, config, font):
     marker = {"id": ident, "sheet": sheet.name, "sheet_sha256": digest, "source_sha256": source_hash,
               "input_sha256": sha(folder / "input.png"), "anchor_input_sha256": sha(folder / "anchor_input.png"),
               "anchor_sha256": neutral["output_sha256"], "anchor_template_sha256": ANCHOR_DIGEST, "framing": framing,
-              "recipe_fingerprint": recipe_key, "recipe": config, "stage_fingerprints": stage_keys,
+              "recipe_fingerprint": recipe_key, "recipe": config, "appearance": appearance, "stage_fingerprints": stage_keys,
               "stage_evidence_sha256": {k: sha(folder / "evidence" / k / "tile.json") for k in kinds},
               "finished_at": now()}
     if not verified(folder, marker, source_hash, recipe_key, kinds):
@@ -206,7 +215,6 @@ def run(work, runtime, font_path):
         logging.info("Verified CUDA runtime %s and frozen assets", config["runtime"])
         font = ImageFont.truetype(str(font_path), 27)
         kinds = ["neutral", *read(ASSETS / "emotions.json")]
-        recipe_key = fingerprint(config)
         done, retry = {}, {}
         last_wait_status = 0
         while True:
@@ -216,7 +224,11 @@ def run(work, runtime, font_path):
                 src = work / "inputs" / (ident + ".png")
                 if not src.is_file() or retry.get(ident, 0) > time.monotonic():
                     continue
-                signature = (src.stat().st_size, src.stat().st_mtime_ns, info.stat().st_mtime_ns)
+                appearance_path = ROOT / "appearances" / (read(info)["sha256"] + ".json")
+                if not appearance_path.is_file():
+                    continue
+                signature = (src.stat().st_size, src.stat().st_mtime_ns, info.stat().st_mtime_ns,
+                             appearance_path.stat().st_mtime_ns)
                 if done.get(ident) == signature:
                     continue
                 done.pop(ident, None)
@@ -224,7 +236,7 @@ def run(work, runtime, font_path):
                     comfy.server(comfy_path, work / "logs")
                     write(state / "status.json", {"worker_pid": os.getpid(), "status": "processing",
                                                   "id": ident, "completed": len(done), "updated_at": now()})
-                    generate(work, comfy_path, namespace, ident, config, font)
+                    generate(work, comfy_path, namespace, ident, config, font, read(appearance_path))
                     done[ident] = signature
                     retry.pop(ident, None)
                 except Exception:
@@ -240,6 +252,7 @@ def run(work, runtime, font_path):
                         folder = work / "completed" / info.stem
                         source = work / "inputs" / (info.stem + ".png")
                         source_hash = read(info)["sha256"]
+                        recipe_key = fingerprint([config, read(ROOT / "appearances" / (source_hash + ".json"))])
                         if not (valid(source, source_hash)
                                 and verified(folder, checkpoint(folder / "complete.json"), source_hash, recipe_key, kinds)):
                             logging.error("%s failed final integrity check; queued for recovery", info.stem)

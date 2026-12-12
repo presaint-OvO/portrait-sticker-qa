@@ -66,6 +66,8 @@ def supervise():
     os.environ["PATH"] = os.pathsep.join([*cfg["tool_dirs"], os.environ["PATH"]])
     runtime = Path(cfg["runtime"])
     workers = {
+        "appearance": (WORK / "appearance-finished.json", WORK / "appearance.lock",
+                       [str(runtime / ".venv/Scripts/python.exe"), "-u", "pipeline/describe_people.py"]),
         "selection": (WORK / "selection_complete.json", WORK / "selector/selector.lock",
                       [cfg["selector_python"], "-u", "pipeline/select_people.py"]),
         "generation": (WORK / "generation/finished.json", runtime / ".runtime/ComfyUI/psqa-gpu.lock",

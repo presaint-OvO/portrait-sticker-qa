@@ -15,7 +15,8 @@
   const names = new Map(emotions);
   const verdicts = new Map([["pass", "通过"], ["unsure", "待定"], ["failed", "失败"]]);
   const group = samples.filter(row => row.task === task);
-  const prefix = "portrait-sticker-qa.v1.";
+  const prefix = "portrait-sticker-qa.v2.";
+  const sheetHashes = new Map(samples.map(row => [row.id, row.sheet_sha256 || ""]));
   const marks = new Map();
   let index = 0;
   let emotion = 0;
@@ -255,15 +256,15 @@
   }
 
   function exportCSV(rows, scope) {
-    const lines = [["id", "emotion", "label", "verdict"]];
+    const lines = [["id", "emotion", "label", "verdict", "sheet_sha256"]];
     for (const {id} of rows) {
-      for (const [code, label] of emotions) lines.push([id, code, label, marks.get(markKey(id, code)) || ""]);
+      for (const [code, label] of emotions) lines.push([id, code, label, marks.get(markKey(id, code)) || "", sheetHashes.get(id)]);
     }
     const csv = lines.map(line => line.map(field => '"' + field.replaceAll('"', '""') + '"').join(",")).join("\r\n");
     const url = URL.createObjectURL(new Blob(["\uFEFF", csv, "\r\n"], {type:"text/csv;charset=utf-8"}));
     const link = element("a");
     link.href = url;
-    link.download = "portrait-qa-" + scope + ".csv";
+    link.download = "portrait-qa-v2-" + scope + ".csv";
     link.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   }
@@ -302,11 +303,13 @@
         throw new Error("表头须包含唯一的 id、emotion 和 verdict 列");
       }
       const [idCol, codeCol, verdictCol] = fields.map(field => cols.indexOf(field));
+      const hashCol = cols.indexOf("sheet_sha256");
       const allowedIds = scoped ? new Set(group.map(row => row.id)) : ids;
       let valid = 0, invalid = 0, blank = 0;
       for (const row of rows) {
         const id = (row[idCol] || "").trim(), code = (row[codeCol] || "").trim(), value = (row[verdictCol] || "").trim();
-        if (row.length !== cols.length || !allowedIds.has(id) || !names.has(code)) invalid++;
+        if (row.length !== cols.length || !allowedIds.has(id) || !names.has(code) ||
+            (sheetHashes.get(id) && row[hashCol] !== sheetHashes.get(id))) invalid++;
         else if (!value) blank++;
         else if (!verdicts.has(value)) invalid++;
         else { record(id, code, value); valid++; }

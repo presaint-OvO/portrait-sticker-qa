@@ -14,7 +14,7 @@
 | 2 | unsure | 情绪、人物特征或画质需要复核 |
 | 3 | failed | 情绪错误、人物明显失真或画面存在严重缺陷 |
 
-人工判定保存在当前浏览器。可导出 CSV 备份或分发，再按样本编号和表情编号导入。输入照片不参与表情判定。
+人工判定保存在当前浏览器。导出的 CSV 包含样本编号、表情编号及成品 SHA-256，导入时核对这三个字段。第一版的判定可在同一浏览器的[废稿标注页](废稿/20261211_单参考/index.html)查看和导出。每次判断对应右侧及下方的 15 个表情格。
 
 ## 数据与生成
 
@@ -34,7 +34,7 @@
 
 1. **准备输入。** 在筛选环境执行 `python -m pip install -r pipeline/requirements-selector.txt`。用 `python pipeline/restore_inputs.py` 恢复本批相同编号和哈希的样本，或在新的工作目录用 `python pipeline/select_people.py` 从头筛选。尚未发布到 Releases 的输入以及重新筛选所需的源仓文件，通过已登录的 ModelScope 国际站账号读取。
 2. **准备 GPU。** 在运行环境目录建 `.venv`，将 [ComfyUI](https://github.com/Comfy-Org/ComfyUI/tree/fdeffc249c0d2758f3c10c9f999294f40a6e20dc) 检出到 `.runtime/ComfyUI`。本次使用 PyTorch 2.14.1+cu130、torchvision 0.29.1+cu130。在 GPU 虚拟环境安装对应 CUDA 轮子，再安装 ComfyUI 的 `requirements.txt`、`opencv-python-headless` 和 `huggingface_hub`。可通过 pip 的 `-c` 选项使用[本机已验证版本](pipeline/renderer/windows-cu130.constraints.txt)。运行 `python pipeline/fetch_models.py "D:\运行环境\.runtime\ComfyUI\models"` 获取并校验模型。源仓库要求登录时，使用其官方客户端完成登录。
-3. **生成。** 用 GPU 环境的 Python 运行 `python pipeline/generate_batch.py --runtime "D:\运行环境"`。每个人的成品写入 `.work/completed/pNNNN/pNNNN_4x4.png`。原始锚点提示词和工作流随库固定。[生成记录与续跑说明](pipeline/renderer/README.md)
+3. **生成。** 每张照片的外观描述按输入 SHA-256 存在 [appearances](appearances/)。用 GPU 环境的 Python 运行 `python pipeline/describe_people.py` 可为新增原图补充描述，再运行 `python pipeline/generate_batch.py --runtime "D:\运行环境"`。生成器使用 2026-12-11 19:20 双参考模板。成品写入 `.work/completed/pNNNN/pNNNN_4x4.png`，发布时在本地对应的 `taskNN/png/` 同步完整 PNG。线上各组提供预览和原尺寸下载。[生成记录与续跑说明](pipeline/renderer/README.md)
 4. **本地标注。** 克隆仓库后打开 `index.html`。每个 `taskNN/manifest.csv` 是该组的空判定模板，CSV 按 `id + emotion` 对齐。下载的原分辨率文件可用根目录清单的哈希校验。
 5. **自动发布与恢复。** 在自有公开仓库配置好 Git 远端和 GitHub CLI 登录后，用筛选环境运行 `python pipeline/publish.py --repo 用户名/仓库名` 发布已校验成品。长期任务可执行下列命令。监督程序在筛选、生成、远端发布数量和在线页面都核对完成后退出，并移除本批的登录恢复设置。
 
