@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ec94438bee8f78f7ac68c04c2e3020f40e14bec025c9a71b391e2108d0479cfa",
+  "description": "The woman has dark, wavy hair styled in an updo with loose strands framing her face. Her facial features include defined eyebrows, dark eyes, and a soft smile. She wears a white, lace-trimmed wedding dress with a V-neckline. A delicate silver necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

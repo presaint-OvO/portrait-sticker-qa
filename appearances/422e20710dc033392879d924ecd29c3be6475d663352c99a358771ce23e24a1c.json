@@ -1,0 +1,6 @@
+{
+  "source_sha256": "422e20710dc033392879d924ecd29c3be6475d663352c99a358771ce23e24a1c",
+  "description": "The young man has wavy, medium-length blond hair with a slightly tousled appearance. His facial features include a straight nose, a neutral expression, and light blue eyes. He wears a dark green hoodie with a white Under Armour logo and a yellow emblem on the chest. The neckline is a standard hooded design with a visible drawstring.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

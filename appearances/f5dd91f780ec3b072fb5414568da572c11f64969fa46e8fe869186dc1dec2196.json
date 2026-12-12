@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f5dd91f780ec3b072fb5414568da572c11f64969fa46e8fe869186dc1dec2196",
+  "description": "The girl has long, wavy brown hair with bangs, falling past her shoulders. She wears a colorful striped turtleneck with pink, purple, green, and blue stripes, and her neck is visible with a high collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

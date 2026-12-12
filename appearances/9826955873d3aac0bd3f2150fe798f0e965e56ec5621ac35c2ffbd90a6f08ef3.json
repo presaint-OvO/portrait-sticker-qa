@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9826955873d3aac0bd3f2150fe798f0e965e56ec5621ac35c2ffbd90a6f08ef3",
+  "description": "The boy has short, wavy, light brown hair with a slightly tousled look. His face features a round face, a small nose, and a gentle smile. He wears a green t-shirt with a dark pattern on the chest, a round neckline, and a white long-sleeved shirt underneath.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

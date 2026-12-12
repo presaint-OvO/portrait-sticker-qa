@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8808d9603b3e1ba19c5e70d4073872d1f4cb2d0d870e0243d0b9ae53134ab270",
+  "description": "The man has short, dark hair with a slightly tapered shape, and his facial features include a well-defined jawline and a subtle mustache. He wears a dark gray vest over a black t-shirt with a crew neck, and a small pink earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

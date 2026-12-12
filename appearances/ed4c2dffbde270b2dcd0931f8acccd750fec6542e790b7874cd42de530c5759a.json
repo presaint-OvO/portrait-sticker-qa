@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ed4c2dffbde270b2dcd0931f8acccd750fec6542e790b7874cd42de530c5759a",
+  "description": "The woman has long, straight, light brown hair that falls past her shoulders. Her face features a soft, natural expression with a slight smile, and her eyes are light-colored. She wears a green sweater with a white pattern and a crew neck. The neckline is simple and rounded.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

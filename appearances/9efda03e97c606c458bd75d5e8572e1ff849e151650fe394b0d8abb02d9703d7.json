@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9efda03e97c606c458bd75d5e8572e1ff849e151650fe394b0d8abb02d9703d7",
+  "description": "The woman has shoulder-length, wavy brown hair with a natural, soft texture. Her face features a gentle smile, freckles, and a small, round earring. She wears a black turtleneck with a simple pendant necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

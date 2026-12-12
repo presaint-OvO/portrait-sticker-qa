@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1d2a38a48c67bfff3319406be631baa7d399fb53ccd41dd34bc38bc0a79a7e40",
+  "description": "The child has short, rounded hair with a light brown color, neatly styled and slightly tousled. Their face features large, dark eyes, a small nose, and a soft, round mouth. The child wears a light blue t-shirt with a cartoon palm tree and sun design, featuring a round neckline. A small, white, patterned accessory is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0a6d28a5f9990253a89fce7d3874f3545278ad7cf95b49caef331bf00ec4d8a2",
+  "description": "The man has short, dark brown hair with a neatly styled, slightly swept-back appearance. His facial features include a straight nose, defined jawline, and a calm expression. He wears a dark gray suit with a light blue shirt and a dark blue tie. A white name tag is visible at his collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

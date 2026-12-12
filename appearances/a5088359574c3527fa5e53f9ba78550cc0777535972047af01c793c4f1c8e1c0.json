@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a5088359574c3527fa5e53f9ba78550cc0777535972047af01c793c4f1c8e1c0",
+  "description": "The man has short, curly hair with a dark, textured appearance. He wears a black, ribbed beanie, a black button-up shirt with a collar, and a simple black necktie. His facial features include a well-defined jawline and a slight beard.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

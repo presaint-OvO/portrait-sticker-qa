@@ -1,0 +1,6 @@
+{
+  "source_sha256": "12fe88c4b04e732eb2ba03861ecd02f6449eae110038c5583025cd724727ecb4",
+  "description": "The woman has dark, pulled-back hair with a slight wave, short and sleek. She wears large, gold-rimmed sunglasses, a navy blue tracksuit with red stripes, and a white collar. Her neck has a visible white band, and she wears a gold ring on her finger.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "532681f0732c3ee22aed99a8cf6746ef8a140dfdf8a752b91ed47160a42da398",
+  "description": "The woman has shoulder-length, straight dark brown hair with a soft, natural wave. Her face features a gentle smile, a defined nose, and a warm, natural complexion. She wears a dark green jacket with a light brown fur-lined collar and a cream-colored scarf wrapped snugly around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

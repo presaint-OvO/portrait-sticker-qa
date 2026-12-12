@@ -1,0 +1,6 @@
+{
+  "source_sha256": "47ca29e76733dda5bf1792584587cce8fb4e92561a8695800acfc72704970437",
+  "description": "The baby has short, dark brown hair with a slight curl at the top, framing a round face with large, dark eyes and a small, smiling mouth. The child wears a light-colored, short-sleeved shirt with a simple round neckline and a small, colorful pattern on the chest. A small, orange toy is held in the child's hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

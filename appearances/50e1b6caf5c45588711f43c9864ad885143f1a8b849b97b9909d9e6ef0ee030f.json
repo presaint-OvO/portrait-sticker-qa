@@ -1,0 +1,6 @@
+{
+  "source_sha256": "50e1b6caf5c45588711f43c9864ad885143f1a8b849b97b9909d9e6ef0ee030f",
+  "description": "The man has a short, neatly styled haircut with a distinct mohawk. His facial features include a strong jawline and a well-defined nose. He wears a dark military uniform with red trim, a high collar, and a row of medals on his chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

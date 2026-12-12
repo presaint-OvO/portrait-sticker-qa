@@ -1,0 +1,6 @@
+{
+  "source_sha256": "664e5750cc8876f983c19db51128528824e3ec5c3b689fa4a8f1fbfb61465185",
+  "description": "The woman has long, wavy brown hair that falls past her shoulders. She wears a brown, textured hat, black-rimmed glasses, and a dark gray coat with a high, rounded neckline. Her smile reveals white teeth, and she wears a simple, dark scarf around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

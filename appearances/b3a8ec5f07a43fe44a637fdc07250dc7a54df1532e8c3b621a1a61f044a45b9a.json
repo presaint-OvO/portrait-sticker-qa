@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b3a8ec5f07a43fe44a637fdc07250dc7a54df1532e8c3b621a1a61f044a45b9a",
+  "description": "The man has wavy, medium-length brown hair with a slight curl at the ends. His face features a light stubble, blue eyes, and a small mole on his left cheek. He wears a light blue button-up shirt with a collar, and a small silver earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "94c374b79b6ac3643192aca6b985b22b59cf96df33b10fe64d14b9958f999ff5",
+  "description": "The woman has long, wavy blonde hair with a slight wave, falling past her shoulders. She has a bright smile, a prominent nose, and a green wristband on her left wrist. She wears a blue sleeveless top with a V-neckline, and her neck is visible with a thin, dark necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

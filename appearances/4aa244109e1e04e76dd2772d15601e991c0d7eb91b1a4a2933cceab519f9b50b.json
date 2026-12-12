@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4aa244109e1e04e76dd2772d15601e991c0d7eb91b1a4a2933cceab519f9b50b",
+  "description": "The baby has short, fine, light brown hair with a slightly wavy texture. The face features large, dark eyes, a small nose, and a soft smile. The baby wears a striped shirt with gray and white horizontal stripes and a small orange tiger appliqué on the chest. The neckline is round and the shirt has a simple, clean design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

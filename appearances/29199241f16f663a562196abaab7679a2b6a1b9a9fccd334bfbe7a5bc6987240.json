@@ -1,0 +1,6 @@
+{
+  "source_sha256": "29199241f16f663a562196abaab7679a2b6a1b9a9fccd334bfbe7a5bc6987240",
+  "description": "The man has short, textured hair with a distinct top knot and a side part, appearing dark in tone. He has a light beard and mustache, with a subtle smile. He wears a dark, textured shirt with a buttoned collar and a silver chain necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

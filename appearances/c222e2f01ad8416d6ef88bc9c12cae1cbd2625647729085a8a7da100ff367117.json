@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c222e2f01ad8416d6ef88bc9c12cae1cbd2625647729085a8a7da100ff367117",
+  "description": "The man has short, thin, gray hair with a receding hairline. His face shows wrinkles and a prominent nose, with a slight smile. He wears a plaid shirt with blue, white, and red checks and a buttoned collar. A black microphone is positioned in front of his mouth.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

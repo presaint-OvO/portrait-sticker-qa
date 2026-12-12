@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2202cac5af43ee868b8fe5dc334d2601169b2d01b9eee285d8291bc4cf77f7ef",
+  "description": "The hair is straight, long, and black with a straight fringe. The face features large, dark eyes and a soft, neutral expression. The upper garment is a brown blazer with a white collar and a dark red tie. The neck has a white shirt with a blue collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

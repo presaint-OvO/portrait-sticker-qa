@@ -1,0 +1,6 @@
+{
+  "source_sha256": "43245d01dc5d4c279f9b261e05534a4f6ae240a9829252c3a0a5c595ce44df5c",
+  "description": "The woman has short, curly hair with a rich brown color, styled in a neat, textured bob. Her face features a warm smile, bright red lipstick, and a pearl necklace. She wears a blue patterned blouse with a round neckline and a black shoulder bag strap.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

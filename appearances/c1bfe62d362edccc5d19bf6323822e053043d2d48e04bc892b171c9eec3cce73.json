@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c1bfe62d362edccc5d19bf6323822e053043d2d48e04bc892b171c9eec3cce73",
+  "description": "The woman has dark, neatly styled hair pulled back from her face, with a smooth, straight texture. Her facial features include defined eyebrows, dark eyes, and a subtle smile. She wears a black long-sleeved top with a round neckline, and her neck is visible with a thin, dark necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "382db613a43072a9dd6ea915662e0c4772fdccc5d5bd9e68faa33bcc86b31840",
+  "description": "The man has curly, medium-length brown hair with a slightly tousled appearance. He wears glasses with thin metal frames, and his face features a prominent nose and a slight smile. He is wearing a dark green t-shirt with a white logo on the chest, and the neckline is crew neck. A small white emblem is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

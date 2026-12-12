@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4ff0567dbca5093a2e3ea5b1b664516d244629c1893464c850480f13fbcc389d",
+  "description": "The man has short, neatly styled hair with a mix of brown and gray tones, swept back from his forehead. He wears a dark gray suit jacket with a light blue, striped shirt and a red tie with small white dots. His glasses have black frames and a slightly curved design. The neck is visible with a light blue shirt collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

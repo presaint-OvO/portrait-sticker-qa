@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0601f751030d835cce445772657d54357c2e5e6a32a1de97e8ca44f961057bfd",
+  "description": "The child has tousled, shoulder-length brown hair with a fringe. Their eyes are wide and blue, and their mouth is slightly open. They wear a dark blue shirt with white skull and crossbones patterns and a blue collar. The neck has a visible blue trim.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

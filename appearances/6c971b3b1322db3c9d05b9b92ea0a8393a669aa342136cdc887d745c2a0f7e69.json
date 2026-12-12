@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6c971b3b1322db3c9d05b9b92ea0a8393a669aa342136cdc887d745c2a0f7e69",
+  "description": "The child has short, dark brown hair with a slightly wavy texture, falling just past the ears. Their face features large, dark eyes and a small, round nose, with a faint smile. The child wears a blue and white shirt with a round neckline, and a colorful striped toy is held in their hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

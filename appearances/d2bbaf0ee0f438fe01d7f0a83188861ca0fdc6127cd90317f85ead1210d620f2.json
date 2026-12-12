@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d2bbaf0ee0f438fe01d7f0a83188861ca0fdc6127cd90317f85ead1210d620f2",
+  "description": "The woman has curly, dark brown hair with a voluminous, natural texture. Her face features white facial paint on the cheeks and a bright smile. She wears a colorful, patterned headwrap in red, blue, and green, with a black beaded necklace around her neck. Her light purple shirt has a round neckline and a handwritten phrase on it.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

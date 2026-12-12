@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bbac789c8130516a311cffb3722631d5ed433945995e335aea99dd65c83cec1a",
+  "description": "The person has short, dark brown hair with a slightly messy, straight texture. Their face features a prominent nose and a small, visible mole on the left cheek. They wear a light gray and white checkered shirt with a collar, and the neck has a visible dark gray tie.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "904448bc9bdbb445572f5a56c536e2572d921e77c7ab52c97e1d262ca6096fbb",
+  "description": "The man has short, dark hair with a slightly textured, spiky appearance. He has a neatly trimmed beard and mustache, and his eyes are dark with a focused expression. He wears a light pink polo shirt with a white collar and a small embroidered logo on the chest. The logo features \"CK\" and \"Calvin Klein\" in gold thread.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

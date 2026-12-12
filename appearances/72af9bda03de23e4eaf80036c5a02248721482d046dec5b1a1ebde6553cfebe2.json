@@ -1,0 +1,6 @@
+{
+  "source_sha256": "72af9bda03de23e4eaf80036c5a02248721482d046dec5b1a1ebde6553cfebe2",
+  "description": "The woman has shoulder-length, wavy brown hair with a soft, natural texture. Her face features a gentle smile, closed eyes, and a subtle nose, with a light green top and a black blazer. A delicate gold necklace with a small pendant rests at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

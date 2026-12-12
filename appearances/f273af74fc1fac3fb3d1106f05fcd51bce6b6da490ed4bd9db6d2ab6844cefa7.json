@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f273af74fc1fac3fb3d1106f05fcd51bce6b6da490ed4bd9db6d2ab6844cefa7",
+  "description": "The boy has short, reddish-brown hair with a slightly wavy texture. His face features freckles, a thoughtful expression, and a prominent nose. He wears a blue and gray striped shirt with a crew neck. A small, dark accessory is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
