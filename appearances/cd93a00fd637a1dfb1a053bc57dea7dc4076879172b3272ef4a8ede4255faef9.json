@@ -1,0 +1,6 @@
+{
+  "source_sha256": "cd93a00fd637a1dfb1a053bc57dea7dc4076879172b3272ef4a8ede4255faef9",
+  "description": "The man has short, gray hair with a slightly wavy texture, neatly combed back. His face shows deep wrinkles, prominent cheekbones, and a calm expression. He wears a red striped polo shirt with a collar, and the neck has a visible dark collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

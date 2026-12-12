@@ -1,0 +1,6 @@
+{
+  "source_sha256": "efaa5a723d1fde541079bc3904f8765e6fef5439bb29b71e65db14474a196818",
+  "description": "The child has short, dark hair with a slight curl at the front, framing a round face with soft, warm skin tones. The child wears a brown, fleece-lined hooded jacket with a high collar and a front zipper. The neck has a small, dark, circular detail near the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7b12e69c35d857abed260d621fa8fb4ffb7465eef7cb103626a42f786affd394",
+  "description": "The woman has long, dark hair with a slight wave, falling over her shoulders. Her face features a soft, natural expression with a gentle smile, and she wears a light gray, short-sleeved shirt with a simple round neckline. The neck is visible, showing a thin, smooth collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

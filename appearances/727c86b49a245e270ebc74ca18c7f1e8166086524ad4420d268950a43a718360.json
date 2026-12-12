@@ -1,0 +1,6 @@
+{
+  "source_sha256": "727c86b49a245e270ebc74ca18c7f1e8166086524ad4420d268950a43a718360",
+  "description": "The baby has short, wavy hair that is light brown, with a slightly messy appearance. The face features a round, expressive nose and wide, dark eyes, with a joyful expression. The baby is wearing a simple white shirt with a round neckline, and the neck is visible with a small, dark necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

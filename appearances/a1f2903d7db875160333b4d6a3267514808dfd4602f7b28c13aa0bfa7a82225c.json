@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a1f2903d7db875160333b4d6a3267514808dfd4602f7b28c13aa0bfa7a82225c",
+  "description": "The woman has long, wavy hair with a gradient from dark brown to light blonde, falling over her shoulders. Her face features a bright smile, defined eyebrows, and a small nose, with a visible necklace and a gold ring on her finger. She wears a strapless top with a simple, elegant design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

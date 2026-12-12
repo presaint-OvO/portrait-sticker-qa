@@ -1,0 +1,6 @@
+{
+  "source_sha256": "057db73afd812ab9323a3c180b08d29c627efa8a1f89211852c2d7a2c6d56228",
+  "description": "The woman has short, straight brown hair with a straight fringe. She wears a white and gray striped shirt with a collar and a silver necklace. Her face features a bright smile with visible teeth and a small pink accessory on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

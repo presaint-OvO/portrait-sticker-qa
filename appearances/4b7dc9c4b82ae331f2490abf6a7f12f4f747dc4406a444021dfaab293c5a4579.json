@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4b7dc9c4b82ae331f2490abf6a7f12f4f747dc4406a444021dfaab293c5a4579",
+  "description": "The woman has shoulder-length, wavy blonde hair with a soft fringe. Her face features a gentle expression, blue eyes, and a subtle smile. She wears a light green blouse with blue polka dots and a low V-neckline. Her neck is visible, showing a smooth, natural curve.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

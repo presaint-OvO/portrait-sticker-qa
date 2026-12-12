@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c1e63a22ba12b7f8efe4cf3bac1a37477cf68c4542816d63b82742bf89f093f8",
+  "description": "The woman has dark brown hair styled in a neat bun with a side part, short and voluminous. Her facial features include defined eyebrows, prominent eyes, and a slight smile. She wears a light blue denim shirt with a round neckline and a silver necklace. A small microphone is visible near her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

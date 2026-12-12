@@ -1,0 +1,6 @@
+{
+  "source_sha256": "331447f71ba005037eab1136b92fc6973f501a460711b75619980c810a210f9b",
+  "description": "The woman has dark, shoulder-length hair with a slight wave, framing her face. Her eyes are light-colored, and she wears a dark gray t-shirt with a light gray tank top over it, featuring a round neckline. A silver necklace with a dark circular pendant rests at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

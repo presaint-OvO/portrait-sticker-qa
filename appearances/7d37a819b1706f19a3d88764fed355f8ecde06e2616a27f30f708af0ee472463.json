@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7d37a819b1706f19a3d88764fed355f8ecde06e2616a27f30f708af0ee472463",
+  "description": "The baby has short, fine, light brown hair with a rounded top and a slightly curved fringe. The face features large, bright blue eyes, a small nose, and a soft, neutral expression. The baby wears a light beige zip-up jacket with a rounded neckline and a visible dark button at the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

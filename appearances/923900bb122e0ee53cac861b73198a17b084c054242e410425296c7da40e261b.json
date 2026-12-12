@@ -1,0 +1,6 @@
+{
+  "source_sha256": "923900bb122e0ee53cac861b73198a17b084c054242e410425296c7da40e261b",
+  "description": "The woman has a smooth, neatly styled bun with light brown hair. Her face features a soft smile, light eyes, and a subtle blush. She wears a floral dress with red, blue, and white patterns and a square neckline. A delicate silver necklace with a small pink pendant adorns her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "af2146d1c9482c150414f8f27682dbddf8cc52cd920344a43efe2333973160b4",
+  "description": "The man has a short, spiky hairstyle with dark, almost black hair. His facial features include a strong jawline and a focused expression. He wears a dark blue shirt with a red Nike swoosh and a Paris Saint-Germain crest on the left chest. The shirt has a crew neck and a red stripe on the sleeve.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

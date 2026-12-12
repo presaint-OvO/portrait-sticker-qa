@@ -1,0 +1,6 @@
+{
+  "source_sha256": "34229aa0375de50bf40c0139bc7f6764012a0768be17d91c63de21de80ef352b",
+  "description": "The boy has short, straight brown hair with a fringe. His face features bright blue eyes, a wide smile, and rosy cheeks. He wears a green and white striped long-sleeved shirt with a high collar. The neck has a visible dark band.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2b55af372edb3b13c2736f7c8e3c2302a6bc504ceb970786d4bddd573cfd76fd",
+  "description": "The subject has short, dark brown hair with a slightly wavy texture. He wears a white polo shirt with horizontal stripes and a buttoned collar. A black backpack strap is visible over his shoulder. He has a pair of silver headphones around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

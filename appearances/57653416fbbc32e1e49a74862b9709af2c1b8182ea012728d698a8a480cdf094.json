@@ -1,0 +1,6 @@
+{
+  "source_sha256": "57653416fbbc32e1e49a74862b9709af2c1b8182ea012728d698a8a480cdf094",
+  "description": "The girl has long, straight dark brown hair that falls past her shoulders. She wears glasses with dark frames, a pink t-shirt with a graphic design, and a plaid skirt. The neckline is short, and her neck has a visible collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

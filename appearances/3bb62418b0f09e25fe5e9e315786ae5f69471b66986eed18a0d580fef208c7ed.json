@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3bb62418b0f09e25fe5e9e315786ae5f69471b66986eed18a0d580fef208c7ed",
+  "description": "The man has short, dark hair with a slightly curved shape, cut to the side. His facial features include a straight nose and a light stubble. He wears a green tracksuit with a white zipper and a small white patch on the chest. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

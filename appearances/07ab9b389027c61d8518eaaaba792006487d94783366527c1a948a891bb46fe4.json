@@ -1,0 +1,6 @@
+{
+  "source_sha256": "07ab9b389027c61d8518eaaaba792006487d94783366527c1a948a891bb46fe4",
+  "description": "The boy has short, straight, light brown hair with a slightly rounded top. His face features a small, dark nose and a faint smile. He wears a dark blue shirt with a collar and red suspenders. A green bow tie is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

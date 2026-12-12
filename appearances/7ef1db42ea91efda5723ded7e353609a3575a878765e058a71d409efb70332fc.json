@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7ef1db42ea91efda5723ded7e353609a3575a878765e058a71d409efb70332fc",
+  "description": "The person has short, wavy hair with a light-colored fringe and darker roots, appearing in a side profile. The face features a prominent nose and a slight smile, with a visible ear and a patterned garment. The upper garment is dark with a polka-dot pattern and a high collar, and the neck shows a visible strap.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

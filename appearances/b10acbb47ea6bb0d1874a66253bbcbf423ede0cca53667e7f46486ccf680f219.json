@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b10acbb47ea6bb0d1874a66253bbcbf423ede0cca53667e7f46486ccf680f219",
+  "description": "The man has dark, wavy hair that is short on the sides and longer on top, with a noticeable curl at the front. He wears black-rimmed glasses, a dark suit with a notched lapel, and a visible ring on his left hand. The neck is bare, with no visible necklace or collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

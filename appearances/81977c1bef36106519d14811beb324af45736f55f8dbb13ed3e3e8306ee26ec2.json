@@ -1,0 +1,6 @@
+{
+  "source_sha256": "81977c1bef36106519d14811beb324af45736f55f8dbb13ed3e3e8306ee26ec2",
+  "description": "The child has short, wavy brown hair with a slight fringe over the forehead. The face features a round nose, wide eyes, and a small smile. The child wears a light gray pinstripe jacket with a notched collar and a blue and white striped shirt visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

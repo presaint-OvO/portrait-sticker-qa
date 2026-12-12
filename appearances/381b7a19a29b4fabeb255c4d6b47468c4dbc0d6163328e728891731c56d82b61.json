@@ -1,0 +1,6 @@
+{
+  "source_sha256": "381b7a19a29b4fabeb255c4d6b47468c4dbc0d6163328e728891731c56d82b61",
+  "description": "The woman has short, curly, light brown hair with a rounded shape. She wears red-rimmed glasses, a dark green jacket over a purple sweater with small white dots, and a wide-brimmed hat. Her neck is visible with a dark green jacket collar. She wears large hoop earrings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

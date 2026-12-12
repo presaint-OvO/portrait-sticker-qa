@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3421c04391ea516f20368b5237f782122989a273a65d93f51c1907b48fa7f72f",
+  "description": "The woman has long, dark brown hair with a slight wave, falling over her shoulders. Her facial features include defined eyebrows, a soft smile, and a subtle nose. She wears a black blazer with a V-neckline, and her neck is visible with a smooth, clean collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

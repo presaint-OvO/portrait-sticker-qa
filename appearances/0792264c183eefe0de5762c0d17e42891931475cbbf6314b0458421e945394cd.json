@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0792264c183eefe0de5762c0d17e42891931475cbbf6314b0458421e945394cd",
+  "description": "The boy has short, dark hair with a straight fringe. His eyes are wide and blue, and he has a small mole on his left cheek. He wears a green zip-up jacket with a V-neckline and a visible orange number \"5\" on the sleeve.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

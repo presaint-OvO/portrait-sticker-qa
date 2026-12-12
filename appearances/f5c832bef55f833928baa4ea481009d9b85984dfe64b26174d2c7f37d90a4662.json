@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f5c832bef55f833928baa4ea481009d9b85984dfe64b26174d2c7f37d90a4662",
+  "description": "The man has short, dark hair with a slight curve, a full beard, and a serious expression. He wears a light beige hoodie with a white inner collar, a silver chain necklace, and black-rimmed glasses.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

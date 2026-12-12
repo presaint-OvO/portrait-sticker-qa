@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bfa117aadc1fac363168d76a1f08db1bddc6dd2463d3bd1c97d7b07b4644d6a1",
+  "description": "The man has dark, curly hair with a textured, voluminous shape, cut short on the sides and longer on top. His facial features include a defined jawline, a straight nose, and a subtle smile. He wears a dark brown sweater with a black crew neck and a visible black collar. A small, dark earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

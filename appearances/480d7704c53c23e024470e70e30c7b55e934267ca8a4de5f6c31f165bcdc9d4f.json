@@ -1,0 +1,6 @@
+{
+  "source_sha256": "480d7704c53c23e024470e70e30c7b55e934267ca8a4de5f6c31f165bcdc9d4f",
+  "description": "The man has dark, wavy hair that falls to his shoulders, with a slight side part. He wears thin-rimmed glasses, a light beige collared shirt, and a visible black button at the collar. His facial features include a warm smile and a light stubble.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

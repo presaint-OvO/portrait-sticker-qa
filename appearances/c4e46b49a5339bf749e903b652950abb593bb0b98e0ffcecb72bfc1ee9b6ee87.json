@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c4e46b49a5339bf749e903b652950abb593bb0b98e0ffcecb72bfc1ee9b6ee87",
+  "description": "The boy has short, dark brown hair with a slightly tousled texture. His facial features include a prominent nose and a firm, focused expression. He wears a white karate gi with a simple collar and a small black logo on the left chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

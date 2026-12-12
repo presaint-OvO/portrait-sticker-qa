@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6bce7494f8db8e2e898264cbdaff2540929109097657ad2c8f7bb5b06eb8f629",
+  "description": "The man has a bald head with a short, thin hairline and a small, dark mustache. He wears a black blazer over a light gray V-neck sweater. The neck has a visible black tie knot.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

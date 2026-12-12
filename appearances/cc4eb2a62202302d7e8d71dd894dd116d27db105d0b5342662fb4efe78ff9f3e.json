@@ -1,0 +1,6 @@
+{
+  "source_sha256": "cc4eb2a62202302d7e8d71dd894dd116d27db105d0b5342662fb4efe78ff9f3e",
+  "description": "The boy has short, straight hair with a light brown color, swept slightly to the side. His facial features include a small nose, a faint smile, and a slightly raised eyebrow. He wears a dark blue jacket with a red inner lining, a plaid shirt, and a round, silver-colored button at the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

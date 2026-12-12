@@ -1,0 +1,6 @@
+{
+  "source_sha256": "cf83478b053f91de4eac6bdcd22045da27a098f2b200d56fed9a6e8cc1dbc410",
+  "description": "The young man has short, light brown hair with a slightly tousled texture, cut to the side. His face features a gentle smile, freckles across his nose and cheeks, and a prominent nose. He wears a red and grey long-sleeved shirt with a large \"H\" on the chest, a buttoned collar, and a visible black neckband.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
