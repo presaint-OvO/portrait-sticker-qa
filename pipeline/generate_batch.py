@@ -12,7 +12,7 @@ from pathlib import Path
 from PIL import Image, ImageFont, ImageOps
 
 from renderer import comfy, imaging
-from renderer.storage import WorkerBusy, checkpoint, fingerprint, lock, now, png, read, sha, valid, write
+from renderer.storage import WorkerBusy, checkpoint, fingerprint, group_order, lock, now, png, read, sha, valid, write
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -218,7 +218,8 @@ def run(work, runtime, font_path):
         done, retry = {}, {}
         last_wait_status = 0
         while True:
-            selected = sorted(p for p in (work / "selected").glob("*.json") if ID.fullmatch(p.stem))
+            selected = sorted((p for p in (work / "selected").glob("*.json") if ID.fullmatch(p.stem)),
+                              key=group_order)
             for info in selected:
                 ident = info.stem
                 src = work / "inputs" / (ident + ".png")

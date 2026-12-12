@@ -1,6 +1,6 @@
 {
   "source_sha256": "f2118d4336f8a84e19227473ccd9065181297a1b96599fc1fe1d3d7c14ec5387",
-  "description": "The person has a visible hairline, short, curly blonde hair, and a round face with a small nose and full lips. They are wearing a yellow t-shirt with a round neckline and no visible facial hair or glasses. The headwear is a dark, possibly black, headband. The shirt is plain and solid yellow with no visible pattern. The neck is exposed, showing a natural skin tone.",
+  "description": "Child with short light blond hair curling outward around the ears. The solid yellow short-sleeve T-shirt has a plain round neckline against bare skin.",
   "possessive": "their",
-  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203"
+  "method": "visual-review"
 }

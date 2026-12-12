@@ -8,6 +8,12 @@ from datetime import datetime, timezone
 from PIL import Image
 
 
+def group_order(path):
+    """Interleave the ten 100-person annotation groups while retaining stable IDs."""
+    index = int(path.stem[1:]) - 1
+    return index % 100, index // 100
+
+
 def now():
     return datetime.now(timezone.utc).isoformat(timespec="seconds")
 

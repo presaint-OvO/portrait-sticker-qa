@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3b33ac6136d8a2f0378530f64e0c9a812e963ece2a9041257cd886d99554b29f",
+  "description": "The subject has short, dark hair visible at the sides of the head, covered by a white headscarf with a simple, straight neckline. The face features dark eyes, a small nose, and a subtle smile. The garment is a plain white headscarf with a soft texture, and the neck shows a clean, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

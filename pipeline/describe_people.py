@@ -2,8 +2,9 @@
 import os
 from pathlib import Path
 
-from PIL import Image, ImageOps
-from renderer.storage import WorkerBusy, lock, read, sha, write
+from PIL import Image
+from renderer.imaging import prepare_photo
+from renderer.storage import WorkerBusy, group_order, lock, read, sha, write
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -11,17 +12,17 @@ WORK = ROOT / ".work"
 MODEL = "Qwen/Qwen3-VL-2B-Instruct"
 REVISION = "89644892e4d85e24eaac8bacfd4f463576704203"
 REQUEST = (
-    "Describe the visible person for an illustrator in two short factual English sentences. "
-    "Include visible hairline, hair length, shape and color, facial hair or glasses if present, "
-    "and the actual shirt color, pattern, collar or neckline. Mention visible headwear, jewelry or "
-    "a held object only when clearly present. If skin is exposed at the neck say so. "
-    "Omit uncertain details, mood, gestures, background and camera angle. Output the description only."
+    "Write two short factual English sentences for an illustrator, up to 45 words. "
+    "Describe the visible hair shape, length and color, distinctive facial details, and upper garment "
+    "including its color, pattern and neckline. Describe exactly what is visible at the neck. "
+    "Include distinctive accessories only when clearly visible. Omit absent or uncertain features. "
+    "For monochrome photos describe tones. Output only the description."
 )
 
 
 def describe():
     todo = []
-    for path in sorted((WORK / "selected").glob("p*.json")):
+    for path in sorted((WORK / "selected").glob("p*.json"), key=group_order):
         meta = read(path)
         dest = ROOT / "appearances" / (meta["sha256"] + ".json")
         if not dest.exists():
@@ -44,13 +45,12 @@ def describe():
         model = Qwen3VLForConditionalGeneration.from_pretrained(
             model_dir, dtype=torch.float32, local_files_only=True).eval()
         for meta, dest in todo:
+            if dest.is_file():
+                continue
             source = WORK / "inputs" / (meta["id"] + ".png")
             if sha(source) != meta["sha256"]:
                 raise ValueError(f"Source hash mismatch: {source}")
-            with Image.open(source) as opened:
-                rgba = ImageOps.exif_transpose(opened).convert("RGBA")
-                photo = Image.new("RGB", rgba.size, "white")
-                photo.paste(rgba, mask=rgba.getchannel("A"))
+            _, photo, _ = prepare_photo(source, None, None)
             photo.thumbnail((640, 640), Image.Resampling.LANCZOS)
             message = [{"role": "user", "content": [{"type": "image", "image": photo},
                                                      {"type": "text", "text": REQUEST}]}]
@@ -61,8 +61,10 @@ def describe():
             description = processor.decode(out[0, inputs["input_ids"].shape[1]:], skip_special_tokens=True).strip()
             if len(description.split()) < 6:
                 raise RuntimeError(f"Empty or incomplete description for {meta['id']}")
+            if dest.is_file():
+                continue
             write(dest, {"source_sha256": meta["sha256"], "description": description, "possessive": "their",
-                         "method": MODEL + "@" + REVISION})
+                         "method": MODEL + "@" + REVISION + "/anchor-crop"})
             print(meta["id"], description, flush=True)
     paths = sorted((WORK / "selected").glob("p*.json"))
     if (WORK / "selection_complete.json").exists() and len(paths) == read(WORK / "selection_complete.json")["accepted"]:
