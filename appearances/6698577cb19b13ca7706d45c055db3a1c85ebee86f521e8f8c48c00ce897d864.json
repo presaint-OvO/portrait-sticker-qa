@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6698577cb19b13ca7706d45c055db3a1c85ebee86f521e8f8c48c00ce897d864",
+  "description": "The woman has long, dark brown hair with a straight fringe. Her eyes are wide open, and she wears a red-painted fingernail. She wears a red and green striped bracelet and a red top with a round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

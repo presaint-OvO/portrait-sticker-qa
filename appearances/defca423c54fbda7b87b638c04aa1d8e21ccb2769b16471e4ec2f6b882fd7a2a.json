@@ -1,0 +1,6 @@
+{
+  "source_sha256": "defca423c54fbda7b87b638c04aa1d8e21ccb2769b16471e4ec2f6b882fd7a2a",
+  "description": "The woman has short, light-brown hair with a slightly tousled texture, falling just past her ears. Her facial features include a soft, focused expression with a visible nose ring and a small, triangular pendant necklace. She wears a dark gray tank top with a white trim around the neckline and a black ribbon pinned to her chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

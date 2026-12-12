@@ -1,0 +1,6 @@
+{
+  "source_sha256": "763b0b05b46d637cd88ea57b0fe76bfdae9b032ec1f73ab1384f3e97f0315991",
+  "description": "The man has a receding hairline with short, graying hair on the sides and a darker, slightly longer patch on top. He has a full beard with a mix of dark and lighter gray hairs, and a prominent mustache. He wears a dark gray polo shirt with a collar and a white undershirt visible at the neck. A small white earbud is visible in his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

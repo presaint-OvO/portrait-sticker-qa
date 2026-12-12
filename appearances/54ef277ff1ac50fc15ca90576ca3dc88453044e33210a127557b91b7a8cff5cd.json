@@ -1,0 +1,6 @@
+{
+  "source_sha256": "54ef277ff1ac50fc15ca90576ca3dc88453044e33210a127557b91b7a8cff5cd",
+  "description": "The woman has short, straight blonde hair with a slight wave, framing her face. She wears a dark gray V-neck sweater over a white top, with a small silver earring visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

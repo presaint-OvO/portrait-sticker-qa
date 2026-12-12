@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3a4f36ba5e2b159f1e536a7a73a028e8c1701b657f15a0d7d239485a2499e25c",
+  "description": "The woman has shoulder-length brown hair with a slight wave, framing her face. She wears a bright yellow jacket with a name tag, a necklace with colorful beads, and a red \"Hall of Fame\" badge on her sleeve. Her smile reveals white teeth, and she wears earrings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b325ef9acc52d9ad30bc6305cd5ef436dfa388692df81669eaa3066d2f217425",
+  "description": "The woman has shoulder-length, straight brown hair with a soft wave. Her face features a bright smile, defined eyebrows, and a small earring. She wears a purple cardigan with a ruffled neckline and a delicate necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

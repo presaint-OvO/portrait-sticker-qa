@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6c342045dee07ce1fda7ea180c6d6b3d01f0811e38dfb1d706bc9c01b7d1f89d",
+  "description": "The woman has long, wavy brown hair that falls over her shoulders. Her face features a soft smile, light eyes, and a delicate gold chain necklace with a small pendant. She wears a dark blue top with a round neckline and a thin gold chain around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

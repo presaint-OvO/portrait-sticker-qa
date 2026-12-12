@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2b51445c9b3d3273918a1525251a9b4f176902f95d0892c6e8678ed79fca9e2e",
+  "description": "The man has short, dark hair with a slight curve at the temples. His facial features include a mustache and a serious expression. He wears a light gray suit with a white shirt and a silver tie. The tie is knotted and visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

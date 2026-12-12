@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9ac107f97ff3cea8985e47802153a7fea7c8de0b3cf082ab61e871cb8c04c729",
+  "description": "The man has short, dark brown hair with a slight wave, neatly styled. His facial features include a prominent nose and a serious expression. He wears a khaki military uniform with a collar, epaulets, and a name tag reading \"GEN LINHARES.\" The neck has a visible insignia, and the uniform features a gold emblem on the left shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

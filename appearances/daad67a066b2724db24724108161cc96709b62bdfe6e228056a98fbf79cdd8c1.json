@@ -1,0 +1,6 @@
+{
+  "source_sha256": "daad67a066b2724db24724108161cc96709b62bdfe6e228056a98fbf79cdd8c1",
+  "description": "The woman has a soft, rounded hairline with a slight wave, short and light brown. Her face features a prominent nose, dark eyes, and a subtle smile. She wears a white hijab with a simple, draped neckline and a gold bangle on her wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "57e2b16ace4c1c859f1bf4be109bff0fbba7744fc102c72aa9915f33c06e7119",
+  "description": "The woman has short, styled hair with a light brown color and a slight wave. Her face features a warm smile, bright eyes, and a red lipstick. She wears a floral blouse with red and white flowers, a white collar, and a delicate necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

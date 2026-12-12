@@ -1,0 +1,6 @@
+{
+  "source_sha256": "02fad2d0a54a3f7d59bd6394d07a1a8e67c4b0c888307e638011eb710dc23051",
+  "description": "The baby has short, fine, light brown hair with a rounded top and a slightly curved fringe. The face features large, dark eyes, a small nose, and a slightly open mouth. The baby wears a light-colored, long-sleeved shirt with a subtle red pattern and a round neckline. The neck has a soft, rounded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

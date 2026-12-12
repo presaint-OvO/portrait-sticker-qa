@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f46ea8a13464fbfca3be5d7e95908770cb1f486c13734c99f88ca81e873c760b",
+  "description": "The man has short, dark hair with a slight wave, a mustache, and a warm smile. He wears a black vest over a light-colored, plaid shirt with a collar, and a lanyard with a badge.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8c5bcc46c5b77beb5dcbfa5a9e10bf65d99c1cf56e45b4fd6c13f920a3c7bb83",
+  "description": "The girl has short, spiky hair with a mix of dark and light brown tones, styled in a textured, uneven cut. Her face features a prominent nose, a defined jawline, and a small, subtle tattoo on her left arm. She wears a pink tank top with a heart-shaped embellishment on the chest and a simple round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

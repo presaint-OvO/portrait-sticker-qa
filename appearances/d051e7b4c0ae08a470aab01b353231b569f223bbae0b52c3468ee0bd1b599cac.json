@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d051e7b4c0ae08a470aab01b353231b569f223bbae0b52c3468ee0bd1b599cac",
+  "description": "The boy has short, straight brown hair with a slight fringe. He wears glasses with dark frames and a small nose. He is wearing a dark blue t-shirt with \"GAP 1986\" in white letters. The shirt has a crew neck and a visible collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

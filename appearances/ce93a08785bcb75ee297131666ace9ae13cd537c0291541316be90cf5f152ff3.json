@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ce93a08785bcb75ee297131666ace9ae13cd537c0291541316be90cf5f152ff3",
+  "description": "The child has curly, light-brown hair with a soft, wavy texture and a short length. Their face features large, dark eyes, a small nose, and a slightly furrowed brow. They wear a black long-sleeved shirt with a red circular emblem on the chest and a round neckline. A small red accessory is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

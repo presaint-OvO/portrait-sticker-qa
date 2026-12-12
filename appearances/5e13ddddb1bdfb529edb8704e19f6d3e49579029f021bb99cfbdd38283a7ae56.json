@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5e13ddddb1bdfb529edb8704e19f6d3e49579029f021bb99cfbdd38283a7ae56",
+  "description": "The subject has wavy, medium-length brown hair with a slight fringe. His face features a defined jawline and a neutral expression. He wears a black-and-gray striped shirt with a crew neck. A black sunglasses are visible on his face.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

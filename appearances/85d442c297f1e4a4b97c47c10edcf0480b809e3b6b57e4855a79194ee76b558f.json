@@ -1,0 +1,6 @@
+{
+  "source_sha256": "85d442c297f1e4a4b97c47c10edcf0480b809e3b6b57e4855a79194ee76b558f",
+  "description": "The woman has a short, straight bob with a fringe, dark in tone. She wears glasses, a layered beaded necklace, and a V-neck top with a textured fabric. Her smile reveals a bright, engaging expression.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

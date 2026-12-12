@@ -1,0 +1,6 @@
+{
+  "source_sha256": "32dc4cc3d9b428117079a5140d82e5c89b72ea23a31a29466defdee66ed86c42",
+  "description": "The hair is long, straight, and light brown with darker roots, falling over the face. The person has a soft, closed expression with a visible nose and lips. The upper garment is a dark, textured jacket with a high collar and a single visible button. The neck shows a small, dark, circular accessory.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8bf4c114c81e71176c530b0b6b3db95a2e01c897ce539d0a21a2947c14625aa6",
+  "description": "The woman has short, light brown hair with a slight wave, styled in a neat, straight bob. Her face features a bright smile, blue eyes, and a small mole on her left cheek. She wears a bright green goalkeeper jersey with a light blue pattern, a round neckline, and a yellow headband.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a62c89d8f7bacbad1f1475c80070ab70442eacc60c7a6fdb874ff7865f921340",
+  "description": "The man has short, dark brown hair with a slight wave, neatly combed. His facial features include a straight nose, light stubble, and a calm expression. He wears a gray plaid suit with a white shirt and a light blue patterned tie. A small gold pin is visible on his left lapel.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5dde1d9a631890d9a2696d9e45c45cb06286f933216ad0494241a931d214c07f",
+  "description": "The baby has a smooth, bald head with no visible hair, featuring light blue eyes and a small, round nose. The child wears a red, black, and white striped shirt with a round neckline and a visible button. The neck has a simple, rounded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

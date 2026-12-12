@@ -1,0 +1,6 @@
+{
+  "source_sha256": "22e7c50575d1d0c45662e096f434aba5f9056401287331032e10cc1feeacf27b",
+  "description": "The woman has short, dark hair styled in two buns on top of her head. Her face features a bright smile with defined eyes and a prominent nose. She wears a black leather jacket over a white and black patterned sweater with a V-neckline. A gold necklace with a small pendant is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

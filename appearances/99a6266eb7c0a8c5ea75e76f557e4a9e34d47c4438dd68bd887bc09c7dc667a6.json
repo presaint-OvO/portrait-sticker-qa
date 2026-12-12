@@ -1,0 +1,6 @@
+{
+  "source_sha256": "99a6266eb7c0a8c5ea75e76f557e4a9e34d47c4438dd68bd887bc09c7dc667a6",
+  "description": "The man has short, dark hair with a slightly wavy texture, cut neatly on the sides. His facial features include a prominent nose and a defined jawline, with a light stubble. He wears a white collared shirt with a high, stiff collar and a dark tie. A silver microphone is visible at his mouth.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

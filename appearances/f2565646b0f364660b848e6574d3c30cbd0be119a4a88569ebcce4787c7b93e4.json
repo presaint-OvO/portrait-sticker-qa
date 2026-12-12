@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f2565646b0f364660b848e6574d3c30cbd0be119a4a88569ebcce4787c7b93e4",
+  "description": "The woman has long, straight brown hair that falls past her shoulders. Her facial features include a straight nose, full lips, and a neutral expression. She wears a light blue knitted hat with small white dots, a black and blue striped scarf, and a white coat with a high collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

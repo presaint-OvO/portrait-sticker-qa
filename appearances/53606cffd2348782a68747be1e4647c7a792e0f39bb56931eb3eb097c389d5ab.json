@@ -1,0 +1,6 @@
+{
+  "source_sha256": "53606cffd2348782a68747be1e4647c7a792e0f39bb56931eb3eb097c389d5ab",
+  "description": "The woman has a smooth, straight hairline with a short, dark brown bob. Her face features a soft, oval shape with a gentle smile, dark eyes, and a small nose. She wears a black headscarf with a floral pattern in light gray, featuring a high, rounded neckline. A small, dark red accessory is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

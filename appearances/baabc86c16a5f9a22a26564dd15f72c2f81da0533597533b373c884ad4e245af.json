@@ -1,0 +1,6 @@
+{
+  "source_sha256": "baabc86c16a5f9a22a26564dd15f72c2f81da0533597533b373c884ad4e245af",
+  "description": "The subject has short, dark hair with a slight wave, visible only at the sides of the head. The face features a bright smile, with a visible toothy grin and a small, light-colored patch on the beanie. The person wears a dark V-neck t-shirt with a simple, unpatterned design. The neck shows a thin, dark collar, and the beanie has a small, light-colored logo on the front.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

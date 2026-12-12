@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ab02de40c355c9631f2a4f4b6e7812995892d365710d5d5bb4d47ccaf04e9d89",
+  "description": "The woman has short, dark hair with a slight wave, framing her face. She wears round glasses, a light-colored sweater with a V-neckline, and a dark scarf around her neck. Her expression is gentle, and she holds a small object in her hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

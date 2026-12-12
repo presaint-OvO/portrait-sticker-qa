@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1e8e187c369d568c9824f18237a83c72b13ab9a82782abe4293231fef3463f8c",
+  "description": "The child has short, neatly cut hair with a light brown color, slightly curved at the sides. The face features a bright smile with visible teeth, a small nose, and a round, expressive eye. The child wears a yellow sleeveless shirt with a cartoon character print and a round neckline. The neck is visible with a simple, rounded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

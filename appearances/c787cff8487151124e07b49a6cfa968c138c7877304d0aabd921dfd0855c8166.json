@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c787cff8487151124e07b49a6cfa968c138c7877304d0aabd921dfd0855c8166",
+  "description": "The boy has short, dark brown hair with a slightly tousled texture, cut in a neat, side-parted style. His facial features include a straight nose, a calm expression, and a small, subtle smile. He wears a two-toned shirt with an orange body and navy blue sleeves, featuring a grey Henley-style collar with three black buttons.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
