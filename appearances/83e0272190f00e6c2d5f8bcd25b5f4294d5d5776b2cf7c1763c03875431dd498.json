@@ -1,0 +1,6 @@
+{
+  "source_sha256": "83e0272190f00e6c2d5f8bcd25b5f4294d5d5776b2cf7c1763c03875431dd498",
+  "description": "The girl has long, wavy hair with a warm, reddish-brown hue, styled with a large pink flower accessory. Her face features bright blue eyes, a cheerful smile, and a small pink bow at her neck. She wears a blue and white striped shirt with a round neckline and a matching pink bow.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

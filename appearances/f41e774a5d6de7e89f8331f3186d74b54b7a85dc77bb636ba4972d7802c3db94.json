@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f41e774a5d6de7e89f8331f3186d74b54b7a85dc77bb636ba4972d7802c3db94",
+  "description": "The woman has long, wavy brown hair with a slight gradient to lighter brown at the ends. Her face features a bright smile, dark eyes, and a defined nose. She wears a gray t-shirt with a \"FounderFuel\" logo and a black lanyard around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

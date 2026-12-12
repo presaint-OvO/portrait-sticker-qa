@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9254332d49ccb6a51a0da52e0ff2ae809856ef5e2e041507f9b481ea5165f59a",
+  "description": "The boy has short, dark brown hair with a slightly rounded shape and a short length. His face features a gentle smile, rosy cheeks, and a prominent nose. He wears a gray shirt with horizontal stripes, a red collar, and a black headset around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

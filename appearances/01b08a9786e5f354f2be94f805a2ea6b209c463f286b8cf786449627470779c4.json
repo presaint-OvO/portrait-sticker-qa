@@ -1,0 +1,6 @@
+{
+  "source_sha256": "01b08a9786e5f354f2be94f805a2ea6b209c463f286b8cf786449627470779c4",
+  "description": "The rider has short, dark hair with a slight wave, a prominent nose, and a light stubble. He wears an orange racing jacket with a black collar and a circular patch on the sleeve. The neck has a black band with \"RACING\" text.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

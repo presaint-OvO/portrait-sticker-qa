@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e385cdc81601f766901f63e6150dae1780aa0864903a1c0ef8a0fc7884901fab",
+  "description": "The child has short, dark, curly hair with a natural texture. The face features a soft, youthful expression with a slightly open mouth and a gentle gaze. The child wears a bright pink shirt with small white polka dots and a ruffled collar. A small, shiny earring is visible on the left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

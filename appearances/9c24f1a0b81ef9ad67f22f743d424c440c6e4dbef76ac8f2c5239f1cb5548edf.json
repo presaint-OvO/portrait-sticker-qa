@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9c24f1a0b81ef9ad67f22f743d424c440c6e4dbef76ac8f2c5239f1cb5548edf",
+  "description": "The man has short, dark brown hair with a slightly spiky texture, neatly trimmed and angled forward. His facial features include a prominent nose, a straight mouth, and visible wrinkles around his eyes. He wears a maroon V-neck t-shirt with a faded, textured pattern and a small circular logo on the left chest. The neck is visible with a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

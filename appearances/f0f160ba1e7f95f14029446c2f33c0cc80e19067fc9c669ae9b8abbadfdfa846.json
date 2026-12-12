@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f0f160ba1e7f95f14029446c2f33c0cc80e19067fc9c669ae9b8abbadfdfa846",
+  "description": "The man has short, dark hair with a slightly textured, swept-back style. His facial features include a defined jawline and a focused expression. He wears a white sleeveless shirt with a blue diagonal stripe and a Nike logo on the chest. The neckline is rounded with a small, visible logo at the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

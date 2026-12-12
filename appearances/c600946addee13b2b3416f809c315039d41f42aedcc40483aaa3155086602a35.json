@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c600946addee13b2b3416f809c315039d41f42aedcc40483aaa3155086602a35",
+  "description": "The man has short, neatly styled hair with a light brown color, a well-groomed mustache, and a warm smile. He wears a dark suit jacket over a light blue and white striped shirt with a classic collar. A pair of black-rimmed glasses rests on his nose.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

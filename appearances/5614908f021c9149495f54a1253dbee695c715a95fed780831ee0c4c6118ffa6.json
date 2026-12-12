@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5614908f021c9149495f54a1253dbee695c715a95fed780831ee0c4c6118ffa6",
+  "description": "The man has short, dark hair with a distinct side part, styled neatly. His facial features include a strong jawline and a prominent nose, with a slight stubble. He wears a dark blue blazer over a vibrant orange shirt with a collar, and a black microphone is held near his mouth.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

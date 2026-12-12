@@ -1,0 +1,6 @@
+{
+  "source_sha256": "65e0136b3d9e7e2a316bae6d17bf80ac08d2518727d269cd72a984fed27e0d20",
+  "description": "The girl has shoulder-length, wavy blonde hair with a side braid secured by a silver clip. Her face features a soft smile, light brown eyes, and a small, rounded nose. She wears a plaid sweater with a white collar and red trim, and a small gold button is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

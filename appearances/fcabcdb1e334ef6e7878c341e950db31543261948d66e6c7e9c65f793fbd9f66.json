@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fcabcdb1e334ef6e7878c341e950db31543261948d66e6c7e9c65f793fbd9f66",
+  "description": "The boy has short, dark hair with a slightly wavy texture, cut to the middle of the head. His face features a prominent nose and wide eyes, with a slightly open mouth. He wears a plaid shirt over an orange t-shirt, with a collar visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

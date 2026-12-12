@@ -1,0 +1,6 @@
+{
+  "source_sha256": "920a29a690b2d5ada4aea4a3593466e93e9d6401bc9c08c26655e37cf7af74cc",
+  "description": "The woman has shoulder-length, wavy brown hair with a natural, soft texture. Her face features freckles, a gentle smile, and bright eyes. She wears a dark gray jacket with a high collar and a silver zipper. The neck has a visible black cord tied in a knot.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

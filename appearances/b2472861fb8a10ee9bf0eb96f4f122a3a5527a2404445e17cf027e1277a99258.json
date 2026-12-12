@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b2472861fb8a10ee9bf0eb96f4f122a3a5527a2404445e17cf027e1277a99258",
+  "description": "The girl has shoulder-length, wavy brown hair with a soft, natural texture. Her face features a gentle expression, with light blue eyes and a small, subtle smile. She wears a red dress with white polka dots and a ruffled neckline, and a red ribbon tied at the front of her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

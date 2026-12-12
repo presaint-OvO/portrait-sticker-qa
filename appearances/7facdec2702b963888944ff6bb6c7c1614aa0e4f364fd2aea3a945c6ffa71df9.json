@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7facdec2702b963888944ff6bb6c7c1614aa0e4f364fd2aea3a945c6ffa71df9",
+  "description": "The woman has short, wavy hair with light brown highlights, styled in a casual bun. Her facial features include a soft, neutral complexion, a gentle expression, and a small red hair clip on the side. She wears a bright yellow t-shirt with a green rectangular logo on the chest, a crew neck, and a red accessory at the back of her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

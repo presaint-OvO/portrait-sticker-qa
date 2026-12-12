@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ff25d933efc84d18b7e703f2220f02294bd8bbc7415b6f6e197065f6d0706652",
+  "description": "The man has short, wavy, salt-and-pepper hair with a slight curl at the front. His face features a warm smile, prominent cheekbones, and a neatly trimmed mustache. He wears a dark suit with a light pink shirt and a grey tie with small white polka dots. A single white rose boutonniere adorns his left lapel.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

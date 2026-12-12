@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bfcd262ed595a087dc9572b82c0d62859ab0ce9c4aebeaa86f92a463f118d16a",
+  "description": "The man has short, light brown hair with a slightly tousled texture. His facial features include a prominent nose and a wide, open mouth. He wears a brown jacket with a fleece-lined collar and a visible silver necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

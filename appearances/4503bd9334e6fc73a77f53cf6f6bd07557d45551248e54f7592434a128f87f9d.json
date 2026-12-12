@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4503bd9334e6fc73a77f53cf6f6bd07557d45551248e54f7592434a128f87f9d",
+  "description": "The man has short, dark hair with a slight wave, neatly styled. His facial features include a prominent nose and a serious expression. He wears a light brown uniform with a gold epaulette and a badge on the chest. The collar is high and the neck has a small, dark emblem.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

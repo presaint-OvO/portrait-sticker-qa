@@ -1,0 +1,6 @@
+{
+  "source_sha256": "187f53c98670c0e7d1986e9b6a9349d422a4f3ef32d14bf04f365fdb7c8d588f",
+  "description": "The person has a neatly styled, braided hairstyle with short, dark hair. They wear glasses with thin frames, and their face features a focused expression. The individual is wearing a textured, dark coat with a high collar and two visible buttons. The neck is covered by a dark, high-collared garment.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

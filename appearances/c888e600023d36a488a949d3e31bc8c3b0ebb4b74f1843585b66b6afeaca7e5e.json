@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c888e600023d36a488a949d3e31bc8c3b0ebb4b74f1843585b66b6afeaca7e5e",
+  "description": "The woman has short, wavy brown hair with a rounded shape, falling just past her ears. She wears round glasses, a light blue turtleneck under a white knitted sweater with a textured pattern. A name tag reads \"Ann Stackhouse\" on her sweater.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

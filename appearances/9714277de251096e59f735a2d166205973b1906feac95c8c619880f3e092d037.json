@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9714277de251096e59f735a2d166205973b1906feac95c8c619880f3e092d037",
+  "description": "The woman has short, wavy hair with gray and black tones, framing her face. She wears glasses with a blue frame, a black turtleneck under a gray jacket with leaf patterns, and a blue lanyard at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

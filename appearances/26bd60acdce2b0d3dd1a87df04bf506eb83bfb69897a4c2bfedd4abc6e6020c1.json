@@ -1,0 +1,6 @@
+{
+  "source_sha256": "26bd60acdce2b0d3dd1a87df04bf506eb83bfb69897a4c2bfedd4abc6e6020c1",
+  "description": "The man has a rounded, short haircut with a slight curve, appearing dark in tone. His facial features include a smooth forehead, a defined jawline, and a subtle smile. He wears a dark, hooded jacket with a high collar and a visible zipper. The neck has a thin, dark strap, possibly from a bag.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "dc032468eea22f9ca6d172806ecc6856204ca857b51819535664765b3dd23673",
+  "description": "The boy has short, light-brown hair with a slightly tousled texture, styled in a neat, upward-swept fashion. His face features a bright smile with visible teeth, a small mole on his left cheek, and a prominent nose. He wears a green and black striped shirt with a round neckline, and a dark blue jacket with a zipper on the left side.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

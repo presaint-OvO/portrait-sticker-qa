@@ -1,0 +1,6 @@
+{
+  "source_sha256": "22500308cd30f4f8c50384b16b488e9b700724703f93fafa13a20d89e10b1bb0",
+  "description": "The woman has long, straight dark hair that falls past her shoulders. She wears black-framed glasses, a black cardigan over a patterned blouse with a ruffled collar, and a red ribbon at her shoulder. Her smile reveals a bright, friendly expression.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

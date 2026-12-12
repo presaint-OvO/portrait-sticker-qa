@@ -1,0 +1,6 @@
+{
+  "source_sha256": "cad5b14b0dbad7faa909243b4ae0c9903c03d1e0205df052d8bd78b576e0f7b3",
+  "description": "The man has dark, neatly styled hair with a slight wave, cut short on the sides and longer on top. He wears a black North Face jacket with a gray collar and a silver zipper, and a pair of dark sunglasses.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

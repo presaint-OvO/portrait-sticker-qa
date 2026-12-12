@@ -1,0 +1,6 @@
+{
+  "source_sha256": "be9786b9a2a29ba9fa461fc8bdf4fd49b523d56c357efcc1b671372a2bd1063b",
+  "description": "The man has short, dark hair with a slightly curved shape, appearing dark brown. His face features a prominent nose, a visible mole on the forehead, and a slight smile. He wears a brown, patterned blazer with a notched collar and a white name tag at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "17194aeb3325d0c0c0eea31e7e69a58ff501f965ecfd5f67312b5b4201a3ce0d",
+  "description": "The woman has long, wavy brown hair that falls over her shoulders. Her face features a defined jawline, prominent cheekbones, and a neutral expression. She wears a knitted top with a pink, blue, and cream pattern and a round neckline. Her neck is visible, showing a smooth, unadorned skin tone.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

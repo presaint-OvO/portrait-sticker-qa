@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4b49b56c97162e45347e9a02dd89d80b5b58d4843f338e1cc4978cb7aae68180",
+  "description": "The woman has wavy, shoulder-length brown hair with a soft fringe. Her face features a subtle freckle on her right cheek and a gentle smile. She wears a black top with a colorful striped scarf featuring orange, red, and yellow tones, and a simple round neckline. A small blue hair clip is visible on her left side.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
