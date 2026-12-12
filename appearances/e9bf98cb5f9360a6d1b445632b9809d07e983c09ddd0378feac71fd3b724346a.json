@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e9bf98cb5f9360a6d1b445632b9809d07e983c09ddd0378feac71fd3b724346a",
+  "description": "The child has short, dark brown hair with a slightly tousled texture. His face features large, dark eyes and a small, rounded nose. He wears a red t-shirt with a graphic print and a crew neck. The neck has a visible green collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

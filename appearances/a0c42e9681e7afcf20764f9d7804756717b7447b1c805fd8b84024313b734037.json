@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a0c42e9681e7afcf20764f9d7804756717b7447b1c805fd8b84024313b734037",
+  "description": "The boy has short, straight brown hair with a slight fringe. His face features freckles, a soft smile, and a gentle expression. He wears a dark pinstriped shirt with a black collar and a small white emblem on the left chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

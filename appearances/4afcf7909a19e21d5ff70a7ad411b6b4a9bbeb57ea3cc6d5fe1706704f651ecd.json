@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4afcf7909a19e21d5ff70a7ad411b6b4a9bbeb57ea3cc6d5fe1706704f651ecd",
+  "description": "The man has short, dark brown hair with a slightly textured, spiky appearance. His facial features include a straight nose, light stubble, and a neutral expression. He wears a dark blue t-shirt with a simple crew neck. His neck is bare, showing no visible accessories.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

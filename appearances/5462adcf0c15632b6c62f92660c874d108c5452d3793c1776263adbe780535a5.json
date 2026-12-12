@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5462adcf0c15632b6c62f92660c874d108c5452d3793c1776263adbe780535a5",
+  "description": "The woman has long, straight hair with a slight wave, falling past her shoulders. Her face features a soft, neutral expression with a defined jawline and a subtle smile. She wears a dark, simple top with a round neckline and a delicate necklace with a small pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

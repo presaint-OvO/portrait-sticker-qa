@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9e1dfbcbae6bbf05cd5894f6579d23983df6bf2204fe8492ab24bc35ea819da6",
+  "description": "The man has short, graying hair with a slightly wavy texture, mostly dark brown with lighter streaks. His facial features include a prominent nose, a defined jawline, and a slight smile. He wears a light gray sweater with a black collar and cuffs, and a small silver earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

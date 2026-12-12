@@ -1,0 +1,6 @@
+{
+  "source_sha256": "23bdc823a98696f84e137cc1b64d6c0325f4fdb6dadf568bfe45b81996d6829f",
+  "description": "The woman has shoulder-length, dark brown hair with soft waves, framing her face. Her facial features include a straight nose, defined cheekbones, and a subtle smile. She wears a bright red blazer over a white top with a delicate pearl necklace and a blue lanyard around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

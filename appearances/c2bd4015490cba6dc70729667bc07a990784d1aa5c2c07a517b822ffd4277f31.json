@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c2bd4015490cba6dc70729667bc07a990784d1aa5c2c07a517b822ffd4277f31",
+  "description": "The woman has short, dark hair with a smooth, rounded shape and a slight wave. Her face features a warm smile, dark eyes, and a defined nose, with a small, round earring on her left ear. She wears a light gray tank top with a subtle pattern and a round neckline. The neck is visible, showing a smooth, natural curve.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

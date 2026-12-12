@@ -1,0 +1,6 @@
+{
+  "source_sha256": "85bce05084cd2be7da65ec55c8b49ed2928292b1646032414db0936f6a8bea25",
+  "description": "The boy has short, wavy brown hair with a slightly tousled look. His face features a round nose, soft cheeks, and a small, closed mouth. He wears a light green button-up shirt with a collar, and a brown jacket with a dark collar. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bc122ec1f5c5628daf11136bf253d6040a3516eae16a5451959a31780de135e7",
+  "description": "The woman has shoulder-length, wavy blonde hair with a soft, natural texture. Her face features a gentle smile, prominent nose, and a visible ear piercing. She wears a black jacket with a floral pattern, a red and white lei, and a colorful necklace. Her pineapple-shaped sunglasses and floral headband are clearly visible.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

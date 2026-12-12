@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0b5ebd41e77d182be233d0fd4a99b0baa060db04da67a7ac20d6baaf77771945",
+  "description": "The boy has short, dark hair with a slightly rounded shape, falling just past his ears. His face features a smooth complexion, dark eyes, and a small, natural smile. He wears a dark blue shirt with light gray shoulders and a V-neckline. An orange lanyard hangs around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

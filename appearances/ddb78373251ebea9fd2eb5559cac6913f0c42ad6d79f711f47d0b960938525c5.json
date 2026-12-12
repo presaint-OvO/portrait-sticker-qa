@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ddb78373251ebea9fd2eb5559cac6913f0c42ad6d79f711f47d0b960938525c5",
+  "description": "The man has short, dark hair with a slight curve, a prominent nose, and a subtle smile. He wears a black t-shirt with a white circular logo reading \"PITY LANGUAGE MERGING STUDIO\" and \"MORDENONE - ITALY,\" featuring a geometric design. The neckline is crew neck, and he wears a black cap.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

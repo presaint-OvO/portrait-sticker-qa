@@ -1,0 +1,6 @@
+{
+  "source_sha256": "37135e322e2202e7b34600ce13efa7b571682cbea396c3e9305f8f092e497681",
+  "description": "The child has short, dark brown hair with a slightly wavy texture and a small tuft on the top. The face features a round, calm expression with dark eyes and a small, closed mouth. The child wears a blue, short-sleeved shirt with a simple V-neckline. The neck has a visible dark, thin collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9d0f52bf42edbd18d10b248b2e7e95ad4e34e0dc56d8e14d318e90940c572b9b",
+  "description": "The woman has short, wavy hair in a light brown tone, with a soft, natural texture. Her face features a gentle smile, defined eyes, and a subtle nose, with a warm complexion. She wears a black and white patterned tank top with a low-cut neckline and a knitted headband.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

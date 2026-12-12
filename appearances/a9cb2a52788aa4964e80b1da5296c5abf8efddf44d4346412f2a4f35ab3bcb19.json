@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a9cb2a52788aa4964e80b1da5296c5abf8efddf44d4346412f2a4f35ab3bcb19",
+  "description": "The woman has a short, straight bob haircut with a straight fringe. Her face features a prominent nose and a defined mouth. She wears a dark blue blazer with a notched lapel and a black shirt. A black microphone is positioned in front of her.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

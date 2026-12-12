@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0ca76b38b196da07d9b81b33041d5eab1bd53d97fdb97b7a708fdee8e6c2bef2",
+  "description": "The man has short, neatly styled brown hair with a slight wave. His face features a prominent nose and a serious expression, with visible wrinkles around the eyes. He wears a white polo shirt with red trim on the collar and sleeves, and a circular logo on the chest. The shirt has a round neckline. He wears round, thin-framed glasses.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

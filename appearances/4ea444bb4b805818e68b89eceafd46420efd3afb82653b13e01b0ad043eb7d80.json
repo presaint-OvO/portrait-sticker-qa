@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4ea444bb4b805818e68b89eceafd46420efd3afb82653b13e01b0ad043eb7d80",
+  "description": "The child has short, straight brown hair with a slight fringe. Their face features a round nose, soft lips, and a calm expression. They wear a light pink hooded coat with a herringbone pattern and a small green tag on the chest. The coat has a rounded neckline and a visible toggle closure.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

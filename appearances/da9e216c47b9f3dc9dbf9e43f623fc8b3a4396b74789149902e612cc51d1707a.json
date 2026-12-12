@@ -1,0 +1,6 @@
+{
+  "source_sha256": "da9e216c47b9f3dc9dbf9e43f623fc8b3a4396b74789149902e612cc51d1707a",
+  "description": "The woman has long, straight brown hair that falls past her shoulders. Her facial features include a prominent nose and a slight smile, with visible freckles. She wears a plaid shirt with a collar, featuring pink, white, and blue tones. A small, dark button is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

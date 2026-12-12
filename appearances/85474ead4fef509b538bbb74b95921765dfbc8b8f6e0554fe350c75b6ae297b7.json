@@ -1,0 +1,6 @@
+{
+  "source_sha256": "85474ead4fef509b538bbb74b95921765dfbc8b8f6e0554fe350c75b6ae297b7",
+  "description": "The woman has light brown hair styled in a bun with loose strands framing her face. She wears black-rimmed glasses, a red spaghetti strap top, and a simple V-neckline. Her neck is visible with a thin, dark collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

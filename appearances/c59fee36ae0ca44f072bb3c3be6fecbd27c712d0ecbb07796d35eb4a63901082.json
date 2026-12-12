@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c59fee36ae0ca44f072bb3c3be6fecbd27c712d0ecbb07796d35eb4a63901082",
+  "description": "The woman has long, straight, light brown hair that falls over her shoulders. Her face features a soft smile, light brown eyes, and a small, subtle mole on her left cheek. She wears a white, long-sleeved shirt with fine vertical stripes and a classic collar. A small, pink floral detail is visible on the left side of her chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

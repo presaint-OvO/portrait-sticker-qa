@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5017dc67a843687dd9b0d09a1af36444ceebd746284ed0a7246a0b761f8bef25",
+  "description": "The woman has short, layered hair with a mix of dark brown and lighter highlights, styled in a neat bob. Her face features a warm smile, defined eyebrows, and a small mole on her left cheek. She wears a black sleeveless top with a round neckline, and a silver necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

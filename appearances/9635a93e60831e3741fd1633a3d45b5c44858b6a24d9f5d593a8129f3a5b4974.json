@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9635a93e60831e3741fd1633a3d45b5c44858b6a24d9f5d593a8129f3a5b4974",
+  "description": "The woman has long, straight dark brown hair that falls over her shoulders. She has a warm smile, light brown eyes, and a small nose. She wears a white tank top with a textured pattern and a black strap, and a thin gold necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

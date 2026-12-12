@@ -1,0 +1,6 @@
+{
+  "source_sha256": "eb6f4953ed6b4453f1aebb828f9e429c94744ef18e4944f4e2205b29e09615af",
+  "description": "The person has short, neatly trimmed hair with a dark, almost black color. Their facial features include a prominent nose, defined cheekbones, and a serious expression. They wear a simple, draped garment in varying shades of gray, with a high, rounded neckline. The neck is bare, showing no visible accessories.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

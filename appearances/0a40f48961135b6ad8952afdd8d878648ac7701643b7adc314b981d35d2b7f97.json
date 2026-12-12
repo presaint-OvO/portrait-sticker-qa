@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0a40f48961135b6ad8952afdd8d878648ac7701643b7adc314b981d35d2b7f97",
+  "description": "The baby has short, neatly styled hair with a slight wave, dark brown in color. The child's face features large, expressive eyes and a bright smile, with a small, round nose. The baby wears a light blue polo shirt with a white collar and a circular emblem on the chest that reads \"52.\"",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

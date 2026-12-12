@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4fa1ea366c0e2178439083c42a65d35e3e91aefb429a2ac8d086c47ebe4df48e",
+  "description": "The woman has short, curly, light brown hair with a rounded shape. Her face features a prominent nose, red lips, and a small earring. She wears a black jacket with a bright blue collar and a large, ornate necklace at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

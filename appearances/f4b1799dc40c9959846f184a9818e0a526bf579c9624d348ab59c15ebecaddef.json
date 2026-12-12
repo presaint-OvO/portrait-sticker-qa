@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f4b1799dc40c9959846f184a9818e0a526bf579c9624d348ab59c15ebecaddef",
+  "description": "The child has short, light-colored hair with a rounded top and a slightly wavy texture. The face features a soft, round nose and a calm expression. The child wears a dark vest over a plaid shirt with a collar, and the neck has a visible bow tie.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

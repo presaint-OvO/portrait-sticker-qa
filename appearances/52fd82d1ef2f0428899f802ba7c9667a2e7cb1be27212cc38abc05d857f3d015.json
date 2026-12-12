@@ -1,0 +1,6 @@
+{
+  "source_sha256": "52fd82d1ef2f0428899f802ba7c9667a2e7cb1be27212cc38abc05d857f3d015",
+  "description": "The woman has long, wavy hair with a mix of dark brown and lighter highlights, falling past her shoulders. Her face features a bright smile with defined eyes and a natural complexion. She wears a light-colored, sleeveless top with a simple V-neckline. A thin necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

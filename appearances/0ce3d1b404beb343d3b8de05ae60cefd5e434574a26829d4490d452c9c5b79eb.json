@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0ce3d1b404beb343d3b8de05ae60cefd5e434574a26829d4490d452c9c5b79eb",
+  "description": "The man has short, dark hair with a slightly tousled texture, falling just past his ears. His face features a warm smile, with a prominent nose and a light stubble. He wears a gray, collared shirt with a single button, and the neck shows a smooth, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

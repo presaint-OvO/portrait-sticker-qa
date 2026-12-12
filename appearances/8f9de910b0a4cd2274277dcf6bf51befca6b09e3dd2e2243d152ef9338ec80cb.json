@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8f9de910b0a4cd2274277dcf6bf51befca6b09e3dd2e2243d152ef9338ec80cb",
+  "description": "The hair is long, straight, and blonde, styled in a high ponytail with a red clip. The face features a small lip piercing and black-rimmed glasses. The upper garment is black with a red collar and a red-lined neckline. A headband with a symbol is visible at the forehead.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

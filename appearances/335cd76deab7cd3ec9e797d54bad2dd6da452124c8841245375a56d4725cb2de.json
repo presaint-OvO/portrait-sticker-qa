@@ -1,0 +1,6 @@
+{
+  "source_sha256": "335cd76deab7cd3ec9e797d54bad2dd6da452124c8841245375a56d4725cb2de",
+  "description": "The woman has shoulder-length, wavy blonde hair with a soft, natural wave. Her face features a defined jawline, prominent cheekbones, and a subtle smile. She wears a black-and-white patterned blouse with a V-neckline and a pearl necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

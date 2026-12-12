@@ -1,0 +1,6 @@
+{
+  "source_sha256": "cd883b58bb81bbda2399975c52733856157556ef856d83e930a882bd0156d53c",
+  "description": "The woman has shoulder-length, straight black hair with a smooth, sleek texture. Her face features a bright red lip, defined eyes, and a small diamond earring on her left ear. She wears a black sleeveless top with a shiny gold collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3fcbd17be559e8480c8e0616e355286f00ee838356e87665fc4d08a9cab0d057",
+  "description": "The man has a bald head with a short, thin hairline and dark brown hair on the sides. He has a mustache and a warm smile. He wears a dark brown suit jacket over a light-colored, button-up shirt with a collar. The neck shows a clean, white shirt collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

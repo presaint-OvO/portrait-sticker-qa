@@ -1,0 +1,6 @@
+{
+  "source_sha256": "720a4af4b8e6fdf2a315ad8726bd2c5bfbde83eb543f2bc7d9b01f13775d7a4e",
+  "description": "The baby has short, curly red hair, a round face with a wide smile, and a red-and-white striped jacket with a high collar. The jacket features a silver zipper and a small white tag with a red 'P' on the hat.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
