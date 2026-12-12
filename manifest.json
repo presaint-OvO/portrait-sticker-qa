@@ -4126,5 +4126,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-03/p0258_source.png",
     "sheet_sha256": "b40e102c48099e46cb4745151007f22cb6dae1787b93964eb48b5483cb7f19d0",
     "source_sha256": "ec75bebbec260125ac1e2cbe616fc7a2aba4204ca94557643640f7511c290cec"
+  },
+  {
+    "id": "p0259",
+    "category": "Woman",
+    "source_id": "v13_048914",
+    "author": "SPD Schleswig-Holstein",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c1.staticflickr.com/9/8204/8188003918_57551634d6_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/8e7fc60b8345db98_90842520.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task03",
+    "sheet": "sheets/p0259.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-03/p0259_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-03/p0259_source.png",
+    "sheet_sha256": "7cfdb4d27e9aca5c98a1854010c4d229124c0a23b360ecad35768aaaa48cf890",
+    "source_sha256": "43f70b13db40295965fbb11468720fe405b81bcd3dd3c7ecd5484b74b011003e"
   }
 ]
