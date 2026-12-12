@@ -1,0 +1,6 @@
+{
+  "source_sha256": "55b867fda0b1e0cd36a6dc899ea28b9a024581ceed0502ecc0b581797f698f4c",
+  "description": "The woman has long, wavy black hair that falls past her shoulders. Her face features a bright smile with visible teeth, a small nose, and a defined jawline. She wears a green V-neck top with a simple necklace featuring a small dark pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

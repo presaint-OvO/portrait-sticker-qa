@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ea37e61ff9be46694fff3351c24dcda27d8b7921c39fdc0f5689ae3ebbc4bfa4",
+  "description": "The woman has long, dark hair with a slight wave, falling over her shoulders. She wears a black hoodie with a crew neck, and her face features a warm smile, a defined nose, and a pair of sunglasses with brown lenses.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

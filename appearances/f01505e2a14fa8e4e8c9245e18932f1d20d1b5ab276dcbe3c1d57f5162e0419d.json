@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f01505e2a14fa8e4e8c9245e18932f1d20d1b5ab276dcbe3c1d57f5162e0419d",
+  "description": "The woman has shoulder-length, straight, light-brown hair with a straight fringe. She has a warm smile, visible laugh lines, and a small mole on her left cheek. She wears a dark brown, long-sleeved top with a V-neckline and a silver necklace with large, round beads.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

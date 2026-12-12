@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5905f58d00cf8d01cbf963110c290d2eb06dd7d2919203cc6ed53995b5c0ec67",
+  "description": "The child has short, light brown hair with a slightly wavy texture, falling just past the ears. Their face features wide, curious eyes and a small, open mouth. They wear a red long-sleeved shirt with a white patterned design and a round neckline. The neck is visible with a simple, round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

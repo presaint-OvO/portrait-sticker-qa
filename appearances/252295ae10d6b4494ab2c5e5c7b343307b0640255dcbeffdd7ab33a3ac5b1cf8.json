@@ -1,0 +1,6 @@
+{
+  "source_sha256": "252295ae10d6b4494ab2c5e5c7b343307b0640255dcbeffdd7ab33a3ac5b1cf8",
+  "description": "The man has short, dark hair with a slightly receding hairline, a mustache, and a goatee. He wears a black leather jacket with red sleeves, a white scarf wrapped around his neck, and a brown strap over his shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

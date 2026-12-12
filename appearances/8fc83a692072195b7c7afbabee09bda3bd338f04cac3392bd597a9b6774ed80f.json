@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8fc83a692072195b7c7afbabee09bda3bd338f04cac3392bd597a9b6774ed80f",
+  "description": "The woman has long, dark hair with a slight wave, falling over her shoulders. Her face features a prominent nose and a gentle smile, with a dark scarf wrapped around her neck. She wears a dark, textured garment with a high, rounded neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

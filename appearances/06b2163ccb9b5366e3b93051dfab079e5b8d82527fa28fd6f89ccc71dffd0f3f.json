@@ -1,0 +1,6 @@
+{
+  "source_sha256": "06b2163ccb9b5366e3b93051dfab079e5b8d82527fa28fd6f89ccc71dffd0f3f",
+  "description": "The woman has long, wavy dark brown hair that falls over her shoulders. Her face features defined eyes with dark eyeliner, a subtle lip color, and a neutral expression. She wears a white blazer with a V-neckline, and her neck is visible with a thin black strap.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

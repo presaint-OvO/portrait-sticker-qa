@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a1eed21483ccfff70b0a9a4b9d0e4e9ae7541d4268a8cd6644d3cef5e5c4cca7",
+  "description": "The baby has short, straight, light brown hair with a slight wave. The face features bright eyes, a wide smile showing small teeth, and a chubby cheeks. The child wears a pink and white striped cardigan with a round neckline and a single white button.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "960e255aa74d056ce0a4f6ce4121c8d74dc15c17edfcfe635116a5687d893b33",
+  "description": "The man has dark, slightly wavy hair pulled back from his forehead, with a short, textured appearance. His facial features include a prominent nose and a subtle smile, with a light stubble. He wears a plain gray t-shirt with a crew neck, and a thin white band is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

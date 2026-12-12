@@ -1,0 +1,6 @@
+{
+  "source_sha256": "75415abbe09132bb25c1d5017ca4126286a3cffbc04e34e153218d110cc83310",
+  "description": "The child has short, dark hair with a slight curl at the front, framing a round face with a prominent nose and dark eyes. The child wears a red beanie with \"NICE\" embroidered in white, a white collared shirt with a black-and-white striped tie, and a maroon sweater with a V-neckline. A blue backpack is visible behind the child.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

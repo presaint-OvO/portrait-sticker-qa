@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e8b24510cc6bae1f79351ea0f42d7c229c2e922296b0d8693dadcd9a8b796367",
+  "description": "The child has short, dark hair with a slightly wavy texture, cut to the middle of the head. His face features a gentle smile, dark eyes, and a small, rounded nose. He wears a red t-shirt with white text, a round neckline, and a visible collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

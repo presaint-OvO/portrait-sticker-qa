@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8a0207a763f56ee45b27e1701936cfcbeca67e768ee416c5f87cc9632507d4ff",
+  "description": "The man has short, dark hair with a slight curl at the temples, a mustache, and a gentle smile. He wears a red and white plaid shirt with a collar, a gold necklace, and a lanyard at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

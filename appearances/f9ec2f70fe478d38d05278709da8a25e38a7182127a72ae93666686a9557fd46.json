@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f9ec2f70fe478d38d05278709da8a25e38a7182127a72ae93666686a9557fd46",
+  "description": "The woman has dark, neatly styled hair with a slight wave, parted in the middle and falling to her shoulders. Her face features a soft smile, a red bindi on her forehead, and a subtle nose ring. She wears a light-colored sari with a geometric pattern in red, yellow, and green, draped over her shoulders. The sari has a simple, elegant neckline. A small, gold earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

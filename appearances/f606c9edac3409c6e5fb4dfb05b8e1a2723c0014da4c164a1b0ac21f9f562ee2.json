@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f606c9edac3409c6e5fb4dfb05b8e1a2723c0014da4c164a1b0ac21f9f562ee2",
+  "description": "The hair is voluminous, curly, and dark, with a textured, almost metallic sheen. The face features a pale complexion, dark eyes, and a soft pink lip, with a delicate, high-collared garment in light gray. The neck is adorned with a translucent, glowing blue circular accessory.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "665c648eebd7d6d8f0ec856bbfbdc16f53e8be8b826921ea202a2dcb7fc97faa",
+  "description": "The boy has short, neatly trimmed hair with a light brown color. His facial features include a small nose and a slightly open mouth, with a soft expression. He wears a white t-shirt with blue text that reads \"WHATEVER YOU THINK.\" The neckline is round, and the shirt has a simple design. He holds a colorful, rainbow swirl lollipop in his right hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

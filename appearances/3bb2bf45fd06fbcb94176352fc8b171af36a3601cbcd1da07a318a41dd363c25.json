@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3bb2bf45fd06fbcb94176352fc8b171af36a3601cbcd1da07a318a41dd363c25",
+  "description": "The baby has short, fine, light brown hair with a slightly wavy texture. The face features a bright smile, wide eyes, and a small, rounded nose. The baby wears a simple white top with a round neckline. The neck has a small, dark, circular mark.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

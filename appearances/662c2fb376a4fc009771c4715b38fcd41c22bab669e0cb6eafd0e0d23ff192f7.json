@@ -1,0 +1,6 @@
+{
+  "source_sha256": "662c2fb376a4fc009771c4715b38fcd41c22bab669e0cb6eafd0e0d23ff192f7",
+  "description": "The man has short, curly brown hair with a textured, tightly coiled appearance. His facial features include a warm smile, a prominent nose, and a defined jawline. He wears a black suit jacket with a white vest, a white shirt, and a white tie. A white rose boutonniere is pinned to his left lapel.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

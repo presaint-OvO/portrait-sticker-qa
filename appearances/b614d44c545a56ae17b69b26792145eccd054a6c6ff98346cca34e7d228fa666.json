@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b614d44c545a56ae17b69b26792145eccd054a6c6ff98346cca34e7d228fa666",
+  "description": "The woman has shoulder-length, wavy brown hair with a soft, natural texture. She wears a black top with a scoop neckline and subtle white trim along the shoulder straps. Her smile reveals a bright, friendly expression, and her neck features a delicate, thin necklace with a small pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

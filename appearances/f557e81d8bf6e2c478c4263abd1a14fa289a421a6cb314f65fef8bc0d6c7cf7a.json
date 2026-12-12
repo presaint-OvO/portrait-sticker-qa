@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f557e81d8bf6e2c478c4263abd1a14fa289a421a6cb314f65fef8bc0d6c7cf7a",
+  "description": "The woman has long, straight hair with reddish-brown highlights, falling past her shoulders. Her face features pale skin, dark eyes, and a slightly open mouth, with a neutral expression. She wears a dark brown knitted scarf wrapped around her neck, and a black top with a simple round neckline. A light brown strap is visible over her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9578b1aad4b8fd61439415aaf8645ec442ed3af854711ec89fa65d3511aae8e1",
+  "description": "The woman has long, straight brown hair that falls past her shoulders. Her face features a soft, closed expression with a visible nose and lips, and she wears a red knitted beanie. She is wearing a patterned shirt with a geometric design and a red strap over her shoulder. A black microphone is positioned near her mouth.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

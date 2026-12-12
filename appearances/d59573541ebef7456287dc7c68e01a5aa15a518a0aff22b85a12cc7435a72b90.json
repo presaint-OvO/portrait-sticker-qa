@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d59573541ebef7456287dc7c68e01a5aa15a518a0aff22b85a12cc7435a72b90",
+  "description": "The boy has short, wavy brown hair with a fringe that falls over his forehead. His eyes are dark and expressive, with a slight upward gaze. He wears a blue swimsuit with a patterned design and a round neckline. A small, dark accessory is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

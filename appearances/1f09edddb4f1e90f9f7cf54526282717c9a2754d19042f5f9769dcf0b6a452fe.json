@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1f09edddb4f1e90f9f7cf54526282717c9a2754d19042f5f9769dcf0b6a452fe",
+  "description": "The baby has short, light brown hair with a rounded top and a slightly wavy texture. The face features large, dark eyes, a small nose, and a subtle smile. The baby wears a blue denim overall with a high collar and a small white tag at the front. A small white earring is visible on the left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

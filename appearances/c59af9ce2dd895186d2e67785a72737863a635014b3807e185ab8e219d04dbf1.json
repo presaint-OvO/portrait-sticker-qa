@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c59af9ce2dd895186d2e67785a72737863a635014b3807e185ab8e219d04dbf1",
+  "description": "The boy has short, dark brown hair with a slightly tousled texture. His face features a prominent nose and a small, visible ear piercing. He wears a bright yellow-green vest with a red star emblem and a black collar. A white band is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

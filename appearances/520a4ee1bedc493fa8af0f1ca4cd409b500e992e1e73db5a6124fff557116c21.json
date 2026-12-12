@@ -1,0 +1,6 @@
+{
+  "source_sha256": "520a4ee1bedc493fa8af0f1ca4cd409b500e992e1e73db5a6124fff557116c21",
+  "description": "The woman has brown hair pulled back into a ponytail, with a smooth, straight texture. Her face features a defined jawline, light freckles, and a subtle smile. She wears a dark gray blazer with a V-neckline and a delicate silver chain necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

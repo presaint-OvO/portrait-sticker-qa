@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f1cb8f259b1d0345cfce76d7dd444145f6f4be3698fb3d5bf30b1b2c871215f4",
+  "description": "The man has short, graying hair with a slight wave, mostly light brown. His face features a prominent nose and a faint smile, with a visible ear and a dark suit. The suit is dark blue with a subtle pattern, and the collar is white. A blue tie with a geometric design is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

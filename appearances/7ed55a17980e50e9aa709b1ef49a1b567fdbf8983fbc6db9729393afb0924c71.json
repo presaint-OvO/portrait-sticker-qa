@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7ed55a17980e50e9aa709b1ef49a1b567fdbf8983fbc6db9729393afb0924c71",
+  "description": "The man has short, dark hair with a slight curl at the sides, a goatee, and a mustache. He wears a light gray t-shirt with a black circular graphic and the word \"HEMP\" on it, featuring a geometric pattern. A black necklace with a small pendant is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

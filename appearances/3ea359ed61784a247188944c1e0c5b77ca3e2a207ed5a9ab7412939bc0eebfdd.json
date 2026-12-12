@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3ea359ed61784a247188944c1e0c5b77ca3e2a207ed5a9ab7412939bc0eebfdd",
+  "description": "The woman has dark brown hair pulled back into a neat ponytail, with a smooth, straight texture. Her face features a defined jawline, a subtle smile, and a small, round earring. She wears a dark jacket with a high collar, and a white scarf is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

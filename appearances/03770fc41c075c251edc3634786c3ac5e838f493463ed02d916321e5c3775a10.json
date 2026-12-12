@@ -1,0 +1,6 @@
+{
+  "source_sha256": "03770fc41c075c251edc3634786c3ac5e838f493463ed02d916321e5c3775a10",
+  "description": "The child has short, reddish-brown hair with a slightly wavy texture. His face features a prominent nose and a slightly furrowed brow, with a small, round ear visible. He wears a light blue long-sleeved shirt with a boat graphic and a crew neck. The neck has a simple, rounded neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

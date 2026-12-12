@@ -1,0 +1,6 @@
+{
+  "source_sha256": "10a6d1d8c08d766db9b027a37b94cb6046f89caa7f22eca1baff8db67f229432",
+  "description": "The woman has long, dark, wavy hair that falls over her shoulders. Her face features a strong, defined jawline and dark eyes, with a subtle, neutral expression. She wears a bright yellow, draped garment with a single, wide neckline. The neck is bare, with no visible accessories.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

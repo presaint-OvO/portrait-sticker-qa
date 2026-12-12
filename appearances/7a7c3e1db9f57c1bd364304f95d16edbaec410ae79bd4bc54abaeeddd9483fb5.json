@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7a7c3e1db9f57c1bd364304f95d16edbaec410ae79bd4bc54abaeeddd9483fb5",
+  "description": "The child has wavy, shoulder-length hair with a warm, golden-brown hue. Their face features a bright smile, visible braces, and a gentle gaze. They wear a dark, patterned jacket with a neon yellow zipper and a small logo on the chest. The neck has a black, round collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

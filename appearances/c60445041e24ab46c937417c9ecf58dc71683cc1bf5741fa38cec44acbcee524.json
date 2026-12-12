@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c60445041e24ab46c937417c9ecf58dc71683cc1bf5741fa38cec44acbcee524",
+  "description": "The man has neatly styled, medium-length brown hair with a slight wave, swept back from his forehead. His facial features include a light stubble, a straight nose, and a calm expression. He wears a gray pinstripe suit with a light blue shirt and a dark tie. A small black clip is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f8abd72d7f8604227e1baadc7a7c318498384601d5ed8cf885eb113bde16831d",
+  "description": "The woman has shoulder-length, wavy brown hair with a soft, natural texture. Her face features a warm smile, bright eyes, and a small, visible earring. She wears a black polo shirt with a yellow lanyard around her neck, and a small red logo on the left chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

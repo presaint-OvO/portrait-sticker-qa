@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3b9838626c0d8c6436df74d1ec62e384056d15f9f65a7124aa2bbdeb36df02b1",
+  "description": "The woman has wavy, shoulder-length dark brown hair with a natural curl pattern. Her face features a warm smile, light freckles, and a defined nose, with a small gold earring visible on her left ear. She wears a black turtleneck sweater with a high, rounded neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
