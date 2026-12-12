@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9f566c40f6124794175ece6488035ea86f4035e0b10e7a58354ceffd0d900786",
+  "description": "The woman has shoulder-length, wavy brown hair with a natural, soft texture. Her face features a warm smile, defined eyebrows, and a gentle expression. She wears a black lace top with a V-neckline and silver hoop earrings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

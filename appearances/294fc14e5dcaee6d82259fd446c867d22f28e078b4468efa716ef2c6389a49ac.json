@@ -1,0 +1,6 @@
+{
+  "source_sha256": "294fc14e5dcaee6d82259fd446c867d22f28e078b4468efa716ef2c6389a49ac",
+  "description": "The woman has shoulder-length, wavy blonde hair with a soft wave. Her face features wide eyes, a bright smile, and a prominent nose. She wears a red jacket with a high collar and a gray scarf around her neck. A black beanie with a gray feather detail is on her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

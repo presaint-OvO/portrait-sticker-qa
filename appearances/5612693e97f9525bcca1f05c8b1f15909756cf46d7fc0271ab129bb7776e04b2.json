@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5612693e97f9525bcca1f05c8b1f15909756cf46d7fc0271ab129bb7776e04b2",
+  "description": "The woman has long, wavy black hair with a straight fringe. Her face features bold red lipstick, defined eyes, and a prominent gold mesh necklace. She wears a black leather jacket with a deep V-neckline and large gold leaf earrings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "edd753a2a1b08e3b25eb9eb06c947cc48512e67f79e558c6779fd3ea84d8de13",
+  "description": "The child has short, dark hair with a straight fringe and a slightly messy top. The face features a wide smile, bright eyes, and a small nose. The child wears a dark blue shirt with a cartoon character and yellow splatter patterns, featuring a round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

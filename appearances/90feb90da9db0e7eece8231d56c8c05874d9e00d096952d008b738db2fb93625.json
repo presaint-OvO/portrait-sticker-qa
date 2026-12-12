@@ -1,0 +1,6 @@
+{
+  "source_sha256": "90feb90da9db0e7eece8231d56c8c05874d9e00d096952d008b738db2fb93625",
+  "description": "The boy has spiky, dark hair that is short and styled upward. His face features a prominent nose and a slightly furrowed brow. He wears a red and black polo shirt with a white collar and a yellow emblem on the chest. The neck has a white collar with a small black button.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

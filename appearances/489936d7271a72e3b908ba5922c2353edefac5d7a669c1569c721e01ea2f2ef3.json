@@ -1,0 +1,6 @@
+{
+  "source_sha256": "489936d7271a72e3b908ba5922c2353edefac5d7a669c1569c721e01ea2f2ef3",
+  "description": "The woman has short, wavy blonde hair with a natural, slightly tousled texture. Her face features a gentle smile, light blue eyes, and a soft, natural complexion. She wears a light pink, short-sleeved top with a V-neckline. A blue lanyard with \"EIBSCO\" text and a small silver pendant hangs around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

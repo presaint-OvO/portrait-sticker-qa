@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f6d0df7f6f77f6411f1642e68ca723fa66bde9619a494eb9a962918a25db7d58",
+  "description": "The child has short, wavy brown hair with a green ribbon tied in a bun. Their face features large, dark eyes and a small, neutral expression. They wear a dark blue t-shirt with a white graphic on the chest and a black strap across the shoulder. A white, circular clasp is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

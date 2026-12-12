@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ba125e4ee9889614ff3d0478eefb22bad26241e9a81f36ae460d2c9b48d7a274",
+  "description": "The woman has long, wavy hair with a natural, dark tone, falling past her shoulders. Her facial features include a nose ring and a soft, contemplative expression. She wears a dark, simple top with a round neckline, and a thin necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

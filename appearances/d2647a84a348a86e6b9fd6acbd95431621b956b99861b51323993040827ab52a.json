@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d2647a84a348a86e6b9fd6acbd95431621b956b99861b51323993040827ab52a",
+  "description": "The woman has short, straight, light-brown hair with a slight wave at the front. She wears dark-framed glasses and a black zip-up jacket over a blue top. Her neck is visible with a smooth, slightly rounded contour.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

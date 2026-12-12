@@ -1,0 +1,6 @@
+{
+  "source_sha256": "168f6ebf0505394afe6834b3d0d66c7ba2f71ab84c823ca764b8deedc9656123",
+  "description": "The woman has long, straight dark hair with a slight wave, falling over her shoulders. Her face features defined eyes, a subtle nose, and a soft expression. She wears a black ruffled top with a high, textured collar. A small, simple earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

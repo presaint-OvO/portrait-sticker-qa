@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f3193159e75136870ee3ede1fd098780c86311838f1a98fb0c4c01b7e4a1b7d9",
+  "description": "The man has short, neatly styled hair with a light gray color, showing a slight wave. He wears a dark gray suit with a red and white polka-dotted tie, a white collared shirt, and a black-framed pair of glasses. The neck is visible with a white shirt collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

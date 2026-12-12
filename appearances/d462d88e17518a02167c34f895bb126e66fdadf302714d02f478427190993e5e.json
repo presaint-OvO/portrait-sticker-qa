@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d462d88e17518a02167c34f895bb126e66fdadf302714d02f478427190993e5e",
+  "description": "The woman has long, wavy brown hair with a straight fringe. Her blue eyes are prominent, and she wears a dark, vertically striped blouse with a ruffled neckline. The neck features a simple, dark collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

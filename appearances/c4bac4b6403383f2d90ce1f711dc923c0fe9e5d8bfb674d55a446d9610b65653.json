@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c4bac4b6403383f2d90ce1f711dc923c0fe9e5d8bfb674d55a446d9610b65653",
+  "description": "The baby has short, fine, light brown hair with a slightly rounded top. The face features large, dark eyes, a small nose, and a soft smile. The baby wears a red, ruffled vest over a white shirt with a rounded neckline. A small gold earring is visible on the left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

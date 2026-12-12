@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f6143a2a132449a20084be26ea5ce5132905e5037e2985fa526e7f47e3ade380",
+  "description": "The hair is short, wavy, and dark, with a slightly tousled texture. The face features a neutral expression, a defined jawline, and a subtle stubble. The shirt is dark, with a simple crew neck. A thin necklace is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

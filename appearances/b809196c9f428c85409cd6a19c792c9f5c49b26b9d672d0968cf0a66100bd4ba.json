@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b809196c9f428c85409cd6a19c792c9f5c49b26b9d672d0968cf0a66100bd4ba",
+  "description": "The baby has short, fine, dark hair with a slight wave. The face features large, dark eyes, a small nose, and a slightly chubby cheeks. The baby wears a light-colored sleeveless top with pink polka dots and a round neckline. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

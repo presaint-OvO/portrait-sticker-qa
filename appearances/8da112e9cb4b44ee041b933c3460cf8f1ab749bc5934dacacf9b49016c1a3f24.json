@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8da112e9cb4b44ee041b933c3460cf8f1ab749bc5934dacacf9b49016c1a3f24",
+  "description": "The boy has short, dark hair with a slightly wavy texture, falling just past his ears. His face features a prominent nose and a small, open mouth with visible teeth. He wears a high-collared turtleneck sweater in dark tones with a horizontal stripe pattern. A fabric blindfold covers his eyes, with a visible strap around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "78b5fa51a3c9323f8ba23343778c0440b0d5d3ce06dad08eb7f529e66bbee7c7",
+  "description": "The baby has short, fine hair with a light brown color, neatly styled and slightly tousled. The child's face features bright blue eyes, a wide smile showing small teeth, and a chubby cheeks. The baby wears a dark blue plaid jumper with a high collar, and the neck is covered by a black turtleneck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

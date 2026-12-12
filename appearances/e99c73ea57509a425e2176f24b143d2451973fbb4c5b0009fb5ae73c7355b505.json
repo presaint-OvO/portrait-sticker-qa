@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e99c73ea57509a425e2176f24b143d2451973fbb4c5b0009fb5ae73c7355b505",
+  "description": "The man has a receding hairline with short, light brown hair on the sides and a thin fringe. He wears thin-rimmed glasses, a black t-shirt with a crew neck, and a visible necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

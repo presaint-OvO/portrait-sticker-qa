@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a0f13ce57b64531d212ed31b610166908242810e4e8ff5de6aa7f06d9fa007a3",
+  "description": "The baby has a smooth, bald head with no visible hair, featuring light skin tones and bright blue eyes. The child wears a red and gray striped sweater with a round neckline, and the neck is visible with a soft, rounded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

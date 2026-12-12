@@ -1,0 +1,6 @@
+{
+  "source_sha256": "97471cf1e0a3d01eb80e5deaba21ce82889e3e242df9fc63e729cdf9cacca386",
+  "description": "The woman has shoulder-length, straight brown hair with bangs framing her face. Her facial features include soft, defined eyes and a gentle smile. She wears a white sleeveless top with a red circular logo on the shoulder. A silver necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

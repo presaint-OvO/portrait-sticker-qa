@@ -1,0 +1,6 @@
+{
+  "source_sha256": "72b4379b8b26b9b950e43b8005f9b708a5a0f356c9908d0dee06dff4f3238ca8",
+  "description": "The man has dark, wavy hair that falls to his jawline, with a slight side part. His facial features include a strong jawline, a defined nose, and a serious expression. He wears a dark, high-collared jacket with a subtle texture. The neck is visible, showing a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

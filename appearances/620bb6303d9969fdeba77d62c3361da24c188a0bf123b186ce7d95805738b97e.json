@@ -1,0 +1,6 @@
+{
+  "source_sha256": "620bb6303d9969fdeba77d62c3361da24c188a0bf123b186ce7d95805738b97e",
+  "description": "The man has short, dark hair with a neatly trimmed fade, a light beard, and a prominent mustache. He wears a royal blue collared shirt with a textured red bracelet on his left wrist. The collar is buttoned, and the neck has a visible white button.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "85addd1af3a3d1a7d4c4c7863d9d4d7660f5ab789e9d8df99e2d566da77ac007",
+  "description": "The child has short, dark brown hair with a straight fringe. Their face features a prominent nose and a slightly downturned mouth. The garment is a blue and white patterned shirt with a V-neckline and floral embroidery. A small red flower is visible on the right shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

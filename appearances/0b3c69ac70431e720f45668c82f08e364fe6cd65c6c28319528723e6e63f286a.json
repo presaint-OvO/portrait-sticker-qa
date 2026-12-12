@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0b3c69ac70431e720f45668c82f08e364fe6cd65c6c28319528723e6e63f286a",
+  "description": "The woman has shoulder-length, wavy blonde hair with a soft, natural texture. Her face features a defined jawline, full lips, and a subtle nose, with a gentle expression. She wears a light-colored, lace-trimmed blouse with an intricate floral pattern and a high, ornate neckline. The neck is adorned with a delicate lace collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

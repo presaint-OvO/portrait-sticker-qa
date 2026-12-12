@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8a930ac93dbfe5b6dca4ba07f7311421ecf12ede35db2b32b8c22540124fe643",
+  "description": "The baby has short, fine, light-blonde hair with a rounded top and a slightly curved fringe. The face features a soft, round nose, wide dark eyes, and a subtle smile. The baby wears a light blue bib with a colorful hamburger print, a white long-sleeved shirt, and a rounded neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

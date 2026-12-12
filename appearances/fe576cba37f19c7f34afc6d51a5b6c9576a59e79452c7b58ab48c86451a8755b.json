@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fe576cba37f19c7f34afc6d51a5b6c9576a59e79452c7b58ab48c86451a8755b",
+  "description": "The man has short, dark brown hair with a slightly tousled texture. He wears glasses with dark frames and a light-colored shirt under a brown, buttoned fleece jacket with a collar. The neck shows a plaid shirt collar peeking out from under the jacket.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

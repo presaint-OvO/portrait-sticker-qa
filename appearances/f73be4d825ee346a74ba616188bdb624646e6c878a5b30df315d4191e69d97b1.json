@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f73be4d825ee346a74ba616188bdb624646e6c878a5b30df315d4191e69d97b1",
+  "description": "The child has curly, dark brown hair that is short and voluminous, framing their face. Their eyes are dark and expressive, with a slightly furrowed brow. They wear a blue denim jacket with a collar, layered over a striped shirt. The jacket has gold buttons and a visible collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

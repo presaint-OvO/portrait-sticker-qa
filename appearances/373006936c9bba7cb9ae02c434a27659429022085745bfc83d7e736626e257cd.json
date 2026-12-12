@@ -1,0 +1,6 @@
+{
+  "source_sha256": "373006936c9bba7cb9ae02c434a27659429022085745bfc83d7e736626e257cd",
+  "description": "The woman has dark, wavy hair that falls to her shoulders, with a rich, deep red hue. She wears a textured, magenta hat with a decorative flower, and her face features black markings around her eyes and mouth. Her upper garment is a red scarf with a subtle pattern, and the neckline is a simple, folded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

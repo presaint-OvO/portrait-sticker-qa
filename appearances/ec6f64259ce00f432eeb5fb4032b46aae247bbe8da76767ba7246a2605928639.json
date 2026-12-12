@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ec6f64259ce00f432eeb5fb4032b46aae247bbe8da76767ba7246a2605928639",
+  "description": "The man has short, dark hair with a slight fade, a neatly trimmed goatee, and a warm smile. He wears a light blue and white checkered button-up shirt with a collar, and a name tag on his left chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
