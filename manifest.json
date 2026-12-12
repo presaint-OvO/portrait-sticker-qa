@@ -48,6 +48,38 @@
     "source_sha256": "6336b7d0b1c9a2343c8a175271dcd5d7a7b493fd3f357610af545762cce0d8ee"
   },
   {
+    "id": "p0004",
+    "category": "Man",
+    "source_id": "v13_045767",
+    "author": "U.S. Department of Agriculture",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm2.staticflickr.com/7054/6789937956_66e93843fd_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/4e7d00d525b00cd1_6c4c3ee1.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0004.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0004_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0004_source.png",
+    "sheet_sha256": "8282918170e7871a56c098134c1563db2b84284eaa3a36221601552f74447dd8",
+    "source_sha256": "b7fb234114cf2064f3999a656c38bef47a61c2e54784d3e7de38bab810bcecea"
+  },
+  {
+    "id": "p0005",
+    "category": "Man",
+    "source_id": "v13_045744",
+    "author": "eleanor.harvie",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c4.staticflickr.com/5/4021/4276101615_b1ed239912_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/4c724863b1413b8b_29ec695f.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0005.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0005_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0005_source.png",
+    "sheet_sha256": "3f625280fdcab4ced2e3286e7e40d44c9e514f9b308dfd167d03752ef79fb409",
+    "source_sha256": "01b3fdc79f2ac0c30a834d3d4564511b6112b38c2eee85851853ee30d4e0236c"
+  },
+  {
     "id": "p0006",
     "category": "Boy",
     "source_id": "v13_041616",
@@ -62,5 +94,37 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0006_source.png",
     "sheet_sha256": "c2bd53a6996ce030616760e2232e61995140bdf6ffa63ae2e8e88099ba545652",
     "source_sha256": "a33b352b90ef52f970be3f12c273534cf8627a4252a14ab584bfe2d1583e1479"
+  },
+  {
+    "id": "p0007",
+    "category": "Girl",
+    "source_id": "v13_042762",
+    "author": "Bin.Híp",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c4.staticflickr.com/9/8088/8531490324_0c2bfa1a91_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/1687cd3948fd092b_445f368a.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0007.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0007_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0007_source.png",
+    "sheet_sha256": "3a0d576644d8dda1717ff5893e170936e542eff5f40ec07d5df272bb84776512",
+    "source_sha256": "765e4feb60fb7b51e9a3b41c9aac9a770dc12813913fb89afac6861879bee01a"
+  },
+  {
+    "id": "p0008",
+    "category": "Girl",
+    "source_id": "v13_043018",
+    "author": "Glenn Harper",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c1.staticflickr.com/1/27/49542925_1e0de9f4c4_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/2c7006ca579cc188_8fd923df.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0008.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0008_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0008_source.png",
+    "sheet_sha256": "84218a04792e23b80c7661d7de0c3082af85ea7b41732513f231d111921a89ff",
+    "source_sha256": "ef6c9dfdeaf5b0b6b73fbc6102be28081f88d735840314d97dbbc6bfd031767d"
   }
 ]
