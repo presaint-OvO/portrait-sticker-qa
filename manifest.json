@@ -3886,5 +3886,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-03/p0243_source.png",
     "sheet_sha256": "665bea129fe48d9686f1ab0653f5b3258b1240e4d4cda5f82f4779034924c65b",
     "source_sha256": "e75e1ffc29f24e81338e9e1cf29e7da7c9fc480d3927e819e680668f06999477"
+  },
+  {
+    "id": "p0244",
+    "category": "Boy",
+    "source_id": "v13_040802",
+    "author": "dadblunders",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c4.staticflickr.com/9/8115/8644714224_eaf295d438_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/51289568cdc9da9b_cb62e8ed.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task03",
+    "sheet": "sheets/p0244.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-03/p0244_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-03/p0244_source.png",
+    "sheet_sha256": "0ce93e3f4ea9019e3dcc59aa1445ab497df42179f3f09859125ebb5e8548ee7d",
+    "source_sha256": "2d98329a27ba3ba2228febe1a1bbaa4ea8403d1b901f40b23aec6cd50ea3e5ee"
   }
 ]
