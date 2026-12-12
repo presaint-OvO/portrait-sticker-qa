@@ -183,8 +183,12 @@ def publish(repo):
     run("git", "add", "--", *public)
     if run("git", "diff", "--cached", "--name-only"):
         run("git", "commit", "-m", f"Publish annotation pages and {len(rows)} verified sheets")
-    run("git", "push", "origin", "HEAD:main")
     local_head = run("git", "rev-parse", "HEAD")
+    try:
+        run("git", "push", "origin", "HEAD:main")
+    except subprocess.TimeoutExpired:
+        # The remote can already have accepted the commit when the client times out.
+        print("Checking GitHub's published commit after push timeout", flush=True)
     online = releases.session.get(f"{releases.url}/git/ref/heads/main", timeout=30)
     online.raise_for_status()
     if online.json()["object"]["sha"] != local_head:

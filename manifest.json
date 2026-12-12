@@ -16,6 +16,38 @@
     "source_sha256": "19137e2d5601d8424cd32f4d860695f1511069cb708d092ad36d605229aba3bf"
   },
   {
+    "id": "p0002",
+    "category": "Boy",
+    "source_id": "v13_041964",
+    "author": "Elin B",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm8.staticflickr.com/1026/548286742_0803b79f92_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/c243d04adf161e87_91c3858c.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0002.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0002_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0002_source.png",
+    "sheet_sha256": "b943bfe310f649be2152501d53150bd79b33d7ed394ed8687dc49c5cbf8c00cb",
+    "source_sha256": "5bd2d8c136874391215c67e25f28a726edf2856e50f866394914347127464af6"
+  },
+  {
+    "id": "p0003",
+    "category": "Girl",
+    "source_id": "v13_044333",
+    "author": "Linusblanket17",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c5.staticflickr.com/8/7641/16810167161_3c46fd8cb5_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/b50c72192b5d67bc_cb176d72.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0003.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0003_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0003_source.png",
+    "sheet_sha256": "55279b4c5a2329435a5922b612ca93da3f9a0c25540c4a06aec3c0be2dd11668",
+    "source_sha256": "6336b7d0b1c9a2343c8a175271dcd5d7a7b493fd3f357610af545762cce0d8ee"
+  },
+  {
     "id": "p0006",
     "category": "Boy",
     "source_id": "v13_041616",
