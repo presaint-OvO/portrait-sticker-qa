@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d6c5d13c7c73bf091482f60e855c3f8d2efdaeee8e63fc260856410b87532e79",
+  "description": "The girl has short, dark hair with a red bow, styled in a neat, slightly tousled manner. Her facial features include wide eyes and a slightly open mouth, with a soft, natural complexion. She wears a pink top under a light-colored jacket with a fuzzy collar and a visible white undershirt at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

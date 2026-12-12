@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6656bd4d30b0790cb148830b4321ab9f5c11bf474776b0a43e695d7502d4376e",
+  "description": "The man has short, neatly styled black hair with a slight fade on the sides. He has a warm smile, a well-defined jawline, and a light stubble. He wears a plaid shirt with red, beige, and white tones, a collarless neckline, and a red lanyard with \"VISITOR\" printed on it. A small red rose is pinned to his shirt.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b43e8b3d7871f4b5d52ac7498d497cee918fb93f866f20f3731f4aaabcfe4fbc",
+  "description": "The child has short, straight, light brown hair with a fringe. Their face features a round nose, small eyes, and a slightly open mouth. They wear a blue smock with a rounded neckline and a green paint splatter on the left arm.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

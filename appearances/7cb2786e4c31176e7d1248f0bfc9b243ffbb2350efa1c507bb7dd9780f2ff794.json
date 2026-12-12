@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7cb2786e4c31176e7d1248f0bfc9b243ffbb2350efa1c507bb7dd9780f2ff794",
+  "description": "The woman has a classic, curled bob with short, dark hair. Her face features defined blue eyes, red lipstick, and a small mole on her left cheek. She wears a white, draped gown with a V-neckline and gold earrings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

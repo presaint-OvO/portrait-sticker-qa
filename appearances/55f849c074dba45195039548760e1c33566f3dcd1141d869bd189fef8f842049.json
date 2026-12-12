@@ -1,0 +1,6 @@
+{
+  "source_sha256": "55f849c074dba45195039548760e1c33566f3dcd1141d869bd189fef8f842049",
+  "description": "The woman has short, wavy hair with a light brown base and blue highlights, framing her face. Her eyes are dark, with prominent eyeliner, and her mouth is open in an expressive gesture. She wears a blue dress with a black fur collar and a high, rounded neckline. A dark blue headband with a blue feather accent is visible.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

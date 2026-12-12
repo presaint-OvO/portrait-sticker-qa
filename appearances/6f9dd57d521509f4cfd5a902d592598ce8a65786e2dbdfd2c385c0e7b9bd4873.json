@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6f9dd57d521509f4cfd5a902d592598ce8a65786e2dbdfd2c385c0e7b9bd4873",
+  "description": "The man has a receding hairline with short, light brown hair on the sides and a thin, dark mustache. His facial features include a prominent nose and a slight goatee. He wears a dark gray fleece jacket with a high collar and a visible zipper. A pair of sunglasses rests on his head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "227c29b725a9667c0e31969ecb391182061eeceb42ce7c66625346253159663e",
+  "description": "The woman has dark brown hair styled in a topknot, with the rest pulled back and falling over her shoulders. Her face features a defined jawline, light-colored eyes, and a neutral expression. She wears a black jacket with a thick, fluffy fur collar and a silver zipper. The neck has a visible silver zipper pull.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

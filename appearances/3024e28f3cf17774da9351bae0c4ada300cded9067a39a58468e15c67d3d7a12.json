@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3024e28f3cf17774da9351bae0c4ada300cded9067a39a58468e15c67d3d7a12",
+  "description": "The man has short, dark hair with a slight wave, a light beard, and a serious expression. He wears a gray suit with a white shirt and a blue polka-dot tie. A blue lanyard with \"ITU\" is visible around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "832da2cab42595478ec9fd903036803817f63b07556f6d2345c1dff6a5c17b39",
+  "description": "The man has short, dark hair with a slightly curved shape, cut to the side. His face features a prominent nose and a subtle smile, with a light complexion. He wears a light-colored hoodie with a dark logo, a hood with white drawstrings, and a visible neckband.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

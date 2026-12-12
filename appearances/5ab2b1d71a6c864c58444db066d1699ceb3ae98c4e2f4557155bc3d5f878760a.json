@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5ab2b1d71a6c864c58444db066d1699ceb3ae98c4e2f4557155bc3d5f878760a",
+  "description": "The man has short, dark hair with a slightly wavy texture, cut to the side. He has a light beard and mustache, with a gentle smile. He wears a gray hoodie with a yellow square on the chest, a red inner layer, and a drawstring hood. The neck has a visible red band around it.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

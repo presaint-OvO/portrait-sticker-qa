@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5e0294b75b94a5e21948c59290e39a12e7d3b472c464dded40985c6d43a4ca42",
+  "description": "The man has short, neatly styled hair with a light brown color, swept back from his forehead. His facial features include a warm smile, a straight nose, and a light stubble. He wears a light beige button-up shirt with a collar, and a thin necklace is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

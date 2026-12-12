@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f2e0ee19765d30248f2ec880c6c9bd07581cd7ddfa4a9950bfa1af934fdb6c72",
+  "description": "The woman has wavy, shoulder-length hair with a mix of blonde and brown tones. Her face features a warm smile, dark eyes, and a defined nose. She wears a black top with a low neckline and a necklace with a green and white bead.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ea7e1e018bf2a1dbcf2ab04ae5fc9eaaa888f1a83d9d82d56e21e0d059f0d85c",
+  "description": "The woman has curly, medium-length blonde hair with a voluminous texture. Her face features a wide smile with visible teeth, bright eyes, and a prominent nose. She wears a maroon leather jacket with a high collar and a patterned scarf around her neck. Her earrings are small and circular.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

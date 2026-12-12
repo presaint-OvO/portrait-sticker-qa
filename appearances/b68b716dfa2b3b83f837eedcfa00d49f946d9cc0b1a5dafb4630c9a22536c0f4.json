@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b68b716dfa2b3b83f837eedcfa00d49f946d9cc0b1a5dafb4630c9a22536c0f4",
+  "description": "The woman has dark, straight hair pulled back from her face, with a slight wave at the front. She wears red-framed glasses, a maroon scarf, and a tan jacket with a collar. Her neck has a visible pink garment, and she wears a brown backpack strap.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

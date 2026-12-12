@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1e75101cc693f44b6dcf73c25c9628a86a8c115bab0759055e85e737878ecb68",
+  "description": "The woman has short, dark brown hair with a slight wave, framing her face. Her eyes are wide and expressive, with a soft smile. She wears a blue headband with a colorful, swirling pattern and a thick, purple knitted scarf around her neck. The scarf is tied loosely, with the end hanging down.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

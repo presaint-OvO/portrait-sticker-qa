@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f9e99c13ee8b31811e2ee95adbefa6e806bad0baf1a37072f8d754cc57526165",
+  "description": "The man has a neatly styled, short, dark haircut with a slight upward lift. His face features a calm expression with a defined jawline and a subtle smile. He wears a dark puffer jacket with a fur-lined hood, a patterned scarf with a zigzag design, and a visible zipper.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

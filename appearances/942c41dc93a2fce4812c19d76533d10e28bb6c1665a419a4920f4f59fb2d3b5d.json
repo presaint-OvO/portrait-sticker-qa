@@ -1,0 +1,6 @@
+{
+  "source_sha256": "942c41dc93a2fce4812c19d76533d10e28bb6c1665a419a4920f4f59fb2d3b5d",
+  "description": "The baby has short, dark brown hair with a slightly wavy texture, neatly styled on top. The baby's face features a round, soft expression with dark eyes and a small, rounded nose. The baby wears a light blue, plain t-shirt with a simple round neckline. A white, fluffy towel is wrapped around the baby's neck, with the fabric slightly frayed at the edges.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

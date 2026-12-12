@@ -1,0 +1,6 @@
+{
+  "source_sha256": "be0b868458fae226bfafba8b4fab4a1b2680d0b33a1196947ec4afc1b37facc0",
+  "description": "The woman has short, curly brown hair with a voluminous texture, framing her face. She wears pearl earrings and a white collared shirt under a dark, ruffled jacket. A gold necklace with a small pendant is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

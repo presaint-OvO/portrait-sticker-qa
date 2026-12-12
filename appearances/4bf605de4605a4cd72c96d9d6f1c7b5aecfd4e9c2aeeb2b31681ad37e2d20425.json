@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4bf605de4605a4cd72c96d9d6f1c7b5aecfd4e9c2aeeb2b31681ad37e2d20425",
+  "description": "The baby has tousled, short brown hair with a slight wave, falling over the forehead. The face features a round, chubby cheeks, a small nose, and a soft, closed mouth. The baby wears a white, short-sleeved shirt with a round neckline, and the neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

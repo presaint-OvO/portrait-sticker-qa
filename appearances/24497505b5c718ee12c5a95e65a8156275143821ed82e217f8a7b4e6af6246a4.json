@@ -1,0 +1,6 @@
+{
+  "source_sha256": "24497505b5c718ee12c5a95e65a8156275143821ed82e217f8a7b4e6af6246a4",
+  "description": "The woman has short, styled blonde hair with a slightly tousled texture. Her face features a subtle smile, light makeup, and a defined jawline. She wears a black blazer over a light-colored top with a V-neckline, and a black-and-white beaded necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

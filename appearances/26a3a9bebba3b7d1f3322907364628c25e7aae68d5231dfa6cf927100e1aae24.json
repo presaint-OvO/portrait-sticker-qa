@@ -1,0 +1,6 @@
+{
+  "source_sha256": "26a3a9bebba3b7d1f3322907364628c25e7aae68d5231dfa6cf927100e1aae24",
+  "description": "The woman has shoulder-length, wavy dark brown hair with a soft, natural texture. Her face features a gentle smile, bright eyes, and a defined nose. She wears a black graduation gown with a red and gold trim, a high collar, and a black cap with a red tassel.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

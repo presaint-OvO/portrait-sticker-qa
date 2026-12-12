@@ -1,0 +1,6 @@
+{
+  "source_sha256": "114588be882cc55cc17d694fb1d7d32a3add36273c0bb926731d9b8230d9a905",
+  "description": "The child has short, dark hair with a straight, neatly cut fringe. Their face features a frowning expression with a prominent nose and slightly downturned mouth. They wear a pink dress with a floral pattern and a ruffled neckline. A small, shiny pink accessory is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

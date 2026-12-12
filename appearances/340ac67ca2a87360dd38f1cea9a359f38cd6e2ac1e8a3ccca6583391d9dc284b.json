@@ -1,0 +1,6 @@
+{
+  "source_sha256": "340ac67ca2a87360dd38f1cea9a359f38cd6e2ac1e8a3ccca6583391d9dc284b",
+  "description": "The woman has a voluminous, curly white wig with a side part, long and wavy red hair, and a bright red lip. She wears a yellow top with a green trim, a green glove, and a gold hoop earring. The neckline is a simple round neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

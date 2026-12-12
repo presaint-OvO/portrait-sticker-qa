@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2d38c9efd24790229e3cb63ee36aaef66eb0ca9cb2e530f40d4bcb08e41e59b6",
+  "description": "The man has short, gray hair with a slight wave, neatly styled. His face features a warm smile, prominent laugh lines, and a light stubble. He wears a dark suit jacket over a light blue collared shirt. The collar is neatly buttoned, and a small, silver watch is visible on his left wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

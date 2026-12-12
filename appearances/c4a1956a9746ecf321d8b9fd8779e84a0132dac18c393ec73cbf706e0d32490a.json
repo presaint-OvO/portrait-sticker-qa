@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c4a1956a9746ecf321d8b9fd8779e84a0132dac18c393ec73cbf706e0d32490a",
+  "description": "The woman has long, wavy black hair that falls over her shoulders. She wears a gold tiara with blue gemstones, a yellow dress with a V-neckline, and a sash with a gold emblem. Her face features bold makeup, including dark eyeliner and red lipstick. She wears dangling gold earrings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

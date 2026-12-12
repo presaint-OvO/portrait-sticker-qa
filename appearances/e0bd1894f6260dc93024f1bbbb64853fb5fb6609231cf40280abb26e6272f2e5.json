@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e0bd1894f6260dc93024f1bbbb64853fb5fb6609231cf40280abb26e6272f2e5",
+  "description": "The woman has short, light brown hair styled in a bun. She wears glasses with dark frames, and her face features a prominent nose and a slightly open mouth. She wears a dark green sweater with a V-neckline. Her right hand is raised near her neck, showing a visible thumb.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

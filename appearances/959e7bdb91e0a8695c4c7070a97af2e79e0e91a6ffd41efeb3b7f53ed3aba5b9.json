@@ -1,0 +1,6 @@
+{
+  "source_sha256": "959e7bdb91e0a8695c4c7070a97af2e79e0e91a6ffd41efeb3b7f53ed3aba5b9",
+  "description": "The baby has short, light-colored hair with a soft, rounded shape. The face features large, dark eyes and a small, slightly open mouth. The baby wears a light-colored, striped sleeveless top with a ruffled neckline. A fluffy, white bonnet covers the head and extends down the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

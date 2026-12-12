@@ -1,0 +1,6 @@
+{
+  "source_sha256": "af19db7ea85a9ddd806ac425c9601d0d0a78713d847584b07c0cb5d7b9179fed",
+  "description": "The woman has long, wavy hair with a natural, slightly tousled texture, appearing in mid-tone gray. Her facial features include a bright smile, defined eyes, and a soft, natural complexion. She wears a light-colored, zippered jacket with a simple collar, and her neck is visible with a subtle, clean neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

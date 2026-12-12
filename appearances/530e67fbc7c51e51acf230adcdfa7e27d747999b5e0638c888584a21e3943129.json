@@ -1,0 +1,6 @@
+{
+  "source_sha256": "530e67fbc7c51e51acf230adcdfa7e27d747999b5e0638c888584a21e3943129",
+  "description": "The woman has curly, medium-length brown hair with a natural wave. She wears glasses, a black-and-white striped shirt with a round neckline, and a gold necklace. Her hands are visible, holding a microphone.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

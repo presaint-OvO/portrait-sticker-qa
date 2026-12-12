@@ -1,0 +1,6 @@
+{
+  "source_sha256": "99d38a4ac5944a2c0617183f1a8c1a5c82a9907737ed31ee338fe82922a1a2d4",
+  "description": "The woman has long, wavy dark hair that falls past her shoulders. Her facial features include a soft, neutral complexion, a subtle smile, and a small earring on her left ear. She wears a black Marmot jacket with a high collar and a visible zipper.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

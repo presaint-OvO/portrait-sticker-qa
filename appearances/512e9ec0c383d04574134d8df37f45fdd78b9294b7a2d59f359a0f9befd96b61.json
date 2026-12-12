@@ -1,0 +1,6 @@
+{
+  "source_sha256": "512e9ec0c383d04574134d8df37f45fdd78b9294b7a2d59f359a0f9befd96b61",
+  "description": "The woman has short, dark brown hair with a rounded top and straight bangs. Her face features a prominent nose and full lips, with a slight smile. She wears a white button-up shirt with a collar and a silver cross necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e10d3869ce5b97d426291282f4a89f24ca68e948683a97d9ad7cc65ed0728775",
+  "description": "The woman has short, straight white hair with a straight fringe. Her face features a neutral expression, with a small mole on her left cheek. She wears a dark blue fleece jacket with a white drawstring hood and a blue scarf wrapped around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
