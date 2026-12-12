@@ -1,0 +1,6 @@
+{
+  "source_sha256": "309abd36ebbae27a7308e84d52bec7521f0f732f0336c4c23461717f2af4a6e7",
+  "description": "The woman has short, wavy brown hair with a slight side part, falling to her jawline. She wears a black blazer over a dark floral scarf with a high, round neckline. Her face features a warm smile, with visible earrings and a subtle necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

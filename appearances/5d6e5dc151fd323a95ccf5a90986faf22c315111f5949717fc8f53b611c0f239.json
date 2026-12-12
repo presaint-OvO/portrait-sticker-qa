@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5d6e5dc151fd323a95ccf5a90986faf22c315111f5949717fc8f53b611c0f239",
+  "description": "The man has short, dark hair with a slightly wavy texture, falling just past his ears. His facial features include a strong jawline, defined cheekbones, and a prominent nose. He wears no upper garment, and his neck is bare, showing a smooth, unadorned skin tone.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

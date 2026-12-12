@@ -1,0 +1,6 @@
+{
+  "source_sha256": "48b26375b7fbd5567a6d24adcec4b7286a996ace765e8f1124a282b48a496b8e",
+  "description": "The baby has short, light brown hair with a small bun on top. The face features a freckled cheek, blue eyes, and a small mole on the right cheek. The baby wears a pink long-sleeved top with a white bib featuring a pink horse and gold trim. A silver headband is visible.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

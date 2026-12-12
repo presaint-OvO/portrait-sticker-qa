@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b6a32193f1ad28d2f6bb279acc371e170c80600a190d2317fa36e96651c3e7c8",
+  "description": "The child has short, light brown hair with a slightly wavy texture, falling just past the ears. Their face features large, expressive eyes and a small, neutral expression. The child wears a bright blue t-shirt with white musical notes and a bird design, featuring a round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

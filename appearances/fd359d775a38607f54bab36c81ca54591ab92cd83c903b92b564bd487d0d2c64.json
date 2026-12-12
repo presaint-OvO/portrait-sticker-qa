@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fd359d775a38607f54bab36c81ca54591ab92cd83c903b92b564bd487d0d2c64",
+  "description": "The woman has dark, slicked-back hair with a sharp, straight shape, reaching just past her ears. Her facial features include defined eyebrows, a straight nose, and a subtle smile. She wears a blue jacket with a textured, wavy collar and a gray inner layer. The neck shows a light gray, patterned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

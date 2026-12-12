@@ -1,0 +1,6 @@
+{
+  "source_sha256": "581a1bc889a10acf63418cf5da657c8ed51788183e4784024ba1eacf91d5a7aa",
+  "description": "The boy has short, dark hair with a slightly wavy texture and a neat, straight fringe. His eyes are dark and expressive, with a bright smile showing white teeth. He wears a light-colored, collared shirt with a simple, clean neckline. The neck has a small, round, white button.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

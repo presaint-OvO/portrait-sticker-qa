@@ -1,0 +1,6 @@
+{
+  "source_sha256": "dff8b2211fe52831e708e4645c9148eb64198cd4c3b25586d85a8501068c29ff",
+  "description": "The boy has short, tousled brown hair with a slightly messy texture. His face features freckles and a prominent nose, with a wide-open mouth suggesting surprise. He wears a brown hoodie with blue lettering that reads \"FORN\" and a blue-lined hood. The neckline is a simple, rounded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

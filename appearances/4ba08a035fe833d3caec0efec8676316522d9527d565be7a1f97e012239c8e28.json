@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4ba08a035fe833d3caec0efec8676316522d9527d565be7a1f97e012239c8e28",
+  "description": "The boy has short, light brown hair with a slightly tousled texture. His face features a bright smile with visible teeth and light-colored eyes. He wears a blue sweatshirt with a red \"140.6\" logo on the left chest, a round neckline, and a small red emblem at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

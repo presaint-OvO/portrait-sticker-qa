@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c9e3395b3dbf3d4830b1c66ffa841f7598d3ccce3b391e50755e180ec299a4f4",
+  "description": "The baby has short, fine, light brown hair with a slightly rounded crown. The face features a round face, large dark eyes, and a small, slightly downturned mouth. The baby wears a blue and white striped shirt with a dark blue collar and a visible blue button.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

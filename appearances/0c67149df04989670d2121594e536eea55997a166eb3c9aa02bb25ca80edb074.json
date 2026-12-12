@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0c67149df04989670d2121594e536eea55997a166eb3c9aa02bb25ca80edb074",
+  "description": "The man has short, light gray hair with a slightly wavy texture, falling to his temples. He wears thin-rimmed glasses, a dark suit jacket, a striped shirt, and a red tie. A blue water bottle is visible in front of him. He wears a headset with earpieces and a microphone.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

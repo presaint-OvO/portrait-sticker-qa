@@ -1,0 +1,6 @@
+{
+  "source_sha256": "27f34cd2fa8140e2b7595e0815a36a912cddfb19a9e17deb05a839c33166f99b",
+  "description": "The child has short, neatly cut hair with a dark brown color, styled in a straight, slightly curved shape. His face features a prominent nose, dark eyes, and a small, bright smile. He wears a light-colored shirt with orange sleeves, a blue collar, and a simple round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

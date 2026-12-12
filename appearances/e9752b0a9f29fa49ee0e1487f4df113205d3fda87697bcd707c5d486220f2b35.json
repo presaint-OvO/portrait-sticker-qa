@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e9752b0a9f29fa49ee0e1487f4df113205d3fda87697bcd707c5d486220f2b35",
+  "description": "The baby has short, fine, light brown hair with a slight wave. The face features large, dark eyes, a small nose, and a faint smile. The baby wears a red and white baseball cap with a logo and a red brim. The cap has a curved neckline and a visible logo on the front.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

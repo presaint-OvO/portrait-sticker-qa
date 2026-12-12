@@ -1,0 +1,6 @@
+{
+  "source_sha256": "31d3682bb6472706d1ca1494aebfd150fdfe54820f1a24eea4ddbe83b8db3500",
+  "description": "The child has short, straight brown hair with a slight fringe. His face features colorful paint on the cheeks, resembling a carrot, and a wide, joyful smile. He wears a brown long-sleeved shirt with a graphic print and a dark collar, and a blue backpack with visible straps.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "afbcd875ecbb6facdfa3682997e4b0e7dbdfbf7d5a7a14f308b862e1757006ff",
+  "description": "The man has dark, wavy hair that is short and neatly styled, with a slight curl at the front. His face features a broad smile, prominent nose, and a light stubble. He wears a dark jacket over a gray turtleneck, with a white headband and a small, round accessory on his forehead.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

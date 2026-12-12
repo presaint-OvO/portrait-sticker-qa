@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1aa618e5b238810a87f394e192ba139ca65d7696b7601d0b0118b32f9eaa936f",
+  "description": "The man has short, dark hair with a slightly textured, neatly styled appearance. His facial features include a clean-shaven jawline, a light stubble, and a warm, gentle smile. He wears a navy blue polo shirt with red trim, a white \"Lacoste Cool Cats\" logo on the chest, and a red collar. The neck has a visible red polo collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

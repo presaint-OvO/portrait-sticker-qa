@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d83abb13ba808796a7df587a02a6dd28b252fc797abda2030074592b92892866",
+  "description": "The man has short, dark hair with a neatly trimmed fade, a light stubble, and a calm expression. He wears a red polo shirt with a collar and a small logo on the left chest. The neck has a visible dark tie.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0c67ea3f62492ec7899338426be2847b73771d9d3b328f5312e775c5fb056579",
+  "description": "The woman has shoulder-length, wavy brown hair with a soft, natural texture. Her face features a bright smile, defined eyes, and a small, light-colored flower accessory in her hair. She wears a black strapless top with a smooth, solid color and a simple neckline. A small, delicate earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

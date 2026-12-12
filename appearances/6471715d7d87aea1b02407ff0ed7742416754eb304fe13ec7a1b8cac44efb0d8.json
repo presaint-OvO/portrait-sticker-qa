@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6471715d7d87aea1b02407ff0ed7742416754eb304fe13ec7a1b8cac44efb0d8",
+  "description": "The man has short, dark hair with a slightly tousled texture, styled in a casual, slightly messy manner. His facial features include a strong jawline, defined cheekbones, and a subtle stubble. He wears a light-colored t-shirt with a graphic print, featuring a stylized face and small red squares on the chest. The neckline is a simple round cut, and the neck shows a faint, natural collarbone.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "39256dc768c689b58f02dba1ed90df200c2ea8fd99183468fcad00c8e269c6b1",
+  "description": "The man has a short, slightly messy hairstyle with dark brown hair, a light beard, and a subtle smile. He wears a striped button-up shirt with vertical dark and light stripes, a collar, and a visible necktie.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

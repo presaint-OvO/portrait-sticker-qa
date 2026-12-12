@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8a0ab5b9efc1d14cd448ef4a9a6027cbf2c21d896f3752f16e2cac141e995cfe",
+  "description": "The woman has long, wavy dark brown hair that falls over her shoulders. Her face features defined eyes with purple eyeshadow, a full red lip, and a subtle nose. She wears a blue top with a round neckline and colorful dangling earrings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

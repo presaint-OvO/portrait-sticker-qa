@@ -1,0 +1,6 @@
+{
+  "source_sha256": "376d3c7d0663f79a566b0c1de0308506828dde370bfc875c970bb512d7b3f28b",
+  "description": "The woman has short, dark hair with a slightly wavy texture, cut to the middle of her forehead. Her face features a prominent nose and a wide, open mouth, with a bright expression. She wears a light-colored, puffy jacket with a high collar, and a dark scarf is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

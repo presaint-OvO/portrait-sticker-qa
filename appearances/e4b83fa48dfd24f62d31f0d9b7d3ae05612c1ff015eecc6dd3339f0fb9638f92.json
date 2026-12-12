@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e4b83fa48dfd24f62d31f0d9b7d3ae05612c1ff015eecc6dd3339f0fb9638f92",
+  "description": "The woman has dark, shoulder-length hair with a slight wave, framing her face. Her facial expression shows intense emotion, with furrowed brows and an open mouth. She wears a black-and-white striped shirt with a round neckline, and a black backpack is visible over her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

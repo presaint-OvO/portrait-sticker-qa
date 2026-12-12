@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a10d9c64d3ecbef10bffc8f6ab43e3a2678d90ce2678582431903d53b265d70e",
+  "description": "The man has a bald head with a thin, neatly trimmed goatee. He wears a dark suit jacket over a light blue button-up shirt with a collar. His glasses have thin frames, and the neck shows a clean, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

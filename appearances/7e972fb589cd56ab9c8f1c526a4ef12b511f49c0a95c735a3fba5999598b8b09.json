@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7e972fb589cd56ab9c8f1c526a4ef12b511f49c0a95c735a3fba5999598b8b09",
+  "description": "The child has short, straight brown hair with bangs framing their face. Their eyes are bright blue, and they have a wide, joyful smile. They wear a purple long-sleeved shirt with a floral pattern and a round neckline. A white lanyard hangs around their neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "11dab7955057d1e5f783af408efebc71580ee8ac66c92fb850ac20a75ffa81fa",
+  "description": "The woman has a smooth, straight hairstyle with a short, neat bob. Her hair is light brown, and her face features a bright smile with visible teeth. She wears a black salon cape with a high, rounded neckline and a red headband.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

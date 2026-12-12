@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e75e1ffc29f24e81338e9e1cf29e7da7c9fc480d3927e819e680668f06999477",
+  "description": "The man has dark, wavy hair with a side-swept fringe, a full beard, and a serious expression. He wears a white V-neck t-shirt with a silver necklace featuring a small, detailed pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b08ecfecf5f5fb4cb28b122381ed2454ecc9f431881f9cb1cbfb5e76e20fdbf9",
+  "description": "The man has a full, wavy white hairline with a short, thick beard and mustache. He wears a light blue button-up shirt with a collar and a small white button at the neck. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

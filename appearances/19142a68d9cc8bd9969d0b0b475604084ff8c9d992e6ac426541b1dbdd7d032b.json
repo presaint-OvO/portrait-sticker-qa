@@ -1,0 +1,6 @@
+{
+  "source_sha256": "19142a68d9cc8bd9969d0b0b475604084ff8c9d992e6ac426541b1dbdd7d032b",
+  "description": "The man has shoulder-length, wavy blonde hair with a slight wave, framing his face. He has a light beard and mustache, with a calm expression. He wears a dark gray suit jacket over a white collared shirt with a subtle pattern. A small, dark pin is visible on the shirt's collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d650e75aca3dabb22cf9cc8b8b6a401a818a0058dfcd4699754acdb4a95d8a29",
+  "description": "The woman has long, straight dark brown hair that falls over her shoulders. Her facial features include a defined jawline and a subtle smile, with a small earring visible on her left ear. She wears a black short-sleeved top with a V-neckline, and a name tag is pinned to her chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

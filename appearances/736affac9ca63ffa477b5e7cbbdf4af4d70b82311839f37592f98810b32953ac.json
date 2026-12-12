@@ -1,0 +1,6 @@
+{
+  "source_sha256": "736affac9ca63ffa477b5e7cbbdf4af4d70b82311839f37592f98810b32953ac",
+  "description": "The woman has brown hair styled in a bun, with a side part and a slight wave. Her face features closed eyes, a soft smile, and a visible ring on her right hand. She wears a navy blue top with orange trim and a round neckline. A silver ring is visible on her right hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
