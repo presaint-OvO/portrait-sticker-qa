@@ -1,0 +1,6 @@
+{
+  "source_sha256": "74b8e3917d5d0bc870b7cb598a86644f216ff5e1b4a1d82b2ac81d73263d1e27",
+  "description": "The woman has long, wavy brown hair with a soft, natural texture. Her face features a bright red lip and a gentle smile. She wears a black, textured top with a high, ruffled neckline. A red rose-shaped necklace with a silver center adorns her neck. A black veil with green accents frames her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

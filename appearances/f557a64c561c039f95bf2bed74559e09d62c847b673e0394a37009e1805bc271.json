@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f557a64c561c039f95bf2bed74559e09d62c847b673e0394a37009e1805bc271",
+  "description": "The child has short, neatly trimmed hair with a dark brown color. His facial features include a round face, a small nose, and a soft, closed mouth. He wears a light blue long-sleeved shirt with a red collar and a circular rocket design on the chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

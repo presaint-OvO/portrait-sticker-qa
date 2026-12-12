@@ -1,0 +1,6 @@
+{
+  "source_sha256": "750cfd3de0ccb54d7014729bcc45045aea718c48aa377270540c1d30c68653b5",
+  "description": "The woman has shoulder-length, wavy brown hair with a soft, natural wave. Her face features a bright smile, light eyes, and a small nose, with a visible ear piercing. She wears a black jacket with a leaf pattern, a black top, and a white lanyard with black buttons around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

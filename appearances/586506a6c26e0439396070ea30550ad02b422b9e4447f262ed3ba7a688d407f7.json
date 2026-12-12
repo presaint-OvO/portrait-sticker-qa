@@ -1,0 +1,6 @@
+{
+  "source_sha256": "586506a6c26e0439396070ea30550ad02b422b9e4447f262ed3ba7a688d407f7",
+  "description": "The boy has short, dark brown hair with a slightly wavy texture and a neat, straight-cut style. His facial features include a round face, a small nose, and a soft, closed mouth. He wears a dark, patterned shirt with gold swirls and a collar. The neck has a visible, simple collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

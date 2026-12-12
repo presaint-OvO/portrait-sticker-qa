@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e232fccfcb673e4937d2b58eb2e9f909bb00b5567ba189a189b7a2b2713434c5",
+  "description": "The girl has short, dark, wavy hair that falls to her shoulders. Her face is bright with a wide smile, showing her teeth, and her eyes are bright. She wears a red top with a dotted pattern and a purple jacket with a high collar. A silver necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

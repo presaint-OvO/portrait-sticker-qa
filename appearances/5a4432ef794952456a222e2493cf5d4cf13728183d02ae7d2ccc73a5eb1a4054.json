@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5a4432ef794952456a222e2493cf5d4cf13728183d02ae7d2ccc73a5eb1a4054",
+  "description": "The woman has long, straight, light brown hair that falls past her shoulders. She has a warm smile, bright eyes, and a defined nose. She wears a gray cardigan with a white collar and a black top. A white lanyard is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

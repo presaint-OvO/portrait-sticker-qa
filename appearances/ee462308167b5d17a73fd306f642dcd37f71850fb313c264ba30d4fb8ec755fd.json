@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ee462308167b5d17a73fd306f642dcd37f71850fb313c264ba30d4fb8ec755fd",
+  "description": "The woman has shoulder-length, straight, light brown hair with a soft wave. Her face features bright blue eyes, a warm smile, and a small, round earring. She wears a light gray top with black floral patterns and a round neckline. The neck is visible with a simple, thin necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

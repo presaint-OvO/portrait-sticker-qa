@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7a3b28502e0d83b02dad34735380c45bccd9c3dd816e9bb44e7b5fb33f9df914",
+  "description": "The hair is straight, long, and dark brown with a straight fringe. The face features dark eyes, a small nose, and a soft expression. The upper garment is a cream-colored jacket with red and white stripes on the collar and a dark blue inner lining. The neck has a red and white striped collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

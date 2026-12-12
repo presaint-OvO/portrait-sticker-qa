@@ -1,0 +1,6 @@
+{
+  "source_sha256": "cb3fe7e44a45b6a4cff5d0083e3b5bfd732d6cb74d2e6ae283125ce6fd33ad23",
+  "description": "The baby has short, dark brown hair with a small tuft on the top of the head. The face features large, dark eyes and a chubby nose, with a slight smile. The baby wears a green long-sleeved shirt with a collar and a single button at the neck. A small, dark accessory is visible at the back of the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

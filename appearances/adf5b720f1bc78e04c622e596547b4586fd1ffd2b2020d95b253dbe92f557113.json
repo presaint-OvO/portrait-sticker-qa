@@ -1,0 +1,6 @@
+{
+  "source_sha256": "adf5b720f1bc78e04c622e596547b4586fd1ffd2b2020d95b253dbe92f557113",
+  "description": "The subject has long, wavy black hair with a straight fringe. Her face features a soft, natural expression with defined eyes and a subtle smile. She wears a brown jacket with a blue collar and a dark green, striped bow tie. The bow tie is tied neatly at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

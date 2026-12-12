@@ -1,0 +1,6 @@
+{
+  "source_sha256": "24369b4e5b06aa6046b1ee3461501d4c4855fd7f267399118e31564dbc899028",
+  "description": "The woman has long, dark hair with a soft, wavy texture that falls past her shoulders. Her facial features include a calm expression, dark eyes, and a subtle nose, with a small earring visible on her left ear. She wears a light gray hoodie with the text \"LIVE FAST LIVE LONG\" and a triangular logo on the chest, featuring a simple, clean neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

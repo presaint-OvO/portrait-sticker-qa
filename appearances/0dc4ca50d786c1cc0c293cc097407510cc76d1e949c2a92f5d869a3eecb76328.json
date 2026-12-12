@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0dc4ca50d786c1cc0c293cc097407510cc76d1e949c2a92f5d869a3eecb76328",
+  "description": "The woman has wavy, shoulder-length brown hair with a natural, soft texture. Her face features a straight nose, light blue eyes, and a subtle smile. She wears a light beige V-neck top with a delicate lace trim and a pearl necklace. Her sunglasses rest on her forehead.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

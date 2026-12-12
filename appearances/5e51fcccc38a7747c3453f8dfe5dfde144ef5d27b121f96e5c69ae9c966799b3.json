@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5e51fcccc38a7747c3453f8dfe5dfde144ef5d27b121f96e5c69ae9c966799b3",
+  "description": "The woman has dark, wavy hair pulled back from her face, with a slight side part. Her facial features include a gentle smile, defined eyebrows, and a soft, natural complexion. She wears a light blue tank top with thin straps and a simple round neckline. A white strap from a bag crosses her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "027fb168c521a9701bfaa3c39980c3d986085532350d196fc5f5cfddbe463696",
+  "description": "The man has short, dark hair with a receding hairline, a prominent nose, and a light stubble. He wears a plaid shirt with red, blue, and white tones, a collar, and a black-framed glasses. His hand rests near his neck, where a dark tie is visible.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "02a9229ccaced988a0507e777f9fb7ffdab88c85c197fe8968f54319f02fc2ce",
+  "description": "The man has short, graying hair with a slightly curved shape, mostly on the sides and back. He wears dark sunglasses, a red-orange shirt with a V-neckline, and a yellow earring. The neck shows a thin, dark necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

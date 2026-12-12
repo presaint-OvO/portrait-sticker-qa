@@ -1,0 +1,6 @@
+{
+  "source_sha256": "dece3049f5d776af195a10b1928797f7eeddf707c18f5c6a0c8652d20da912a8",
+  "description": "The man has short, graying hair with a distinct side part, a mustache, and a warm smile. He wears a striped, collared shirt with a blue and white pattern, and a thin metal-framed glasses. The neck shows a visible collar and a small, dark accessory.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

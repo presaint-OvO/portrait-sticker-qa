@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9e437148f269d1af718e292088816fad81b33a219ac0844f46e0e7e5a757bbe9",
+  "description": "The man has dark, wavy hair that falls to his shoulders, with a slight curl at the front. He wears thin-rimmed glasses, a brown jacket with a collar, and a dark shirt. His neck is visible with a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

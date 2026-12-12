@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bf00bdaad8c6fef697424d91eb524c67dd29afa4d0d0faa9555e54e0718cb4ab",
+  "description": "The man has short, dark brown hair with a slightly tousled texture, falling just past his ears. His face features a bright smile with a prominent nose and a visible earlobe. He wears a blue and white plaid shirt with a collar, layered over a gray t-shirt. The shirt has a buttoned front and a round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

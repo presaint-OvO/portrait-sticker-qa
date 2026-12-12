@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6baa28e45fbae92d7df05db52bce4653e93b155804fe8f830d68f1e7c714a973",
+  "description": "The baby has short, fine, light brown hair with a slight wave. The face features a round, chubby cheeks, wide eyes, and a joyful expression. The baby wears a light pink onesie with colorful patterns of houses, mushrooms, and musical notes, featuring a rounded neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "982d3a7535d9d4e31ef0fc36a3ae402b3148bb31c83f9f0aa8d2c7eba7da8e59",
+  "description": "The boy has short, dark hair with a slight curve at the front. His face features a prominent nose and a focused expression. He wears a black baseball jersey with a red and white patch on the sleeve, a round neckline, and a black helmet with a protective face guard.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

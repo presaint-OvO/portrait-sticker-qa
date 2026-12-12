@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8a1c8ed1ee378a56197503d1b344c346f0025d15b504bae8742334e09dcaa9c3",
+  "description": "The child has short, straight, dark brown hair with a straight fringe. His face is round with a soft, closed expression, and he wears a plaid shirt with green, white, and red stripes. The shirt has a collar and a button-down front.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

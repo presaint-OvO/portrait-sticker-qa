@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c794f920b656abc8de2a5612d908031f1ef229720ea4b8b4d38253d314e50ca8",
+  "description": "The woman has long, wavy hair with a blend of red and orange tones, falling past her shoulders. Her face is pale with a neutral expression, and she wears a dark plaid shirt with a round neckline. The neck is visible, showing a thin, dark collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

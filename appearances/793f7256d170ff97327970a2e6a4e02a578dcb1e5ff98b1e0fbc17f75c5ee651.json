@@ -1,0 +1,6 @@
+{
+  "source_sha256": "793f7256d170ff97327970a2e6a4e02a578dcb1e5ff98b1e0fbc17f75c5ee651",
+  "description": "The man has wavy, medium-length hair with a mix of brown and gray tones, framing his face. He wears glasses with dark frames, a dark gray button-up shirt with a collar, and a visible necktie. His arms are crossed, and he has a neatly trimmed beard.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

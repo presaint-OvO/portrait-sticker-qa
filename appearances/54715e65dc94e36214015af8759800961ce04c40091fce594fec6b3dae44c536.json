@@ -1,0 +1,6 @@
+{
+  "source_sha256": "54715e65dc94e36214015af8759800961ce04c40091fce594fec6b3dae44c536",
+  "description": "The man has short, dark hair with a slight curve at the temples, a smooth forehead, and a subtle smile. He wears a dark suit jacket over a light, striped shirt with a collar, and a white name tag is visible at his chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

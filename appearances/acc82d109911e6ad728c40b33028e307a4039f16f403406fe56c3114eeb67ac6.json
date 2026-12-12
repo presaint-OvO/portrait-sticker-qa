@@ -1,0 +1,6 @@
+{
+  "source_sha256": "acc82d109911e6ad728c40b33028e307a4039f16f403406fe56c3114eeb67ac6",
+  "description": "The child has short, slightly tousled brown hair with a natural, uneven texture. His eyes are wide and dark, with a soft, curious expression. He wears a red sweatshirt with a white graphic on the chest, layered over a gray long-sleeve shirt. The neckline is crew neck, and the red shirt has a subtle pattern.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

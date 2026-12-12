@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e7379ba1f7747762a707e9a94a541d6f38b0d254587b6b9a32b3206c159d5431",
+  "description": "The man has short, gray hair with a slightly wavy texture, neatly styled. His face features a prominent nose and a calm expression, with visible wrinkles around the eyes. He wears a white button-up shirt with a collar, and a small white name tag is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

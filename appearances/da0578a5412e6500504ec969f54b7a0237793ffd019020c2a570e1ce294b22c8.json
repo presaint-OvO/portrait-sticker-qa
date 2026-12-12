@@ -1,0 +1,6 @@
+{
+  "source_sha256": "da0578a5412e6500504ec969f54b7a0237793ffd019020c2a570e1ce294b22c8",
+  "description": "The man has short, dark, wavy hair with a slightly curved texture. His face features a prominent nose and a thoughtful expression, with a light stubble. He wears a light blue, collared shirt with a subtle pattern, and a tie is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

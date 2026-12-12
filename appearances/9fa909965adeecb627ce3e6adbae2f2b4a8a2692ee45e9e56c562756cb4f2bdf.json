@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9fa909965adeecb627ce3e6adbae2f2b4a8a2692ee45e9e56c562756cb4f2bdf",
+  "description": "The girl has dark, neatly pulled-back hair with a straight part, short and straight, and a light brown color. Her face features a small, round nose, dark eyes, and a soft, closed mouth. She wears a pink t-shirt with a colorful waterfall print and a round neckline. A small yellow ribbon is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "759d2e613729142e12ce85e17ce51394d340ae080facd3d56c5a8e542fdb6865",
+  "description": "The man has a short, neatly trimmed hairline with a slight fade, light brown in color. He wears a dark suit jacket with a white collared shirt and a blue and yellow striped tie. His face features a prominent nose and a warm smile, with a pair of dark-rimmed glasses. He wears a black flat cap and a dark suit jacket with a white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b58c6f85d26130e7a4fcd1907e2f6e07ca0ec0b4c9dd870fe1d7abc19ee1e74b",
+  "description": "The person has short, layered, platinum blonde hair with a fringe. Their face features a prominent nose and a visible ear piercing. They wear a black tank top with a floral pattern and a V-neckline. A silver ring is visible on their finger.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

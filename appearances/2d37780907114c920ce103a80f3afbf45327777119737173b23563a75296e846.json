@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2d37780907114c920ce103a80f3afbf45327777119737173b23563a75296e846",
+  "description": "The child has short, neatly styled brown hair with a slight wave. His face features a round, soft expression with a small nose and closed eyes. He wears a dark blue long-sleeved shirt with a yellow graphic on the chest and a round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

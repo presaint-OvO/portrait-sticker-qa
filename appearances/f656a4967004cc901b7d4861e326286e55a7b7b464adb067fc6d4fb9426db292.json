@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f656a4967004cc901b7d4861e326286e55a7b7b464adb067fc6d4fb9426db292",
+  "description": "The hair is wavy, shoulder-length, and light in tone, with a soft, natural texture. The face features a subtle, contemplative expression with a defined nose and lips, and the neck is smooth with a high, rounded neckline. The garment is a dark, solid-colored turtleneck with a simple, clean design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

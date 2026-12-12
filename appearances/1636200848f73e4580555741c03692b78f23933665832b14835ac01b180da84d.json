@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1636200848f73e4580555741c03692b78f23933665832b14835ac01b180da84d",
+  "description": "The woman has short, white hair with a slightly wavy texture, cut to a chin-length bob. Her face features prominent wrinkles, a defined jawline, and a small gold hoop earring. She wears a black blazer with a V-neckline over a pink top, and a small black microphone is clipped to her collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
