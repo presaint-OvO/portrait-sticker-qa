@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c673dfdd7a89d9344443370f074a3b22a57fc4f8fe6aa91364987d4a44c4da76",
+  "description": "The woman has short, reddish-brown hair with a slightly wavy texture, cut to the mid-length. Her face features a gentle smile, light makeup, and a soft, natural complexion. She wears a purple and gray striped cardigan with a V-neckline, and a thin black necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c74c688b8d7660dd2f4a56cfb653834a5fabec6636ebc19b284b81f1022360e4",
+  "description": "The woman has long, wavy hair with a gradient from dark brown roots to golden blonde tips, falling past her shoulders. Her face features a warm smile, defined eyes, and a soft pink lip, with a black top featuring a V-neckline and a gold heart-shaped pendant necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "98a1b53674b2107f70422f7790636f7061089ffd056261997cfc80ba5e7906e8",
+  "description": "The man has short, light brown hair with a slightly wavy texture, cut to the side. His face features a broad smile with visible teeth, a prominent nose, and a light complexion. He wears a blue t-shirt with white stripes on the sleeves and a white collar. A small white logo is visible on the left chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4fdeea63759b6482dcdce7697da38be1b1565b2ce9899bef5d6a9494f89e1f47",
+  "description": "The boy has short, tousled hair with light, wet tones, falling just past his ears. His face features a prominent nose and a wide, joyful smile, with a single visible ear. He wears a simple, dark-colored shirt with a round neckline, and the neck shows a faint, dark collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

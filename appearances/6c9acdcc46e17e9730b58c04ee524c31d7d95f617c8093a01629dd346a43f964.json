@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6c9acdcc46e17e9730b58c04ee524c31d7d95f617c8093a01629dd346a43f964",
+  "description": "The child has a short, spiky haircut with dark brown hair. The face features large, dark eyes and a small, open mouth. The child wears a navy and white striped long-sleeve shirt with a collar. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

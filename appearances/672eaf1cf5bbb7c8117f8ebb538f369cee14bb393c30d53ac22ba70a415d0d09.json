@@ -1,0 +1,6 @@
+{
+  "source_sha256": "672eaf1cf5bbb7c8117f8ebb538f369cee14bb393c30d53ac22ba70a415d0d09",
+  "description": "The man has short, graying hair with a distinct side part, a mustache, and a serious expression. He wears a dark suit with a light purple tie, a white collared shirt, and a pair of silver-rimmed glasses. The neck shows a neatly tied tie, and the suit has a subtle pinstripe pattern.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

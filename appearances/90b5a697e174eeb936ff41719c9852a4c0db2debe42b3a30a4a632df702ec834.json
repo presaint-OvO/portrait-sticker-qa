@@ -1,0 +1,6 @@
+{
+  "source_sha256": "90b5a697e174eeb936ff41719c9852a4c0db2debe42b3a30a4a632df702ec834",
+  "description": "The woman has wavy, medium-length brown hair with a natural, sun-kissed tone. Her face features a bright smile with visible teeth and a soft, natural complexion. She wears a green hooded jacket with a white collar and a small, round button. A light blue beanie with a pom-pom sits atop her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

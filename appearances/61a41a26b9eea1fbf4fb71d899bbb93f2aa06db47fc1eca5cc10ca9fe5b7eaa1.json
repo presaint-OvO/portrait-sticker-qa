@@ -1,0 +1,6 @@
+{
+  "source_sha256": "61a41a26b9eea1fbf4fb71d899bbb93f2aa06db47fc1eca5cc10ca9fe5b7eaa1",
+  "description": "The woman has wavy, shoulder-length brown hair with a soft, natural texture. Her face features a gentle smile, defined eyes, and a small, round earring. She wears a dark purple top with a halter neckline and a gold-colored necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

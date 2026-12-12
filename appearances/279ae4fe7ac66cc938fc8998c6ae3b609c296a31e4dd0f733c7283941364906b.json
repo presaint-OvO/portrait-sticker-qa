@@ -1,0 +1,6 @@
+{
+  "source_sha256": "279ae4fe7ac66cc938fc8998c6ae3b609c296a31e4dd0f733c7283941364906b",
+  "description": "The boy has short, light brown hair with a slightly tousled texture, cut above the ears. His face features bright blue eyes, a small nose, and a gentle smile. He wears a green and gray raglan shirt with a round neckline. A small black hair clip is visible at the top of his head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

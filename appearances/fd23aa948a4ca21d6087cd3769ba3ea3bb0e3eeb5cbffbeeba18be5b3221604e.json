@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fd23aa948a4ca21d6087cd3769ba3ea3bb0e3eeb5cbffbeeba18be5b3221604e",
+  "description": "The baby has short, fine, light-brown hair with a slightly wavy texture. The face features large, dark eyes, a small nose, and a slightly open mouth with a soft expression. The baby wears a red t-shirt with a round neckline and a gray Graco harness strap across the chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

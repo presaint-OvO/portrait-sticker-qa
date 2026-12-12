@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7338f40375ad3daf3578156be40d407585a468193c4d07067afa4b1b9208e182",
+  "description": "The subject has dark, shoulder-length hair with a slight wave, framing a face with a bright smile. The neck is visible, showing a dark t-shirt with a white graphic on the chest and a crew neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

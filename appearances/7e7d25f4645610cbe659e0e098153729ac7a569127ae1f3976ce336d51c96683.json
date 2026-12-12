@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7e7d25f4645610cbe659e0e098153729ac7a569127ae1f3976ce336d51c96683",
+  "description": "The woman has long, wavy brown hair with a slight wave, falling over her shoulders. Her face features bold red lipstick, defined eyes, and a straight nose. She wears a black top with a round neckline and a white feathered accessory at the collar. Her ears are adorned with long, dangling silver earrings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

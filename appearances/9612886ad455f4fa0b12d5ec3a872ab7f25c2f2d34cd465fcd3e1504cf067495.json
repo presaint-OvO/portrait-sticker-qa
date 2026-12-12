@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9612886ad455f4fa0b12d5ec3a872ab7f25c2f2d34cd465fcd3e1504cf067495",
+  "description": "The man has short, neatly styled hair with a slight wave, dark brown in color. His facial features include a prominent nose and a defined jawline, with a light complexion. He wears a light-colored, collared shirt with a subtle geometric pattern and a black lanyard around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d9eabf724a376a65ac6137bf5870e9665d10c8125853cb5fd709a7347a652cc8",
+  "description": "The person has short, dark hair with a rounded shape, cut to the jawline. Their face features a prominent nose and a gentle smile. They wear a white collared shirt with a blue apron over it, which has a circular emblem on the chest. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

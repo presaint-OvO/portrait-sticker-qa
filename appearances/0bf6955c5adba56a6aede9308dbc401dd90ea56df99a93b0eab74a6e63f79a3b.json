@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0bf6955c5adba56a6aede9308dbc401dd90ea56df99a93b0eab74a6e63f79a3b",
+  "description": "The girl has wavy, medium-length brown hair with a white bow in her hair. Her face features bright eyes, a wide smile, and a small nose. She wears a pink long-sleeved top with sequins and a round neckline. A white bow is visible in her hair.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

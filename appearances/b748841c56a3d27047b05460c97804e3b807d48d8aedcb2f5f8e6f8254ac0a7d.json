@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b748841c56a3d27047b05460c97804e3b807d48d8aedcb2f5f8e6f8254ac0a7d",
+  "description": "The child has short, dark hair with a slight wave, a round face with large eyes and a small nose, and a bright yellow hoodie with green stripes. The hoodie features a red and white Manchester United logo, a white collar, and a small green star at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

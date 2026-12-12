@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9f88bbc6da05cac27fcac88f895e7cd3384e539d10ec5289d56870392b60d751",
+  "description": "The woman has short, dark hair with a slight wave, framing her face. She wears a dark blue jacket with a light blue stripe across the chest, a high collar, and a black glove on her right hand. Her face features a small mole on her left cheek and a subtle smile. She wears a blue beanie with goggles resting on top.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

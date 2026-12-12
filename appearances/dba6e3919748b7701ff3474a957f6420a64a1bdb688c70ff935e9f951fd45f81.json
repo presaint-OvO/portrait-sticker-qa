@@ -1,0 +1,6 @@
+{
+  "source_sha256": "dba6e3919748b7701ff3474a957f6420a64a1bdb688c70ff935e9f951fd45f81",
+  "description": "The child wears a short, pink bob wig with a slightly wavy texture and a fringe. The face features a bright smile, dark eyes, and a small nose. The upper garment is a pink cardigan with a polka-dot scarf around the neck. The scarf has a light blue base with white polka dots and a round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

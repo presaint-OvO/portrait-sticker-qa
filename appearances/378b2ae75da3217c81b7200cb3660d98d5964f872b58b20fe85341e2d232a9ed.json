@@ -1,0 +1,6 @@
+{
+  "source_sha256": "378b2ae75da3217c81b7200cb3660d98d5964f872b58b20fe85341e2d232a9ed",
+  "description": "The man has short, dark brown hair with a distinct upward curl at the top. His face features a bright smile, light eyes, and a prominent nose. He wears a light-colored plaid shirt with a collar, and the neck has a visible lace trim.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

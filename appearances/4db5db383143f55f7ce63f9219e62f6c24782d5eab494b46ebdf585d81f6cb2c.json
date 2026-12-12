@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4db5db383143f55f7ce63f9219e62f6c24782d5eab494b46ebdf585d81f6cb2c",
+  "description": "The hair is short, dark, and slightly messy, with a prominent bun on top. The person has a light complexion, a small mole on the left cheek, and a visible tattoo on the left shoulder. The garment is a dark tank top with a simple round neckline, and a black cord necklace with a small pendant is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

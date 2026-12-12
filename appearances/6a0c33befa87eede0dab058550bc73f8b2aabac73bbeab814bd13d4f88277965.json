@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6a0c33befa87eede0dab058550bc73f8b2aabac73bbeab814bd13d4f88277965",
+  "description": "The child has short, dark brown hair with a slight wave, falling just past the ears. Their face features a bright, expressive look with a small, natural smile and a visible nose. They wear a blue hooded sweatshirt with a round neckline and a gray hood. The neck is visible, showing a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

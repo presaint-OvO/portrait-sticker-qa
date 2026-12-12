@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d635fb23f634374d97d25a441e51c0462ebff819facc6ce6a4fe91ece10b8bfe",
+  "description": "The woman has short, brown hair with a slight wave, styled in a neat, side-parted bob. Her face features a warm smile, blue eyes, and a small pearl earring. She wears a black zip-up jacket over a white t-shirt with a simple round pendant necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

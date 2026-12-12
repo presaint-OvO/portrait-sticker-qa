@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c1d22b593029b3afef016b6a921602cbc240e8752cc704e63bc64cce753f98dd",
+  "description": "The woman has dark brown hair pulled back into a ponytail, with a slight wave. Her face features a subtle smile, defined cheekbones, and a small earring. She wears a grey cardigan over a black top with a round neckline, and a blue lanyard with a logo at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a56b11a7039160a79869893698ff92ad32d57d5a899f858e47f4a19424fe2cc1",
+  "description": "The man has short, light brown hair with a slightly wavy texture, falling just past his ears. His face features a prominent nose and a subtle smile, with a visible ear and a small, dark mole on his left cheek. He wears a striped t-shirt under a dark green vest with a V-neckline. A dark green strap is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

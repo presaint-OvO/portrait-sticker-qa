@@ -1,0 +1,6 @@
+{
+  "source_sha256": "40b16343cd5982f83159ebe1c78e0a2d030d71b84b3e1581af6a8c07c918b601",
+  "description": "The woman has dark, wavy hair pulled back from her face, with a side braid and a red flower accessory. Her eyes are wide, lips are full, and she wears a dark red dress with a V-neckline. She has a silver earring and a ring on her left hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

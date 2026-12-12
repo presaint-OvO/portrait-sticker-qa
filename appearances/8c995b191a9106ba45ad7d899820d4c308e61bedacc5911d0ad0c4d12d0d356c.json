@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8c995b191a9106ba45ad7d899820d4c308e61bedacc5911d0ad0c4d12d0d356c",
+  "description": "The man has short, wavy hair with a dark tone, partially covered by a cap. His facial features include a light stubble and a focused gaze. He wears a dark jacket with a collar, and the neck shows a simple, unadorned neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

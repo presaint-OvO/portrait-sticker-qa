@@ -1,0 +1,6 @@
+{
+  "source_sha256": "85b1180b0e02d3d7b4b78cee1cf6e72d8866c8c41e59360e74c1ff2647f490de",
+  "description": "The woman has shoulder-length, wavy hair with warm, golden-brown tones. Her face features a bright smile, defined eyes, and a soft, natural complexion. She wears a purple and white striped cardigan with a V-neckline and a single purple button. A red signature is visible on the cardigan's front.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

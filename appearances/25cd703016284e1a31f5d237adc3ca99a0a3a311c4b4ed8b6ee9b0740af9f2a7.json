@@ -1,0 +1,6 @@
+{
+  "source_sha256": "25cd703016284e1a31f5d237adc3ca99a0a3a311c4b4ed8b6ee9b0740af9f2a7",
+  "description": "The man has short, dark hair with a slightly receding hairline. He has a light beard and mustache, and his eyes are dark with a subtle smile. He wears a white t-shirt with a black outline of Mexico and the text \"OAXACA 2006\" on the chest. The neckline is round, and the shirt has a simple design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

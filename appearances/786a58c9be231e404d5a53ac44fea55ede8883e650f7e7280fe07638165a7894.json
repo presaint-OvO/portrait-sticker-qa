@@ -1,0 +1,6 @@
+{
+  "source_sha256": "786a58c9be231e404d5a53ac44fea55ede8883e650f7e7280fe07638165a7894",
+  "description": "The woman has long, wavy hair with reddish-brown highlights, falling past her shoulders. Her face features defined eyes, a full mouth, and a subtle smile. She wears a sleeveless top with a floral pattern in soft tones, and a delicate silver bracelet on her wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
