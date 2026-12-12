@@ -1,0 +1,6 @@
+{
+  "source_sha256": "dcffbabe770ab6809129d524c3126dbdedb3cf4ec327c692d23cab1772eeb7b5",
+  "description": "The child has short, dark hair with a straight, neatly cut style. His face features a round, expressive nose and wide, dark eyes. He wears a red and white checkered shirt with a collar and a small black polo emblem at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

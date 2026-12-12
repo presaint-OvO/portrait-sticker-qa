@@ -1,0 +1,6 @@
+{
+  "source_sha256": "689f1251d22df65e38a5f29c7879d82a84a56c214afbccf80d1ee37e7c521ee1",
+  "description": "The man has long, dark hair with a slight wave, falling over his forehead. His facial features include a soft gaze and a subtle smile, with a light complexion. He wears a dark suit with a light purple shirt and a patterned tie. The neck is visible with a light-colored, textured tie.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

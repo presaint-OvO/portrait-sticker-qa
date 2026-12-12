@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4d5d712aeeef770ed454593b707f5158eb92e42fe086f64ee34758b81e869124",
+  "description": "The man has short, dark hair with a slightly wavy texture and a neat, straight-cut style. His facial features include a prominent nose and a subtle smile, with a light stubble. He wears a white zip-up jacket over a yellow t-shirt with a simple crew neck. A small, light-colored earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

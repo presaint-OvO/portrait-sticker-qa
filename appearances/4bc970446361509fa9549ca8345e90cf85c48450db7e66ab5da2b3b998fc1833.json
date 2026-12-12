@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4bc970446361509fa9549ca8345e90cf85c48450db7e66ab5da2b3b998fc1833",
+  "description": "The man has short, dark brown hair with a slightly wavy texture, cut to the jawline. He has a small nose ring and a light stubble. He wears a light blue V-neck t-shirt with a subtle texture. The neck has a thin, dark collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

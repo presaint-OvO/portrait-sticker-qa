@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f82b5ac005eda40b37c0e9ce1f690ff5cfc4021ea1986d80c4b9d46fd22eb875",
+  "description": "The man has short, neatly styled hair with a slight upward curl at the front, light brown in color. His facial features include a straight nose, a defined jawline, and a neutral expression. He wears a light pink t-shirt with a colorful \"Villainside\" graphic and a crew neck. The neck is visible with a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "af2adbfc256c4bcdcb1338b23601599dde3bfcdaa5ea57610e266d3e39c7a65e",
+  "description": "The subject has short, dark hair with a slightly tapered shape, appearing dark in tone. The face features a prominent nose, defined cheekbones, and a neutral expression. The individual wears a dark hoodie with a visible zipper, a patterned design on the chest, and a white collar. A backpack strap is visible over the shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

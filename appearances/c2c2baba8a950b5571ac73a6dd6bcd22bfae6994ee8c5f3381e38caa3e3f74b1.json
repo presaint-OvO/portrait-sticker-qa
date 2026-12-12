@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c2c2baba8a950b5571ac73a6dd6bcd22bfae6994ee8c5f3381e38caa3e3f74b1",
+  "description": "The woman has long, dark brown hair with a slight wave, falling over her shoulders. She wears a black bandana with \"PREMIUM\" embroidered in white, a shiny blue top with a high neckline, and a small silver hoop earring at her ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

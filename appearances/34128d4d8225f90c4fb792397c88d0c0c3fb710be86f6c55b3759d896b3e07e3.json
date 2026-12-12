@@ -1,0 +1,6 @@
+{
+  "source_sha256": "34128d4d8225f90c4fb792397c88d0c0c3fb710be86f6c55b3759d896b3e07e3",
+  "description": "The woman has long, dark, wavy hair that falls past her shoulders. She wears black-rimmed glasses, a black leather jacket over a light blue t-shirt, and a simple crew neck. Her smile reveals white teeth, and her neck is visible with a thin, dark collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

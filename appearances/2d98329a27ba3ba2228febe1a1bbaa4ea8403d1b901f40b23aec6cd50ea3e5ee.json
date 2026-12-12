@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2d98329a27ba3ba2228febe1a1bbaa4ea8403d1b901f40b23aec6cd50ea3e5ee",
+  "description": "The child has short, wavy brown hair with a slight fringe. His face features bright eyes, a wide smile, and a small nose. He wears a gray sweatshirt with yellow stripes and a round neckline. A black seatbelt is visible across his chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

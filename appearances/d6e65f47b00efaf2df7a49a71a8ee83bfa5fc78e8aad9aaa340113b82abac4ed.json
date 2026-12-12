@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d6e65f47b00efaf2df7a49a71a8ee83bfa5fc78e8aad9aaa340113b82abac4ed",
+  "description": "The woman has dark, tightly braided hair pulled back from her face, with a short, shaved head. She wears a white, patterned top with a delicate, high neckline and a simple white necklace. Her earrings are gold hoops, and she holds a plastic-wrapped object above her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

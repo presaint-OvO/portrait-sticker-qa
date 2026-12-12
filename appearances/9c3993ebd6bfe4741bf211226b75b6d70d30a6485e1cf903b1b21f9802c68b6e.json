@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9c3993ebd6bfe4741bf211226b75b6d70d30a6485e1cf903b1b21f9802c68b6e",
+  "description": "The woman has short, dark hair styled in a bun with a side part. Her face features a bright smile, prominent eyes, and a defined nose. She wears a black sleeveless vest with a collar, a blue top underneath, and a silver necklace with a leaf-shaped pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

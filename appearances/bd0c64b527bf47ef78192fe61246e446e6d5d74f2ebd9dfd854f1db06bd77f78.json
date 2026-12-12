@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bd0c64b527bf47ef78192fe61246e446e6d5d74f2ebd9dfd854f1db06bd77f78",
+  "description": "The boy has short, dark brown hair with a straight, neatly trimmed fringe. His face features a bright smile, light freckles, and a small nose. He wears a royal blue t-shirt with a white \"ONE W\" graphic and a \"SINCE 19\" text on the chest. The neckline is round, and the collar is slightly raised. No accessories are visible.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

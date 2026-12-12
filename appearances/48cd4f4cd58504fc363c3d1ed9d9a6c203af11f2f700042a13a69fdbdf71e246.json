@@ -1,0 +1,6 @@
+{
+  "source_sha256": "48cd4f4cd58504fc363c3d1ed9d9a6c203af11f2f700042a13a69fdbdf71e246",
+  "description": "The woman has long, straight brown hair that falls over her shoulders. She wears a bright green t-shirt with a round neckline. Her face features a warm smile, defined eyebrows, and a visible necklace with a small pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

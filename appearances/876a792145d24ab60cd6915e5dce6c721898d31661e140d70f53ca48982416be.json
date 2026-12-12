@@ -1,0 +1,6 @@
+{
+  "source_sha256": "876a792145d24ab60cd6915e5dce6c721898d31661e140d70f53ca48982416be",
+  "description": "The man has neatly combed, graying hair with a side part, short on the sides and longer on top. He wears a dark pinstripe suit with a white collared shirt and a red tie. His glasses have thin frames, and the neck shows a crisp, white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

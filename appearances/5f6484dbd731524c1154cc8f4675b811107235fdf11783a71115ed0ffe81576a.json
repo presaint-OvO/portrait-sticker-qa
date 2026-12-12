@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5f6484dbd731524c1154cc8f4675b811107235fdf11783a71115ed0ffe81576a",
+  "description": "The woman has long, wavy dark hair that falls over her shoulders. Her face features defined eyebrows, dark eyes, and a slight smile. She wears a turquoise sleeveless top with a round neckline and a red bracelet on her wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

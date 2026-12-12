@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1c8361e31263c2c57ce958be07f39ec5bade339455517ae2ddaf012095bdef60",
+  "description": "The woman has wavy, shoulder-length dark brown hair with soft curls framing her face. Her facial features include a straight nose, defined cheekbones, and a subtle smile. She wears a black lace top with a round neckline and a delicate necklace featuring a small, oval pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

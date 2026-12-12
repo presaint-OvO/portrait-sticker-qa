@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1bc1739d6e7e94bc2faeef0353af8f3336461c5e930f64ce49eaf4f486babdb2",
+  "description": "The man has short, neatly styled hair with a mix of brown and gray tones, swept back from his forehead. His facial features include a warm smile, a light stubble, and a friendly expression. He wears a dark gray suit with a crisp white shirt and a blue tie, and his hands are clasped together in front of him.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "19db5e5d360eef74a4c865187750ffd40c6eb8b25654025855519ccb9452f79e",
+  "description": "The child has straight, light brown hair with a slight wave, cut to the shoulders. Their face features bright blue eyes, a small nose, and a neutral expression. The hoodie is black with white skull and barbed wire patterns, featuring a high collar and a hood with a small, rounded ear detail.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

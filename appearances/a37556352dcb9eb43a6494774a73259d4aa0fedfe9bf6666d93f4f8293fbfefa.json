@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a37556352dcb9eb43a6494774a73259d4aa0fedfe9bf6666d93f4f8293fbfefa",
+  "description": "The man has short, neatly styled hair with a slight fade, dark in color. He has a well-groomed beard and mustache, and a bright smile. He wears a light-colored, collared shirt with a subtle striped pattern and a light brown tie. The neck is visible with a simple, clean collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

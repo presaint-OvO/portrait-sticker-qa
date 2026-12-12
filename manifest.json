@@ -288,6 +288,22 @@
     "source_sha256": "4ff0567dbca5093a2e3ea5b1b664516d244629c1893464c850480f13fbcc389d"
   },
   {
+    "id": "p0109",
+    "category": "Woman",
+    "source_id": "v13_048399",
+    "author": "Romerito Pontes",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm7.staticflickr.com/8637/16757077432_f00060f612_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/5c2de96d474403a6_9c0116b1.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task02",
+    "sheet": "task02/sheets/p0109.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0109_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0109_source.png",
+    "sheet_sha256": "fc15f844427cce53606a19ea8298924b9496d42379f17d9ae5e75fbb0ea9d644",
+    "source_sha256": "d2bbaf0ee0f438fe01d7f0a83188861ca0fdc6127cd90317f85ead1210d620f2"
+  },
+  {
     "id": "p0201",
     "category": "Woman",
     "source_id": "v13_047671",
@@ -414,6 +430,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0208_source.png",
     "sheet_sha256": "d231260968ef1a64531944b6e790c12d265920fc595316c8895444e54b169455",
     "source_sha256": "43245d01dc5d4c279f9b261e05534a4f6ae240a9829252c3a0a5c595ce44df5c"
+  },
+  {
+    "id": "p0209",
+    "category": "Boy",
+    "source_id": "v13_042342",
+    "author": "Michael Bentley",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c4.staticflickr.com/6/5466/8949715028_158455c832_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/ebf7472ad8c6c25b_ddd140e6.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task03",
+    "sheet": "task03/sheets/p0209.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0209_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0209_source.png",
+    "sheet_sha256": "f7bac2f7001531f295e1f40b3985469eed83bc6de51cd25175285c86a7082665",
+    "source_sha256": "f273af74fc1fac3fb3d1106f05fcd51bce6b6da490ed4bd9db6d2ab6844cefa7"
   },
   {
     "id": "p0301",
@@ -544,6 +576,22 @@
     "source_sha256": "6c971b3b1322db3c9d05b9b92ea0a8393a669aa342136cdc887d745c2a0f7e69"
   },
   {
+    "id": "p0309",
+    "category": "Girl",
+    "source_id": "v13_043730",
+    "author": "Nick Webb",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c1.staticflickr.com/6/5299/5543111139_397d08fc6e_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/777733ea690e1668_c610abe6.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task04",
+    "sheet": "task04/sheets/p0309.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-04/p0309_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-04/p0309_source.png",
+    "sheet_sha256": "40850a18582a26e64fd249661ea048111b78d1c08eeb221cce5fafaf4aa821bc",
+    "source_sha256": "9efda03e97c606c458bd75d5e8572e1ff849e151650fe394b0d8abb02d9703d7"
+  },
+  {
     "id": "p0401",
     "category": "Girl",
     "source_id": "v13_042898",
@@ -670,6 +718,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-05/p0408_source.png",
     "sheet_sha256": "151b8950db2e03ef611053d33465a02b7dbbc9f727f942a3258af039a23d5570",
     "source_sha256": "72af9bda03de23e4eaf80036c5a02248721482d046dec5b1a1ebde6553cfebe2"
+  },
+  {
+    "id": "p0409",
+    "category": "Man",
+    "source_id": "v13_046060",
+    "author": "Simon Fraser University -  University Communications",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm7.staticflickr.com/3687/9218833412_43642ae459_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/6a38d70d69294c96_f3f6d1d5.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task05",
+    "sheet": "task05/sheets/p0409.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-05/p0409_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-05/p0409_source.png",
+    "sheet_sha256": "3f271d8f6abf23fd2b07890aa72ee06606a2f634ed134eb19d162b9ec674cc7d",
+    "source_sha256": "8808d9603b3e1ba19c5e70d4073872d1f4cb2d0d870e0243d0b9ae53134ab270"
   },
   {
     "id": "p0501",
@@ -800,6 +864,22 @@
     "source_sha256": "4aa244109e1e04e76dd2772d15601e991c0d7eb91b1a4a2933cceab519f9b50b"
   },
   {
+    "id": "p0509",
+    "category": "Girl",
+    "source_id": "v13_044301",
+    "author": "Huei-Chiang Tsai",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c1.staticflickr.com/3/2373/2168314071_cb4387e852_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/b192c34d718d9be8_90f49ab6.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task06",
+    "sheet": "task06/sheets/p0509.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-06/p0509_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-06/p0509_source.png",
+    "sheet_sha256": "5c7e1fb77f17d92408fd072059982c45b23be7be37c7ca973d59cf15d9335a24",
+    "source_sha256": "532681f0732c3ee22aed99a8cf6746ef8a140dfdf8a752b91ed47160a42da398"
+  },
+  {
     "id": "p0601",
     "category": "Woman",
     "source_id": "v13_048681",
@@ -926,6 +1006,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0608_source.png",
     "sheet_sha256": "f57dbe384309edd2a9faa1e0dfe0c7ff0f57bf61f093e0fed6a56effec7d6db0",
     "source_sha256": "47ca29e76733dda5bf1792584587cce8fb4e92561a8695800acfc72704970437"
+  },
+  {
+    "id": "p0609",
+    "category": "Man",
+    "source_id": "v13_046770",
+    "author": "Security &amp; Defence Agenda",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm5.staticflickr.com/2890/11234571524_a4f640860b_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/b0cb639ff7335104_31b3629b.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task07",
+    "sheet": "task07/sheets/p0609.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0609_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0609_source.png",
+    "sheet_sha256": "3c7d37fdc2b35ad241fb963ab77b2b802c4f39ca213e5493f88d69395a433501",
+    "source_sha256": "0a6d28a5f9990253a89fce7d3874f3545278ad7cf95b49caef331bf00ec4d8a2"
   },
   {
     "id": "p0701",
@@ -1294,5 +1390,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0907_source.png",
     "sheet_sha256": "dbc24ef48d2542423de97d74dbcb85c0d2870d8602fdfd20e32bff3688f67e29",
     "source_sha256": "ec94438bee8f78f7ac68c04c2e3020f40e14bec025c9a71b391e2108d0479cfa"
+  },
+  {
+    "id": "p0908",
+    "category": "Woman",
+    "source_id": "v13_048115",
+    "author": "D G Brown",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm5.staticflickr.com/3037/4560537867_ba42782601_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/3ea2ec284ebe1e14_5b4d9cbb.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task10",
+    "sheet": "task10/sheets/p0908.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0908_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0908_source.png",
+    "sheet_sha256": "d967c7706f7d262417a4b5c972229a99800c5d8954189f462ab76d6704e14776",
+    "source_sha256": "94c374b79b6ac3643192aca6b985b22b59cf96df33b10fe64d14b9958f999ff5"
   }
 ]

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "24492294b9841296b88a890cef0149ca2be3ffdac877bf10b9c5f847ff651c95",
+  "description": "The woman has dark, straight hair pulled back from her face, with a smooth, straight texture and a slight wave at the top. Her facial features include a soft smile, light brown eyes, and a small, natural nose. She wears a dark gray t-shirt with a red graphic on the chest, a round neckline, and a visible red necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

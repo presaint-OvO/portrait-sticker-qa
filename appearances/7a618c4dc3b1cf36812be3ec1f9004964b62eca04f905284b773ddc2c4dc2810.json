@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7a618c4dc3b1cf36812be3ec1f9004964b62eca04f905284b773ddc2c4dc2810",
+  "description": "The man has short, neatly styled hair with a mix of gray and brown tones. His facial features include deep-set eyes, a prominent nose, and a slight smile. He wears a red and black checkered shirt with a buttoned collar. A yellow earpiece is visible on his right ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

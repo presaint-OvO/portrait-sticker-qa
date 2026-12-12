@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ba1717fa1b7df905d2872f9e365de185e5d56cd38cba2f5ecc1d2786a7604fe9",
+  "description": "The woman has long, wavy brown hair that falls over her shoulders. She wears a black blazer with a V-neckline, a white shirt, and a delicate necklace with a small pendant. Her red lipstick and small earrings are visible.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

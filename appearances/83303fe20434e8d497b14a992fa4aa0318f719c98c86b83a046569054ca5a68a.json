@@ -1,0 +1,6 @@
+{
+  "source_sha256": "83303fe20434e8d497b14a992fa4aa0318f719c98c86b83a046569054ca5a68a",
+  "description": "The woman has shoulder-length, wavy, light brown hair with bangs framing her face. Her eyes are light blue, and she wears a black, v-neck sweater with a subtle texture. A thin, dark strap from a purse is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

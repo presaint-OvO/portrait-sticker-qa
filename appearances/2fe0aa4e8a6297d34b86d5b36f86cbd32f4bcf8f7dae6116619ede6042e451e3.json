@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2fe0aa4e8a6297d34b86d5b36f86cbd32f4bcf8f7dae6116619ede6042e451e3",
+  "description": "The child has dark, wavy hair that falls to the shoulders, with a soft, natural texture. The face features a prominent nose and a slightly open mouth, with a subtle expression. The person wears a pink t-shirt with a dark graphic, a round neckline, and a pink apron with a visible strap over the shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f32e76efb6af10564c52dbe8adb3080895eb6e1c3d7d85a643de193c9e1264ee",
+  "description": "The woman has short, styled hair with a mix of blonde and gray tones, swept back from her forehead. She wears red-framed glasses, a black blazer with a V-neckline, and a double strand of pearls around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

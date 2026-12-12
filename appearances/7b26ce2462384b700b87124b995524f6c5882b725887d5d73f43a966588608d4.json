@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7b26ce2462384b700b87124b995524f6c5882b725887d5d73f43a966588608d4",
+  "description": "The man has a spiky, short haircut with a mix of dark and light tones, giving it a textured appearance. He wears glasses with dark frames, a plaid shirt with a collar, and a dark t-shirt visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

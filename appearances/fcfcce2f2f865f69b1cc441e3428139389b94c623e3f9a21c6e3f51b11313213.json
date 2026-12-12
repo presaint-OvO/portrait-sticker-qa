@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fcfcce2f2f865f69b1cc441e3428139389b94c623e3f9a21c6e3f51b11313213",
+  "description": "The man has short, dark hair with a slightly wavy texture and a natural, relaxed shape. His facial features include a broad smile, a prominent nose, and a well-defined jawline. He wears a dark blue t-shirt with a simple crew neck. The neck is smooth and unadorned, with no visible accessories.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8f1f3bdf58d4f438b11c01823034c7e971e64c8bc0eb313f768a7aae13a5d156",
+  "description": "The boy has short, light brown hair with a slightly spiky top. His face shows a squinted expression with a visible nose and open mouth. He wears a green t-shirt with a small blue logo on the chest. The neckline is round, and the shirt has a simple design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "191f2e1dd63016623b8b0c1d2b58f42e492a4ee7a6393bb46cad2116656858a7",
+  "description": "The boy has short, straight, light blonde hair with a slightly rounded top. His face features a small nose, wide eyes, and a faint smile. He wears a red sweatshirt with a Spider-Man graphic on the front, a crew neck, and a small black tag at the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

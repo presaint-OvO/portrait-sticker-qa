@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2a09d58ddafc6f007ac2b9e868f0d5e1b94a931075c9b6d8e95a204534b0e621",
+  "description": "The man has short, dark hair with a slight fade, a prominent forehead, and a serious expression. He wears a dark suit with a light blue shirt and a red tie with white polka dots. The suit has a classic collar, and he wears thin-framed glasses.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
