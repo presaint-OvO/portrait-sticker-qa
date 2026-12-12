@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f6c657db7da67769806f7108f0b23d04bd4c9249a8b14718390b0393385f2b21",
+  "description": "The boy has short, dark brown hair with a slightly tousled texture. His face shows a bright, expressive expression with freckles and a wide, open mouth. He wears a blue rugby jersey with yellow stripes, a circular club emblem, and a black undershirt. The collar is a simple V-neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

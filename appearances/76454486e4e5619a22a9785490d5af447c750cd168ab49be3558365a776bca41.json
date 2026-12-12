@@ -1,0 +1,6 @@
+{
+  "source_sha256": "76454486e4e5619a22a9785490d5af447c750cd168ab49be3558365a776bca41",
+  "description": "The man has short, dark hair with a slight fade on the sides, a neatly trimmed beard, and a warm smile. He wears a plain white V-neck t-shirt and a thin silver chain necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

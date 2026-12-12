@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8fe12077944d5cd7c9474922b036fd4c610fbbfb9ec53b4230b9d1ed009a6074",
+  "description": "The man has short, dark brown hair with a slight upward curl at the top. He wears glasses with dark frames and a light green tint. His facial features include a prominent mustache and a goatee. He wears a dark blue t-shirt with yellow lettering and a V-neckline. A blue strap is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

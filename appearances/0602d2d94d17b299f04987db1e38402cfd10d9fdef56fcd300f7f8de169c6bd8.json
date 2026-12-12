@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0602d2d94d17b299f04987db1e38402cfd10d9fdef56fcd300f7f8de169c6bd8",
+  "description": "The woman has short, dark brown hair with a slightly tousled texture. Her face features a warm smile, defined eyebrows, and a visible necklace with beads. She wears a dark jacket over a patterned top with a circular design and a round neckline. A silver earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

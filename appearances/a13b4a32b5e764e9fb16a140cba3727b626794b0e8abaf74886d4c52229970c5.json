@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a13b4a32b5e764e9fb16a140cba3727b626794b0e8abaf74886d4c52229970c5",
+  "description": "The man has a short, dark hair with a slight curl at the front, a light stubble, and a nose piercing. He wears a dark green sweater with a high collar and a textured pattern. The neck has a visible dark green scarf with a subtle pattern.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

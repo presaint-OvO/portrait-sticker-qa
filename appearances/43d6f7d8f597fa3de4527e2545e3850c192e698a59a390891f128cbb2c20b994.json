@@ -1,0 +1,6 @@
+{
+  "source_sha256": "43d6f7d8f597fa3de4527e2545e3850c192e698a59a390891f128cbb2c20b994",
+  "description": "The woman has long, straight brown hair with a slight wave, falling over her shoulders. She wears a black fur hat with a wide brim and a soft, rounded shape. Her face features bright green eyes, a warm smile, and a light complexion. She wears a gray, textured sweater with a round neckline. A thin black cord hangs from her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

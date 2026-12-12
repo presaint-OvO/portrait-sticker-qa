@@ -1,0 +1,6 @@
+{
+  "source_sha256": "13e4f4b1d482e9cc47b741a7195fdb58ab5d5eeae31842e0e3c3a7661a5709b6",
+  "description": "The woman has voluminous, wavy dark brown hair that falls past her shoulders. Her face is expressive with a wide-open mouth, showing teeth, and her eyes are tightly closed. She wears a pink patterned top with a halter neckline. A dark brown strap crosses her neck, suggesting a bag or accessory.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

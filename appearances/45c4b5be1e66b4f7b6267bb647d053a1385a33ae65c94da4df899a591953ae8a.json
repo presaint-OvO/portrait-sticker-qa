@@ -1,0 +1,6 @@
+{
+  "source_sha256": "45c4b5be1e66b4f7b6267bb647d053a1385a33ae65c94da4df899a591953ae8a",
+  "description": "The man has short, dark hair with a slightly curved shape, cut to the side. His facial features include a light stubble, a straight nose, and a neutral expression. He wears a dark blue t-shirt with a simple crew neck. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

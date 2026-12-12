@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fce0dedcc5ae2f8568ba74be25a7bda11ea7b98f6bfa6cb660cf18d7889f7d08",
+  "description": "The girl has dark, wavy hair that falls to her shoulders, with a soft, natural curve. Her face features a gentle smile, with bright eyes and a slightly raised brow. She wears a white dress with red floral embroidery and a sheer, ruffled neckline. A small red bow adorns the front of her dress.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

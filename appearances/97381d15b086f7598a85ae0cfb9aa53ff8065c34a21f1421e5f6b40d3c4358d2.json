@@ -1,0 +1,6 @@
+{
+  "source_sha256": "97381d15b086f7598a85ae0cfb9aa53ff8065c34a21f1421e5f6b40d3c4358d2",
+  "description": "The woman has long, wavy hair with a dark base and a reddish tint on the right side. Her face features a soft, closed expression with a visible nose and lips. She wears a black t-shirt with a white \"COM\" logo on the chest, and the neckline is round. A small black earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

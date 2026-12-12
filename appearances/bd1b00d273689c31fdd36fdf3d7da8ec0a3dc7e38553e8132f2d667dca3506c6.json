@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bd1b00d273689c31fdd36fdf3d7da8ec0a3dc7e38553e8132f2d667dca3506c6",
+  "description": "The woman has long, straight hair with a slight wave, dark in tone, falling past her shoulders. Her face features a soft smile, defined eyes, and a small heart-shaped pendant on a chain necklace. She wears a dark, textured cardigan with a V-neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

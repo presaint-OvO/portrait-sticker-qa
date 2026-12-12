@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2c6b95a908e4e177932cca0a37b63a833dc7680dea847e8418d7a2798eb8aaca",
+  "description": "The woman has wavy, shoulder-length black hair with a soft, natural wave. Her face features a defined jawline, full lips, and subtle makeup. She wears a coral-colored top with a deep V-neckline and a delicate, teardrop-shaped necklace with a sparkling pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

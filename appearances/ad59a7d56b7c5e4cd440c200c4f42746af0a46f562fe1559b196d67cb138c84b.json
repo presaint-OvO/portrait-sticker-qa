@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ad59a7d56b7c5e4cd440c200c4f42746af0a46f562fe1559b196d67cb138c84b",
+  "description": "The child has shoulder-length, wavy brown hair with a soft fringe. Her face features large, dark eyes and a gentle smile. She wears a brown polka-dot dress with a ruffled neckline and a small white detail at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

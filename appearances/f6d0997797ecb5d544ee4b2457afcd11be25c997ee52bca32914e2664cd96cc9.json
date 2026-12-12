@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f6d0997797ecb5d544ee4b2457afcd11be25c997ee52bca32914e2664cd96cc9",
+  "description": "The woman has a high ponytail with short, light brown hair. Her face features a gentle smile, with visible laugh lines and a soft, natural complexion. She wears a red plaid shirt with studded shoulders, a V-neckline, and a black undershirt at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

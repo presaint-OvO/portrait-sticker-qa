@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ea0c09197ef81e8aad66f65c86a7842e52bcf75a8c626cab690c8c4397230ee8",
+  "description": "The baby has short, fine, light brown hair with a soft, slightly wavy texture. The face features large, dark eyes, a small nose, and a delicate, slightly chubby cheeks. The baby wears a white onesie with a red tiger face on the chest, a lace headband, and a ruffled neckline. The neck has a small, simple white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

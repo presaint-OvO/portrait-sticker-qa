@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9ba231aa0ad8e0ca9fd2c3cbfa553c7ff5c14bdb02b2582e0f5e9dae90d48ae1",
+  "description": "The man has short, graying hair with a distinct side part, and his face shows a calm expression with visible wrinkles. He wears a dark, zippered fleece jacket with a high collar, and the neck has a small, silver zipper pull.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

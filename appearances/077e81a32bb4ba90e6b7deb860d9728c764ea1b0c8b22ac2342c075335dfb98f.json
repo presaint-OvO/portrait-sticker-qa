@@ -1,0 +1,6 @@
+{
+  "source_sha256": "077e81a32bb4ba90e6b7deb860d9728c764ea1b0c8b22ac2342c075335dfb98f",
+  "description": "The woman has long, dark hair that falls past her shoulders. She wears a black cap, a blue sweater with black polka dots, and a high collar. Her face shows a warm smile, and her neck has a black turtleneck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

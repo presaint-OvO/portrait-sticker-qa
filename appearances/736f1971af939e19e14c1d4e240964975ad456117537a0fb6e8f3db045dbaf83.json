@@ -1,0 +1,6 @@
+{
+  "source_sha256": "736f1971af939e19e14c1d4e240964975ad456117537a0fb6e8f3db045dbaf83",
+  "description": "The woman has straight, medium-length brown hair with a straight fringe. She wears a black cardigan over a red floral shirt with a round neckline. A green lanyard with white text is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

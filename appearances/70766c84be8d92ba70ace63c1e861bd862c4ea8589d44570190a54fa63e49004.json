@@ -1,0 +1,6 @@
+{
+  "source_sha256": "70766c84be8d92ba70ace63c1e861bd862c4ea8589d44570190a54fa63e49004",
+  "description": "The woman has long, straight, reddish-brown hair with a slight wave, falling past her shoulders. Her facial features include defined eyebrows, a straight nose, and a soft pink lip. She wears a mustard-yellow top with a V-neckline, and a simple ring is visible on her left hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

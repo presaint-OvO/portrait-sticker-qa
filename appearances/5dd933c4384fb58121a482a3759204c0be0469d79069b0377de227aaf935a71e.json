@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5dd933c4384fb58121a482a3759204c0be0469d79069b0377de227aaf935a71e",
+  "description": "The child has short, wavy hair with a light brown base and darker roots, framing a round face with large, expressive eyes. She wears a pink and white polka-dotted shirt with a rounded neckline and a green star-shaped accessory at the front.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

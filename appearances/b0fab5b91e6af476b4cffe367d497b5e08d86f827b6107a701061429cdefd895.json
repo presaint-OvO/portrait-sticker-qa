@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b0fab5b91e6af476b4cffe367d497b5e08d86f827b6107a701061429cdefd895",
+  "description": "The man has short, dark hair with a slightly curved shape, falling just past his ears. His facial features include a straight nose and a light stubble, with a focused expression. He wears a white, collared shirt with a small black microphone clipped to the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

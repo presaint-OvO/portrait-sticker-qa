@@ -1,0 +1,6 @@
+{
+  "source_sha256": "822a56170ff7c2593453bdb3440fef11044997eee76543005c7a46560f7b5ea0",
+  "description": "The child has a tightly coiled, short afro with dark, rich tones. Their face features a prominent nose, wide eyes, and a slightly open mouth. They wear a red and black plaid shirt with a high collar, and the neck shows a red collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

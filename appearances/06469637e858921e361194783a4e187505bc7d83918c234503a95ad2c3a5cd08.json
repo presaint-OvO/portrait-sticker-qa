@@ -1,0 +1,6 @@
+{
+  "source_sha256": "06469637e858921e361194783a4e187505bc7d83918c234503a95ad2c3a5cd08",
+  "description": "The woman has straight, medium-length brown hair with a straight fringe. She wears black-rimmed glasses and a zebra-print hoodie with a black and white pattern and a round neckline. Her neck shows a black and white patterned garment with a visible zipper.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

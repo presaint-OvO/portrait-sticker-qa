@@ -1,0 +1,6 @@
+{
+  "source_sha256": "41f52c31c4bf7d886460138da432fabad3444968e54b8e73f87ee310fc05b786",
+  "description": "The boy has short, curly hair that is dark brown. His face features a prominent nose and a slightly open mouth. He wears a red t-shirt with a Spider-Man graphic and a round neckline. A small earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

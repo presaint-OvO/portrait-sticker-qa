@@ -1,0 +1,6 @@
+{
+  "source_sha256": "872bb068758f36732334bbff93cf35e2c4075a79fc8cc928a430a2953cb283ca",
+  "description": "The baby has short, rounded hair with a light brown tone, falling just above the ears. The face features large, dark eyes, a small nose, and a slightly open mouth. The baby wears a red and black striped long-sleeve shirt with a round neckline. The neck has a visible dark blue trim.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

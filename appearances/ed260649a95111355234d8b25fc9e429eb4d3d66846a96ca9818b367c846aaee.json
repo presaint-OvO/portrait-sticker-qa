@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ed260649a95111355234d8b25fc9e429eb4d3d66846a96ca9818b367c846aaee",
+  "description": "The woman has shoulder-length, light brown hair with a slight wave, styled in a side ponytail. Her face features dark eyeliner, bold pink lipstick, and a neutral expression. She wears a maroon sweatshirt with a small white \"BAM\" logo on the chest, a round neckline, and a visible striped collar at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "01072e71984b807b24bcb47a56fc83d1050e49c421b6f944799409d6a4774713",
+  "description": "The woman has long, wavy brown hair that falls over her shoulders. Her face features a bright smile with a freckled complexion and a small nose ring. She wears a purple top with a ruffled neckline and a silver necklace with a circular pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

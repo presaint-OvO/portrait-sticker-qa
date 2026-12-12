@@ -1,0 +1,6 @@
+{
+  "source_sha256": "10b9d74289f8a0b76a37c3d21530470d9d1ba80ed2e147df2971d95b5963d030",
+  "description": "The boy has short, straight brown hair with a slightly tousled look. He has a bright smile, freckles across his nose and cheeks, and a small, round, colorful pin on his shirt. He wears a white t-shirt with a Mickey Mouse design and a gold chain necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

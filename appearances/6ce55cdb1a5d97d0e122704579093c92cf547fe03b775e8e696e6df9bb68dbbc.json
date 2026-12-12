@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6ce55cdb1a5d97d0e122704579093c92cf547fe03b775e8e696e6df9bb68dbbc",
+  "description": "The woman has short, dark brown hair with a slightly tousled texture. Her face features bold makeup, including dark eyeliner and a bright red lip. She wears a black-and-white patterned jacket with a high collar and a green beaded necklace. A large, shiny green ring adorns her left hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

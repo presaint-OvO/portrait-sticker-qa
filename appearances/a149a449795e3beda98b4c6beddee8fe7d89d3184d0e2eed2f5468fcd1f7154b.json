@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a149a449795e3beda98b4c6beddee8fe7d89d3184d0e2eed2f5468fcd1f7154b",
+  "description": "The man has short, neatly styled hair with a light brown color, cut to a chin-length. He wears black-framed glasses, a grey V-neck sweater with a dark collar, and a clean, bright smile.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

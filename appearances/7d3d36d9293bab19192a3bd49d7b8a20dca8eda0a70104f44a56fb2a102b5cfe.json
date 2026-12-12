@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7d3d36d9293bab19192a3bd49d7b8a20dca8eda0a70104f44a56fb2a102b5cfe",
+  "description": "The woman has long, dark hair with a slight wave, falling past her shoulders. Her face features a prominent nose and a subtle smile, with a visible ring on her left hand. She wears a floral-patterned top with a V-neckline, and a watch with a blue strap is visible on her left wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
