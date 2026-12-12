@@ -1,0 +1,6 @@
+{
+  "source_sha256": "eb63f14837714050b331c2d1adb9cc9fea9c14bccde03287826a2d0751a50fd1",
+  "description": "The child has short, dark hair with a slightly wavy texture, falling just past the forehead. Their face features a soft, round shape with a gentle smile, dark eyes, and a small, natural nose. The child wears a pink long-sleeved shirt with horizontal stripes in yellow, blue, and white, and a round neckline. The neck is visible with a simple, round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

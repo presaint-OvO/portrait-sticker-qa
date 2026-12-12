@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8008a353f185ab0a54d37d59118e8fa1ff5a3de5aa1c8b6df347fa95f52f1f53",
+  "description": "The man has short, dark hair with a slight wave, a prominent forehead, and a strong, smiling expression. He wears a dark wetsuit with a high collar and a GATH helmet. The neck has a visible strap, and the helmet has a black visor.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "22a7f92d6f9a74de25b6b6a1f0a01fe43a1b2eaf9eb52e3732ec552e5a2bb398",
+  "description": "The woman's hair is styled in a high bun with loose strands framing her face. Her hair is light brown with darker roots, and her face features bright red lipstick and a defined jawline. She wears a white tank top with a tiger graphic and a round neckline. Her neck is visible with a black strap from a bag.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

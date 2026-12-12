@@ -1,0 +1,6 @@
+{
+  "source_sha256": "19b8f105bcfb4a896b91cdef72e49302e51e408d4bf840fe166956432701aed1",
+  "description": "The man has short, neatly styled hair with a mix of gray and brown tones, swept back from his forehead. His facial features include a light stubble and a warm, engaging smile. He wears a navy blue sports jacket with a light blue zipper and a logo on the left chest. The jacket has a high collar and a visible \"IFD\" logo on the right shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

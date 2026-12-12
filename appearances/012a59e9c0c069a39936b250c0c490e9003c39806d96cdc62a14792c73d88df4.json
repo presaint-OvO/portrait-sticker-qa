@@ -1,0 +1,6 @@
+{
+  "source_sha256": "012a59e9c0c069a39936b250c0c490e9003c39806d96cdc62a14792c73d88df4",
+  "description": "The baby has short, light brown hair with a slightly wavy texture, falling just past the ears. The face features large, expressive blue eyes, a small nose, and a slightly downturned mouth. The baby wears a light-colored dress with a red floral pattern and a round neckline. The neck is visible, showing a simple, rounded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

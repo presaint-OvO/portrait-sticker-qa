@@ -192,6 +192,22 @@
     "source_sha256": "3b33ac6136d8a2f0378530f64e0c9a812e963ece2a9041257cd886d99554b29f"
   },
   {
+    "id": "p0103",
+    "category": "Woman",
+    "source_id": "v13_048126",
+    "author": "vincent lee",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm2.staticflickr.com/7477/15629938308_1d2a32d2cf_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/3f8c4286578d43d1_c343c400.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task02",
+    "sheet": "task02/sheets/p0103.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0103_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0103_source.png",
+    "sheet_sha256": "6e7c1268c2cfe95640b4fea9d82c59529986783f1a214db1f2a1f9f89e449ec2",
+    "source_sha256": "8f9de910b0a4cd2274277dcf6bf51befca6b09e3dd2e2243d152ef9338ec80cb"
+  },
+  {
     "id": "p0201",
     "category": "Woman",
     "source_id": "v13_047671",
@@ -222,6 +238,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0202_source.png",
     "sheet_sha256": "d0d931abb630eac8f48ecae7c7ac62f5120cd2b6632555cf017226d9d62053b5",
     "source_sha256": "85bce05084cd2be7da65ec55c8b49ed2928292b1646032414db0936f6a8bea25"
+  },
+  {
+    "id": "p0203",
+    "category": "Girl",
+    "source_id": "v13_044746",
+    "author": "Sam Galison",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c3.staticflickr.com/4/3346/3249365546_a88a7ac693_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/e28b8183dad30fca_10d3caea.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task03",
+    "sheet": "task03/sheets/p0203.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0203_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0203_source.png",
+    "sheet_sha256": "6c18eab74f50f34640b496982d8de4eb1c3c85641fdb6ea5bd2669e17e69460a",
+    "source_sha256": "4373755837d21409675f745bf30422a2f7416ce0bb9f11a3ab01a0041eb2af7d"
   },
   {
     "id": "p0301",
@@ -304,6 +336,22 @@
     "source_sha256": "54219a8247a0ecdc72de71f65324bef26f65427def6fb4894e2e374cb142bbcd"
   },
   {
+    "id": "p0502",
+    "category": "Girl",
+    "source_id": "v13_044105",
+    "author": "C-LIVE officiel",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm7.staticflickr.com/6216/6304250320_445418b2be_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/9f7cc9b8f92c4a86_6c71c7d3.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task06",
+    "sheet": "task06/sheets/p0502.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-06/p0502_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-06/p0502_source.png",
+    "sheet_sha256": "c8edb9de6b43b49a164f35600d0e2f9cb2f476b0d691574c93723f9dc2f36d5d",
+    "source_sha256": "78df10709829a35b15c4c6463de9c95bbff1ed8422f3873a910613781576cc94"
+  },
+  {
     "id": "p0601",
     "category": "Woman",
     "source_id": "v13_048681",
@@ -318,6 +366,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0601_source.png",
     "sheet_sha256": "0c74744fd042451c7ea2a9696db62b38966030c1455a4e96d9afb28bf2b2355c",
     "source_sha256": "7ee9ac5759470eb911397aafb423ebc3b3451981011ee0bda13afd10390b0387"
+  },
+  {
+    "id": "p0602",
+    "category": "Boy",
+    "source_id": "v13_040991",
+    "author": "ND Strupler",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm4.staticflickr.com/7528/16241674981_568c07c974_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/64be20565f7833f3_d72e879e.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task07",
+    "sheet": "task07/sheets/p0602.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0602_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0602_source.png",
+    "sheet_sha256": "402dc9b2b9c6bfa1583e4d7376da7eaed011eb7b18bff980cc227e47a27197bf",
+    "source_sha256": "0b5ebd41e77d182be233d0fd4a99b0baa060db04da67a7ac20d6baaf77771945"
   },
   {
     "id": "p0701",
@@ -336,6 +400,22 @@
     "source_sha256": "82af3316a2f5edaf3978eaf94cb1e81615027d96cc65222e4d00345eca6b6952"
   },
   {
+    "id": "p0702",
+    "category": "Boy",
+    "source_id": "v13_042379",
+    "author": "MangAndri Kasep",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm4.staticflickr.com/3481/3768134454_f030b95b69_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/f2443a3ae8b98863_4b032209.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task08",
+    "sheet": "task08/sheets/p0702.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-08/p0702_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-08/p0702_source.png",
+    "sheet_sha256": "2c09095f1bacb4e593b4d5b3de4a828eb3fb20343f5fdba26a1ef2d84134a243",
+    "source_sha256": "e9bf98cb5f9360a6d1b445632b9809d07e983c09ddd0378feac71fd3b724346a"
+  },
+  {
     "id": "p0801",
     "category": "Man",
     "source_id": "v13_047270",
@@ -352,6 +432,22 @@
     "source_sha256": "7ffb0c5218de168b507b5a6a7b2779584d3f9629f0257b2e06d3f0b34c933a64"
   },
   {
+    "id": "p0802",
+    "category": "Boy",
+    "source_id": "v13_040733",
+    "author": "ND Strupler",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm1.staticflickr.com/3866/14956176027_0c2f13cb1e_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/4910a0f2b577c7b0_4509e265.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task09",
+    "sheet": "task09/sheets/p0802.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-09/p0802_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-09/p0802_source.png",
+    "sheet_sha256": "7fc466efc89fe83128dd0ce7adb58f6100295e3d3cba627fce791bcafc84c18e",
+    "source_sha256": "0ce3d1b404beb343d3b8de05ae60cefd5e434574a26829d4490d452c9c5b79eb"
+  },
+  {
     "id": "p0901",
     "category": "Woman",
     "source_id": "v13_047591",
@@ -366,5 +462,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0901_source.png",
     "sheet_sha256": "85d1dd031b5eb6730b7af9ea47371b3c768a2c5211cb65941488493181765dc4",
     "source_sha256": "94500b2e787acccaed6526925729122cb0f4272f26538035f6620ed7a2dc5e5d"
+  },
+  {
+    "id": "p0902",
+    "category": "Girl",
+    "source_id": "v13_042770",
+    "author": "UnB Agência",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c6.staticflickr.com/9/8581/16580985458_f27bbca777_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/1736e1b8852f5e3d_814dd188.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task10",
+    "sheet": "task10/sheets/p0902.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0902_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0902_source.png",
+    "sheet_sha256": "f31b48f25b95ff5d9a590481eb959e8e76b2b4e0db91d85da7f42960fbdaa301",
+    "source_sha256": "9635a93e60831e3741fd1633a3d45b5c44858b6a24d9f5d593a8129f3a5b4974"
   }
 ]

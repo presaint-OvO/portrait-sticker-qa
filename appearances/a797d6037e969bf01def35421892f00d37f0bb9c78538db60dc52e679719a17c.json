@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a797d6037e969bf01def35421892f00d37f0bb9c78538db60dc52e679719a17c",
+  "description": "The man has short, dark hair with a slightly curved shape, cut to the side. His face features a prominent nose and a wide-open mouth, with a visible white shirt and a black-and-white striped apron. The apron has a round neckline and is worn over a white t-shirt.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

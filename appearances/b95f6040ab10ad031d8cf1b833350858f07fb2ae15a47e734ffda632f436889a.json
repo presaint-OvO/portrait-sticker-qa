@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b95f6040ab10ad031d8cf1b833350858f07fb2ae15a47e734ffda632f436889a",
+  "description": "The man has short, dark hair with a slight wave, styled neatly. His facial features include a straight nose and a calm expression. He wears a white uniform with a collar, a name tag reading \"GUERRERO,\" and a small gold badge on the left chest. A colorful ribbon bar is visible on the right side of his chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

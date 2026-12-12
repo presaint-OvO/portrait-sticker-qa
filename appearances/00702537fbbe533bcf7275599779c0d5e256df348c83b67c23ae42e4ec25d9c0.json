@@ -1,0 +1,6 @@
+{
+  "source_sha256": "00702537fbbe533bcf7275599779c0d5e256df348c83b67c23ae42e4ec25d9c0",
+  "description": "The man has short, neatly styled hair with a light brown hue, cut to the side. His facial features include a straight nose and a calm expression, with a visible black strap over his shoulder. He wears a white polo shirt with a collar and a single black button. A black lanyard is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

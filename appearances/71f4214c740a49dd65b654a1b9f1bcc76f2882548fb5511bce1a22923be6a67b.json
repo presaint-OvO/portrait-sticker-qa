@@ -1,0 +1,6 @@
+{
+  "source_sha256": "71f4214c740a49dd65b654a1b9f1bcc76f2882548fb5511bce1a22923be6a67b",
+  "description": "The child has a spiky, dark brown hairstyle with short, straight bangs. Their face features large, dark eyes and a small, slightly upturned mouth. They wear a light gray bib with a small brown logo on the left side of the chest. The bib has a rounded neckline and is worn over a light blue long-sleeved shirt.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

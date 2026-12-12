@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f036048e4e3b04aa9d9adff3ce1398348b9af436d9e71e9b0310d5fa4fe7af45",
+  "description": "The woman has shoulder-length, wavy brown hair with a soft, natural wave. Her face features a defined jawline, prominent cheekbones, and a subtle smile. She wears a light gray top with a round neckline and a delicate necklace featuring small, dark beads. A small, shiny brooch adorns her chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

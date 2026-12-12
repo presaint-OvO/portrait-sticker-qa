@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6b7af6db6ad44128a3212682607e490da0e5a9cbec191871a8f5e327cb33a873",
+  "description": "The woman has long, dark hair with a straight, straight-cut fringe. Her face features a soft smile, red lips, and a small earring. She wears a white jacket with black skull and star patterns, a black inner layer, and a visible black necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

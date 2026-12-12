@@ -1,0 +1,6 @@
+{
+  "source_sha256": "723db78ea3fc9bd5dad8cc2f88dcf412c5c91586967770efb7af1d4693c576d1",
+  "description": "The man has short, dark brown hair with a slightly wavy texture, neatly styled. His face features a warm smile, light green eyes, and a prominent nose. He wears a bright orange zip-up jacket with a small Nike logo on the left chest, a dark green collar, and a visible zipper.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

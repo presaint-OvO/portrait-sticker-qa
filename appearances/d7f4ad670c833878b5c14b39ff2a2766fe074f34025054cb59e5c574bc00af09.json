@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d7f4ad670c833878b5c14b39ff2a2766fe074f34025054cb59e5c574bc00af09",
+  "description": "The boy has short, dark brown hair with a slightly messy texture, falling just past his ears. He wears glasses with thin metal frames, and his face features a gentle smile. He is wearing a dark blue long-sleeved shirt with yellow and white stripes on the shoulders and a crew neck. The shirt has text on the chest, and the neck has a visible collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

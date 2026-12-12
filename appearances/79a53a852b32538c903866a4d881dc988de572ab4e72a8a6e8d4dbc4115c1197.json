@@ -1,0 +1,6 @@
+{
+  "source_sha256": "79a53a852b32538c903866a4d881dc988de572ab4e72a8a6e8d4dbc4115c1197",
+  "description": "The person has short, dark hair with a slightly tousled texture, cut to the jawline. Their face features a warm smile, with dark eyes and a defined nose. They wear a black t-shirt with a white \"Blackpot\" logo and a graphic design, featuring a pig and text. A thin gold necklace is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "da92a8ce1bf43a80f9c934a58a8e3a72c9cbd08972921f313068f8d1dd922d0d",
+  "description": "The woman has shoulder-length, wavy blonde hair with a soft fringe. Her face features a warm smile, light eyes, and a defined nose. She wears a dark gray fleece jacket with a white collar and a thin silver necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

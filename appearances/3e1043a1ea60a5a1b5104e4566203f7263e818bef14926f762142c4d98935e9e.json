@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3e1043a1ea60a5a1b5104e4566203f7263e818bef14926f762142c4d98935e9e",
+  "description": "The woman has short, dark hair with a slightly tousled texture, cut in a pixie style. Her face features a gentle smile, with a prominent nose and soft, closed eyes. She wears a white, short-sleeved blouse with a V-neckline and a black strap over her shoulder. A bright red beaded necklace rests at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

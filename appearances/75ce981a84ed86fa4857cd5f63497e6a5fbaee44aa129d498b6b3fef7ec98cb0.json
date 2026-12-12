@@ -1,0 +1,6 @@
+{
+  "source_sha256": "75ce981a84ed86fa4857cd5f63497e6a5fbaee44aa129d498b6b3fef7ec98cb0",
+  "description": "The woman has long, dark hair with a straight, sleek texture, falling past her shoulders. Her face features defined eyes, a neutral expression, and a small, natural-looking nose. She wears a black t-shirt with a large white number \"5\" on the front, a crew neck, and a white watch on her left wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

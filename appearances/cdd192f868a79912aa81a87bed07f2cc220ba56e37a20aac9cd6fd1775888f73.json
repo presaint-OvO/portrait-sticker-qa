@@ -1,0 +1,6 @@
+{
+  "source_sha256": "cdd192f868a79912aa81a87bed07f2cc220ba56e37a20aac9cd6fd1775888f73",
+  "description": "The woman has shoulder-length, wavy brown hair with a soft fringe. Her face features a defined nose, full lips, and a subtle smile. She wears a floral dress with blue, green, and yellow flowers, a lace-trimmed neckline, and silver handcuffs on her wrists.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

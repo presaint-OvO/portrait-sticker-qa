@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0327d3c5e3394916bc8711358a8a249b9ad4cb03bb738d9053f44243acd5ebe8",
+  "description": "The man has short, dark hair with a slight curve at the temples, a neatly trimmed beard, and a warm smile. He wears a dark pinstripe suit with a white shirt and a red tie, and a lanyard with a logo around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b7afc33be0e55a6ae68e079442b9337ccf1444c4bbcd14f9bf696ac0512d06f7",
+  "description": "The girl has shoulder-length, wavy blonde hair with a soft, natural wave. Her face features bright eyes, a wide smile, and a small nose. She wears a purple fleece jacket with a butterfly pattern and a zipper front. A colorful necklace with a butterfly pendant hangs at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

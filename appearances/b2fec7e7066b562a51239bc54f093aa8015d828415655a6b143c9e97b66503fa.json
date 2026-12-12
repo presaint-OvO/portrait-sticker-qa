@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b2fec7e7066b562a51239bc54f093aa8015d828415655a6b143c9e97b66503fa",
+  "description": "The subject has short, dark, slightly tousled hair with a natural, textured appearance. His face features a gentle smile, with a soft, closed-mouth expression and a visible nose. He wears a two-toned shirt with a white front and dark green sleeves, featuring a round neckline. A thin, silver chain necklace is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

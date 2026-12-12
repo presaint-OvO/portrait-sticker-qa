@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7c4c3b6071898aa6dedd3be3e9be6fb3edfcda6e0c280ef224c6ed0c1168eb6a",
+  "description": "The girl has wavy, shoulder-length dark brown hair with a soft, natural texture. Her face features a gentle smile, dark eyes, and a small nose, with a light pink jacket featuring a simple collar. A small silver pendant hangs at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "196ca00875a786b7e6b7d4099d65402127d88cda30bded0aa01cc4c099502f89",
+  "description": "The boy has short, dark brown hair with a slightly tousled texture. His face features a prominent nose and a calm expression, with a small, visible ear. He wears a camouflage-patterned shirt with red lettering, and the neckline is round.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

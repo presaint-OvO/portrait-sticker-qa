@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ef559a824e57487c9272e658ba95b200fcfd13f7e7bae6b5614567244f9913d5",
+  "description": "The boy has short, spiky brown hair with a slightly messy texture. His face features a furrowed brow, a small frown, and a slightly downturned mouth. He wears a plain grey long-sleeved shirt with a round neckline. A small, light-colored earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

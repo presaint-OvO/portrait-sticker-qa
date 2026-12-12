@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1344ac9fe9a7e2696aac856453168ab1f8d6f471796748e212f6a5dc03b14ed4",
+  "description": "The man has short, dark hair with a slight wave, cut close to the scalp. His face features a prominent nose and a strong jawline, with a serious expression. He wears a dark blue jacket with a high collar, and a silver chain with a circular pendant featuring the number 2S hangs around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

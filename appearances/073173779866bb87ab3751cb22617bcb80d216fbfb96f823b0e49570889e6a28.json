@@ -1,0 +1,6 @@
+{
+  "source_sha256": "073173779866bb87ab3751cb22617bcb80d216fbfb96f823b0e49570889e6a28",
+  "description": "The man has short, dark hair with a slight wave, a small ear piercing, and a light stubble. He wears a bright blue polo shirt with a black collar and a white watch on his left wrist. The cap is turquoise with a green brim and a logo.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f1d3399f8c25de1d2e5503dfe394a57b7cd1a2608c47ceec8b592cbf4f904a59",
+  "description": "The man has dark, neatly combed hair with a slight wave, short on the sides and longer on top. His face shows wrinkles, a prominent nose, and a thoughtful expression. He wears a dark suit with a white shirt and a red patterned tie. A yellow-framed glasses rests on his nose.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

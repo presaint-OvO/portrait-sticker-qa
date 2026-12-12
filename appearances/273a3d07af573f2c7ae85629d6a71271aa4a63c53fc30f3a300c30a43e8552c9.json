@@ -1,0 +1,6 @@
+{
+  "source_sha256": "273a3d07af573f2c7ae85629d6a71271aa4a63c53fc30f3a300c30a43e8552c9",
+  "description": "The woman has long, dark brown hair that falls over her shoulders. Her face is calm with closed eyes and a soft expression, and she wears a blue knitted cardigan with a buttoned front. The neckline is round, and a white headband is visible at her forehead.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

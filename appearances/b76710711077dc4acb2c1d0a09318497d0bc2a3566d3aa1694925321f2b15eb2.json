@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b76710711077dc4acb2c1d0a09318497d0bc2a3566d3aa1694925321f2b15eb2",
+  "description": "The man has a bald head with a smooth, rounded shape and no visible hair. His facial features include a straight nose, a slight smile, and a defined jawline. He wears a black t-shirt with white text reading \"HUNGRY STARTUP? WE'LL SEED YOU!\" and a green logo on the right side. The neckline is a round crew neck. A small green logo is visible on the left side of the shirt.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
