@@ -1,0 +1,6 @@
+{
+  "source_sha256": "38408dd9f44785a1437addb6367ae5a11bba9317f01631a87c750d14a498836f",
+  "description": "The man has short, wavy brown hair with a slight side part. His face features a gentle smile, light stubble, and a prominent nose. He wears a gray hoodie with a high collar and a black inner layer. The neck shows a visible black band around the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

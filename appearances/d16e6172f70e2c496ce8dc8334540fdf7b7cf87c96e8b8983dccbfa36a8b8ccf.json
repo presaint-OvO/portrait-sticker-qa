@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d16e6172f70e2c496ce8dc8334540fdf7b7cf87c96e8b8983dccbfa36a8b8ccf",
+  "description": "The man has short, curly hair with a light brown hue, styled in a casual, slightly tousled manner. His facial features include a prominent nose, a slightly open mouth, and a visible red tag on his jacket. He wears a black leather jacket with a high collar and a red tag on the left chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e3cb05fa7f99428e77449f7a6bb3aa740246ce9b470a016ce61194f131189a19",
+  "description": "The woman has short, wavy hair with a mix of blonde and gray tones, styled in a bob cut. She wears glasses with red frames, a red-orange blazer with a subtle pattern, and a red, white, and blue scarf. Her hands are clasped, and she wears a silver bracelet and rings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

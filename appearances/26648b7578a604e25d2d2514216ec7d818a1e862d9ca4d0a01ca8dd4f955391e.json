@@ -1,0 +1,6 @@
+{
+  "source_sha256": "26648b7578a604e25d2d2514216ec7d818a1e862d9ca4d0a01ca8dd4f955391e",
+  "description": "The person has short, dark brown hair with a slight wave, styled in a casual, slightly tousled manner. Their face features a soft, natural complexion with a gentle expression, and they wear a black leather jacket with a high collar. A red and black patterned scarf is wrapped around their neck, with a blue strap visible over the shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

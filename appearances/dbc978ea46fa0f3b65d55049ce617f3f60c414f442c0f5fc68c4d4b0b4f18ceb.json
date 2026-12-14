@@ -1,0 +1,6 @@
+{
+  "source_sha256": "dbc978ea46fa0f3b65d55049ce617f3f60c414f442c0f5fc68c4d4b0b4f18ceb",
+  "description": "The baby has short, rounded hair that is light brown. The baby's face features large, dark eyes and a wide, open-mouthed smile. The baby wears a grey long-sleeved shirt with a black patterned design and a dark grey bib with \"CLEAN PLATE ALL-STAR 01 CHAMP\" printed on it. The bib has a rounded neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

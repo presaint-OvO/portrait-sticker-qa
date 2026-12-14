@@ -1,0 +1,6 @@
+{
+  "source_sha256": "58c6932b9082eddf515d2f9d602ec899319aaa7db218413bbdb074f1257930ec",
+  "description": "The woman has dark, shoulder-length hair with a slight wave. She wears pink sunglasses with a gold emblem, a colorful striped shirt with green, purple, and red patterns, and a heart-shaped necklace. Her arms are crossed, and she wears a black top.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

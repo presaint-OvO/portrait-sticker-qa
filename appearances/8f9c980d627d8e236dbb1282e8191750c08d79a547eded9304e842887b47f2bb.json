@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8f9c980d627d8e236dbb1282e8191750c08d79a547eded9304e842887b47f2bb",
+  "description": "The man has white hair with a distinct, slightly wavy texture, mostly on the sides and back, and a full beard. He wears glasses with a black strap, a light blue collared shirt under a dark brown jacket with a notched lapel. A gold ring is visible on his left ring finger.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ac44a6efbe031590487f2dcb5e30fa827893f52b0b24d3873636a03aca5627a0",
+  "description": "The woman has shoulder-length, straight brown hair with subtle highlights. Her face features a soft, neutral expression with a defined jawline and light makeup. She wears a black blazer over a white V-neck blouse. A name tag is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "efe18a6c1d88a1822ecba12a04bd9bcc38412eadc6650601268a497352460665",
+  "description": "The man has tousled, medium-length brown hair with a slight wave, falling over his forehead. His facial features include a prominent nose and a slightly furrowed brow, with a neutral expression. He wears a colorful argyle sweater with a V-neckline, featuring geometric patterns in blue, red, green, and gray. A small, light-colored leaf is tucked behind his ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

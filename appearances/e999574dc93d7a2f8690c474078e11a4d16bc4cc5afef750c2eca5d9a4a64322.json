@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e999574dc93d7a2f8690c474078e11a4d16bc4cc5afef750c2eca5d9a4a64322",
+  "description": "The man has short, dark hair with a slightly wavy texture, cut to the side. His face features deep-set eyes, a prominent nose, and a furrowed brow. He wears a checkered shirt under a dark, textured vest with a V-neckline. A small, dark accessory is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

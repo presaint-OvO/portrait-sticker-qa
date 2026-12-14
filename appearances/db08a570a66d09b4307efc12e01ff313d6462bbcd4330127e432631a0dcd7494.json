@@ -1,0 +1,6 @@
+{
+  "source_sha256": "db08a570a66d09b4307efc12e01ff313d6462bbcd4330127e432631a0dcd7494",
+  "description": "The man has curly, dark brown hair that is short and tightly coiled. He wears glasses with thin frames, a dark gray sweater with a collar, and a dark brown polo shirt. His neck is visible with a dark brown polo collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

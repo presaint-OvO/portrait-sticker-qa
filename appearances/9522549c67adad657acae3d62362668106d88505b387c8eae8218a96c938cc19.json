@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9522549c67adad657acae3d62362668106d88505b387c8eae8218a96c938cc19",
+  "description": "The woman has shoulder-length, light brown hair with a slight wave, framing her face. She wears a blue t-shirt with a large white graphic on the front, featuring a stylized \"P\" shape. Her neck is visible, showing a simple round neckline. She has a small, dark earring on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

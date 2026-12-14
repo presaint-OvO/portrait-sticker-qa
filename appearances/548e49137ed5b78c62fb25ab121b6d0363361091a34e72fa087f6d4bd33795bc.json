@@ -1,0 +1,6 @@
+{
+  "source_sha256": "548e49137ed5b78c62fb25ab121b6d0363361091a34e72fa087f6d4bd33795bc",
+  "description": "The woman has long, dark brown hair with a slight wave, falling over her shoulders. Her face is marked with blood and dirt, showing a determined expression. She wears a light blue tank top with a black strap, a choker necklace, and a green pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

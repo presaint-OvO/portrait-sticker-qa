@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c0cf57c5c36ff767c9ed850bb09c7f61509111f8f089eb8020c68a3f45aeacd5",
+  "description": "The boy has short, dark hair with a slight wave, a small, rounded nose, and a thin mustache. He wears a black fedora, black-rimmed glasses, and a white t-shirt with a dark graphic. The neckline is round, and the shirt has a simple design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

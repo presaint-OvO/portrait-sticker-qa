@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4bb7a61a78e2b6369afd864213ea435e4aa852c7b240318c59e1f752097b9fb5",
+  "description": "The woman has short, dark hair with a slightly tousled texture, cut to the middle of her forehead. Her face features a bright smile, dark eyes, and a small nose, with a black scarf wrapped around her neck. She wears a dark, patterned top with a round neckline and a small silver hair clip on her left side.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

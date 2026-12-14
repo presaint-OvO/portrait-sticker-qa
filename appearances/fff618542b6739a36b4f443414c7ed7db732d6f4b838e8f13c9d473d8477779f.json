@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fff618542b6739a36b4f443414c7ed7db732d6f4b838e8f13c9d473d8477779f",
+  "description": "The woman has short, dark, curly hair with a blue bow on the left side. She wears a bright pink top with a black graphic and a silver necklace. The neck features a thin silver chain with a small pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

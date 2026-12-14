@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1ad5510f8e000adf48a7b0ae961d07c00f98cd6d33847372fd689c9b7446274a",
+  "description": "The man has short, dark hair with a slight graying at the temples, a neatly trimmed beard, and a focused expression. He wears a dark olive green t-shirt with a compass design and a circular emblem, and a watch on his left wrist. A pair of glasses hangs from his shirt collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

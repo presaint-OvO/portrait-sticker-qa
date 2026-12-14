@@ -1,0 +1,6 @@
+{
+  "source_sha256": "dd401e5783cfd99625ea002815a030f05ef6b95cc07b073bff1215365e5c7306",
+  "description": "The man has short, dark hair with a slight curve, a beard, and a mustache. He wears a green jacket with a black collar, a red shirt, and a dark cap. He has sunglasses and a small black microphone at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

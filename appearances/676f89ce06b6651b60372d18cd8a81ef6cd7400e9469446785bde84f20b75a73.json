@@ -1,0 +1,6 @@
+{
+  "source_sha256": "676f89ce06b6651b60372d18cd8a81ef6cd7400e9469446785bde84f20b75a73",
+  "description": "The woman has dark, shoulder-length hair with a soft, wavy texture. Her face features glasses, a defined jawline, and a neutral expression. She wears a light-colored coat with a collar, a buttoned front, and a patterned scarf around her neck. A leather strap from a bag is visible over her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

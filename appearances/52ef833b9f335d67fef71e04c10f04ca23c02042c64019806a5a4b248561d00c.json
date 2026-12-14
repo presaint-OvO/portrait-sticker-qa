@@ -1,0 +1,6 @@
+{
+  "source_sha256": "52ef833b9f335d67fef71e04c10f04ca23c02042c64019806a5a4b248561d00c",
+  "description": "The woman has long, dark, wavy hair that falls over her shoulders. Her face is pale with dark eyes and a subtle smile, and she wears a patterned top with a V-neckline. The garment is dark with a textured design, and a microphone is positioned in front of her.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

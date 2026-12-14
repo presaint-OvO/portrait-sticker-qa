@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d19d1ed7708e671eacc9c71391ce36e267569ac067cf64de3ef6ecf6d8d89be9",
+  "description": "The child has short, rounded hair with a light brown hue, falling just past the ears. Their face features wide, expressive eyes and a protruding tongue, with a small earring visible on the left ear. The child wears a white shirt with a blue and white striped scarf tied around the neck, featuring a simple round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

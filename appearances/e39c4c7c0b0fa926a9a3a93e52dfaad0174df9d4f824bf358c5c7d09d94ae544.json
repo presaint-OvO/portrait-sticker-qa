@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e39c4c7c0b0fa926a9a3a93e52dfaad0174df9d4f824bf358c5c7d09d94ae544",
+  "description": "The child has short, dark brown hair with a straight fringe. Their face features large, dark eyes and a neutral expression. They wear a red polo shirt with a collar, and a small red bow is visible on the right side of their head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

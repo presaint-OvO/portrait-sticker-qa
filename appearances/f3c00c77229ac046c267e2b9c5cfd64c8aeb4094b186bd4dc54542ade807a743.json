@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f3c00c77229ac046c267e2b9c5cfd64c8aeb4094b186bd4dc54542ade807a743",
+  "description": "The man has short, dark brown hair with a slightly wavy texture, neatly combed. His face features a prominent smile, with a straight nose and light stubble. He wears a dark suit with a white shirt and a red-and-white striped tie. A small, yellow pin is visible on his left lapel.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

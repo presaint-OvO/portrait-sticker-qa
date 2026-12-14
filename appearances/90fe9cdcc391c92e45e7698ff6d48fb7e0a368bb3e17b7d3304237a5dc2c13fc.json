@@ -1,0 +1,6 @@
+{
+  "source_sha256": "90fe9cdcc391c92e45e7698ff6d48fb7e0a368bb3e17b7d3304237a5dc2c13fc",
+  "description": "The man has short, textured hair with a distinct braided pattern, mostly dark brown with lighter highlights. His facial features include a well-defined jawline, a neatly trimmed beard, and a warm, gentle expression. He wears a black tuxedo with a white bow tie and a white boutonniere pinned to his lapel.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

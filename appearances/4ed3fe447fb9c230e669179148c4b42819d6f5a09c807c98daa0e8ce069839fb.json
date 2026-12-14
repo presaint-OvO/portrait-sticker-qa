@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4ed3fe447fb9c230e669179148c4b42819d6f5a09c807c98daa0e8ce069839fb",
+  "description": "The subject has short, dark brown hair with a slightly tousled appearance and a straight fringe. He has a warm smile, light brown eyes, and a small mole on his left cheek. He wears a light blue button-up shirt with a collar and a single visible button. A small earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "02314bf16b75c8f583da4211c1c01d82f0d591a870f0ae2af2145f081f370b19",
+  "description": "The woman has long, dark hair with a straight, shoulder-length cut. Her face features a gentle smile, prominent cheekbones, and a defined jawline. She wears a dark, striped top with a V-neckline, and a turquoise pendant necklace with a large stone.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

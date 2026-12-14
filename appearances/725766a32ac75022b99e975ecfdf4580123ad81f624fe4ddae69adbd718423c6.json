@@ -1,0 +1,6 @@
+{
+  "source_sha256": "725766a32ac75022b99e975ecfdf4580123ad81f624fe4ddae69adbd718423c6",
+  "description": "The man has short, thin, gray hair with a slightly receding hairline. His face shows deep wrinkles and a serious expression, with a prominent nose and a thin mustache. He wears a dark blue Berghaus jacket with a black zipper and a small logo on the left chest. The collar is high and slightly raised. He wears rectangular glasses with dark frames.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

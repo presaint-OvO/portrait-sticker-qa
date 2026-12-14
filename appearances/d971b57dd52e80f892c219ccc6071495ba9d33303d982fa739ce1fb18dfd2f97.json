@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d971b57dd52e80f892c219ccc6071495ba9d33303d982fa739ce1fb18dfd2f97",
+  "description": "The woman has long, straight dark brown hair that falls past her shoulders. Her face features a soft, neutral complexion with subtle makeup, and her eyes are dark and expressive. She wears a dark, textured sweater with a leopard print pattern and a round neckline. A small, dark necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

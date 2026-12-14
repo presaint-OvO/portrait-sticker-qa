@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a6740cd488087b498cb4f9db362ba4a4412254e70979242389c5ed5dc653b974",
+  "description": "The woman has long, straight black hair that falls past her shoulders. Her face features a gentle smile, with visible eyes and a defined nose. She wears a pink polo shirt with white trim on the sleeves and collar. A thin necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

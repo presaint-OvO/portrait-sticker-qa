@@ -1,0 +1,6 @@
+{
+  "source_sha256": "12847c307f83f12ce4bc162af921ca541adba488223d060d76d314a386330c86",
+  "description": "The man has short, dark hair with a slight curl at the temples. His face features a prominent nose and a serious expression. He wears a dark jacket with a high collar, a blue tie, and a white hard hat with \"F.J. Harris\" written on it.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

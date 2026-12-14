@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bc62e4940d87950c2ed39b6ca3cdde6ce687bc31fc919f5433ac7f1e49918c94",
+  "description": "The child has short, tousled brown hair with a slightly messy texture. Their face features a round, chubby cheek and a small, dark nose. They wear a bright blue puffer jacket with a hood and a red circular patch on the left shoulder. The jacket has a high collar and a visible zipper.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ba513c37dee9550ac4ec57a61459d21711ca349618b34c42622db6da91f98887",
+  "description": "The man has short, tousled hair with a mix of light brown and gray tones, falling just past his ears. His facial features include a prominent nose, a mustache, and a slight stubble. He wears a brown button-up shirt with a collar, and a black strap crosses his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

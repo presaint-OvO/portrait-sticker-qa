@@ -1,0 +1,6 @@
+{
+  "source_sha256": "99a21d5403325592433c8b93f80f50dfd774b47bf17a8e89a37b4b3e40868961",
+  "description": "The woman has long, wavy black hair with a side part, falling over her shoulders. Her face features bold red lipstick, defined eyes, and a black lace choker with a red rose in her hair. She wears a red floral top with a strapless neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

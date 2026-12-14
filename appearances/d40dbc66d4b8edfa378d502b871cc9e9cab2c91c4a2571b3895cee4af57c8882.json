@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d40dbc66d4b8edfa378d502b871cc9e9cab2c91c4a2571b3895cee4af57c8882",
+  "description": "The boy has short, straight, light-colored hair with a slight wave. His face features a prominent nose and a subtle smile. He wears a striped, collared shirt with a button-down front. The neck has a visible collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b0ef7dae4812f465d9950115685b13e4e5e9855d3d7d706924ef593fdf901f42",
+  "description": "The child has short, light brown hair with a slightly wavy texture. Their face features a prominent nose, wide eyes, and a joyful expression with a visible smile. The child wears an orange t-shirt with blue lettering and a round neckline. The neck is visible with a simple collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fbf0dd4c69615eddc6dfe19a9fcaf28353eb980df4acff755a7ef8bddd5c8de6",
+  "description": "The man has dark, wavy hair that falls to his jawline, with a slight side part. His face features a gentle smile, a small mole on his left cheek, and a visible ear piercing. He wears a black zip-up jacket with a high collar and a small orange tag at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

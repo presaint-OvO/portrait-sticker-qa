@@ -1,0 +1,6 @@
+{
+  "source_sha256": "df14bd47067222309399f44af09b6162c00d98fc31ff5f8bcde355155f8cedfc",
+  "description": "The woman has shoulder-length, dark red hair with a soft, layered cut. Her face features a bright smile with visible teeth, a defined nose, and a small, dark earring on her left ear. She wears a black top with a simple V-neckline. The neck is smooth and slightly rounded, with no visible patterns.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

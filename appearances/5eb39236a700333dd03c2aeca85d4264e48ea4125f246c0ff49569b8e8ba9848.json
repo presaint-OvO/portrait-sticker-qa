@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5eb39236a700333dd03c2aeca85d4264e48ea4125f246c0ff49569b8e8ba9848",
+  "description": "The woman has long, wavy brown hair that falls past her shoulders. Her face features a bright smile, dark eyes, and a defined nose. She wears a mustard-yellow jacket with a collar and a simple round neckline. A small, dark necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

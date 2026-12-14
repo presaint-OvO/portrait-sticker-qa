@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b5bbe73c67ce3572351cd4428415bd613473c873bdff10b4337621489ef677fc",
+  "description": "The woman has long, dark brown hair with a slight wave, falling over her shoulders. Her face features a prominent forehead, a defined cheekbone, and a subtle smile. She wears a dark, long-sleeved top with a high collar, and a green scarf is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

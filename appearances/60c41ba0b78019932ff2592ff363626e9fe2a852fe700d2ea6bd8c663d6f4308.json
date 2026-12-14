@@ -1,0 +1,6 @@
+{
+  "source_sha256": "60c41ba0b78019932ff2592ff363626e9fe2a852fe700d2ea6bd8c663d6f4308",
+  "description": "The woman has shoulder-length, wavy brown hair. Her face shows a prominent forehead crease, wide eyes, and a slightly open mouth. She wears a brown knitted sweater with a V-neckline. A small, dark earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
