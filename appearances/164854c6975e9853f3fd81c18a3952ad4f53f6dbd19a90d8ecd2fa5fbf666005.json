@@ -1,0 +1,6 @@
+{
+  "source_sha256": "164854c6975e9853f3fd81c18a3952ad4f53f6dbd19a90d8ecd2fa5fbf666005",
+  "description": "The woman has dark, pulled-back hair with a sleek, straight shape, reaching just past her ears. Her facial features include a defined jawline and a focused expression. She wears a red jacket with a blue collar and a small Nike logo on the left chest. The neck has a visible blue trim.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

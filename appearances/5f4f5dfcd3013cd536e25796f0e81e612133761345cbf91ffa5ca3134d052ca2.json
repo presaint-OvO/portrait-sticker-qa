@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5f4f5dfcd3013cd536e25796f0e81e612133761345cbf91ffa5ca3134d052ca2",
+  "description": "The person has short, dark hair with a slight curve at the front, appearing to be dark brown. They wear glasses with a thin frame, a white t-shirt with black stripes on the sleeves, and a black backpack. The neckline is round, and a small white object is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

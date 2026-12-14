@@ -1,0 +1,6 @@
+{
+  "source_sha256": "35a4d87dab5915d3ed8c5a0e9038f604d8445bb0862c9c04c85ae70487ddfeae",
+  "description": "The girl has shoulder-length, wavy hair with a soft, natural texture. Her eyes are large and expressive, with a gentle smile. She wears a white t-shirt with a detailed graphic of a cat on the front, featuring a round neckline. The neck has a visible bow detail.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

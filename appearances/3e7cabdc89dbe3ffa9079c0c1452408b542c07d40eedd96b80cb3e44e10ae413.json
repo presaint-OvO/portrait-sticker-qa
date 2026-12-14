@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3e7cabdc89dbe3ffa9079c0c1452408b542c07d40eedd96b80cb3e44e10ae413",
+  "description": "The woman has wavy, shoulder-length red hair with a natural curl pattern. Her face features a wide smile with visible teeth and bright eyes, and she wears a white knit beanie. She is dressed in a plaid jacket with a dark gray scarf wrapped around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

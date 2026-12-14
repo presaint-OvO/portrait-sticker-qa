@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fbd103e79561fa7449f7195a00b00bc33b317b25c63c3576760e4c72a477feb7",
+  "description": "The woman has long, straight black hair that falls past her shoulders. She wears glasses with brown frames, a green short-sleeved shirt with a round neckline, and a silver watch on her left wrist. Her neck features a thin silver chain necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

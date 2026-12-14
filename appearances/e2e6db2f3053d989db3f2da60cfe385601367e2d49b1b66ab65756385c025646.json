@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e2e6db2f3053d989db3f2da60cfe385601367e2d49b1b66ab65756385c025646",
+  "description": "The child has curly, light-blonde hair with a soft, wavy texture and a short length that frames her face. Her blue eyes are bright and expressive, and she wears a purple jacket with a pink stripe across the chest and a hood. The jacket has a high collar, and a small silver accessory is visible on her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

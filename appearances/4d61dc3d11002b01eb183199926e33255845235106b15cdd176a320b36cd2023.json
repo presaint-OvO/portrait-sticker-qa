@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4d61dc3d11002b01eb183199926e33255845235106b15cdd176a320b36cd2023",
+  "description": "The man has short, neatly styled brown hair with a slight side part. He has a warm smile, a defined jawline, and a light stubble. He wears a light blue collared shirt with a lanyard around his neck. A black headset is visible on his head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

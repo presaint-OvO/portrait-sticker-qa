@@ -1,0 +1,6 @@
+{
+  "source_sha256": "31a38531f08b726ddcb1d3943d3873d3b29c11ecd3fc2295052dc15c458537e1",
+  "description": "The boy has short, neatly styled hair with a slight curl at the front, dark in color. His face features a prominent nose and a focused expression, with a small, dark mole on his left cheek. He wears a red V-neck sweater with a green and white striped tie, and a small emblem on the left chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

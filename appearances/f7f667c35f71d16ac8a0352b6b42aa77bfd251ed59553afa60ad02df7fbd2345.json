@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f7f667c35f71d16ac8a0352b6b42aa77bfd251ed59553afa60ad02df7fbd2345",
+  "description": "The man has short, dark hair with a slightly faded look, cut in a neat, close style. His facial features include a prominent nose, a defined jawline, and a slight smile. He wears a light gray t-shirt with a circular emblem and a star, featuring a collarless neckline. A silver ring is visible on his right hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

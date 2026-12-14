@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d35aa6bcf7d6f1a64e054a9b62482d08630f8fce22e063ff83a9e0402bb0f3c2",
+  "description": "The man has dark, medium-length hair with a slightly wavy texture, falling to his jawline. His facial features include a prominent nose and a subtle smile, with a light stubble. He wears a black suit jacket over a white collared shirt, with a visible button at the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

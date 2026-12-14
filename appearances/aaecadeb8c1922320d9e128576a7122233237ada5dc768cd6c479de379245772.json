@@ -1,0 +1,6 @@
+{
+  "source_sha256": "aaecadeb8c1922320d9e128576a7122233237ada5dc768cd6c479de379245772",
+  "description": "The man has short, neatly styled hair with a light brown color, a small goatee, and a warm smile. He wears a dark gray t-shirt with a small logo on the chest, a dark collar, and a small green earring on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

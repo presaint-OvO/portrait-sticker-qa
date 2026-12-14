@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6ab4a2db029079b34eef1eff3b2b13253e18a63f44ddbb8a6fc0b999ba3ec2d8",
+  "description": "The man has short, neatly styled hair with a light brown color, cut to a chin-length. He wears glasses with thin frames, and his face features a gentle smile. He is wearing a light blue t-shirt with a round neckline. A small white tag is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

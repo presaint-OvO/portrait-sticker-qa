@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3b4f3c6ea60ef0c695a2c8ae43e32268d9f0fd91f19a57670bed8955e875d22c",
+  "description": "The woman has shoulder-length, reddish-brown hair with a soft, wavy texture. Her face features a gentle smile, prominent eyes, and a defined nose. She wears a dark coat with a high collar, a striped scarf, and earphones.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

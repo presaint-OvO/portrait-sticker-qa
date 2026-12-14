@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0f2d69fff3ece8f691bebbe29f5e550a0f65755245e49af7f6ccbff5d1445344",
+  "description": "The child has short, light brown hair with a slight wave, styled in a messy, natural look. His face shows a strong expression of distress, with tightly closed eyes and a downturned mouth. He wears a white, button-up shirt with a simple collar and a small pocket on the left side. A small, dark bow is visible on the top of his head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

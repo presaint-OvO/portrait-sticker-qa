@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8fe04cc71f55d920fe927472195719d7ec9bb7a3080de48f774cfd46f26a0eaa",
+  "description": "The woman has short, wavy hair with reddish-pink highlights, framing her face. She wears a black top with a colorful owl-patterned scarf around her neck. Her smile reveals white teeth, and she has a black strap over her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

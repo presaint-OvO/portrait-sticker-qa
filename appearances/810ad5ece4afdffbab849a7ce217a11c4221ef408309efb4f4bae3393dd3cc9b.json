@@ -1,0 +1,6 @@
+{
+  "source_sha256": "810ad5ece4afdffbab849a7ce217a11c4221ef408309efb4f4bae3393dd3cc9b",
+  "description": "The hair is a dense, textured mass of white, resembling a netted veil, with a soft, flowing shape that extends from the forehead to the shoulders. The face features dark, defined eyes, a subtle blush, and a deep red lip, with a high, rounded neckline. The upper garment is white, adorned with intricate beadwork in clusters, and features a high, rounded neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

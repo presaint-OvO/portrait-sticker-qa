@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7feba9a93b48c119f870ae3095986ea64d041eb80d94db1246eca788b1929b05",
+  "description": "The woman has wavy, shoulder-length hair with a mix of light brown and blonde tones. Her facial features include a prominent nose and expressive eyes, with a slightly open mouth. She wears a black lace top with a scoop neckline and a necklace with a pendant. A guitar strap is visible over her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

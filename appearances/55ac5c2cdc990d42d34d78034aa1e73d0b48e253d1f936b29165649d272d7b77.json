@@ -1,0 +1,6 @@
+{
+  "source_sha256": "55ac5c2cdc990d42d34d78034aa1e73d0b48e253d1f936b29165649d272d7b77",
+  "description": "The man has a short, neatly styled haircut with dark hair, a clean-shaven face, and a light stubble. He wears a blue polo shirt with a white collar and a \"12\" patch on the chest. A dark necklace with a small pendant is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

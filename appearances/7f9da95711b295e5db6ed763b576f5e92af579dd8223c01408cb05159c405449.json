@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7f9da95711b295e5db6ed763b576f5e92af579dd8223c01408cb05159c405449",
+  "description": "The woman has short, dark brown hair with a straight fringe. Her face features dark eyes, a defined nose, and a neutral expression. She wears a shiny royal blue puffer jacket with a high collar and a visible black strap over her shoulder. The neck shows a simple V-neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

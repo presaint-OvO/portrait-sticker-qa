@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e4d42040d935c0bea8ffb2580f905d568f63577def0074776c57930c11384d71",
+  "description": "The woman has long, wavy red hair with a natural, slightly tousled texture. Her face features freckles, dark eyes, and a subtle red lip. She wears a blue and white plaid shirt with a collar, and her neck is visible with a simple, clean neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

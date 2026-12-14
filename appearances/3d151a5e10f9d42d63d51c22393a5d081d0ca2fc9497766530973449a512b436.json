@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3d151a5e10f9d42d63d51c22393a5d081d0ca2fc9497766530973449a512b436",
+  "description": "The chef wears a tall, pleated white hat with a rounded top. His hair is short, gray, and neatly styled, with a slight wave. He has a warm smile, a prominent nose, and a well-defined jawline. The chef's white coat has a high collar and a single button. A small, embroidered name is visible on the left chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "72d70001080165b87c11631f0dfac6b5b72f26d2e952629d3b6525abac62865d",
+  "description": "The man has curly, medium-length blonde hair with a voluminous texture. He wears dark sunglasses, a blue tank top with \"Champion System\" and \"TURNER\" printed on it, and a white logo on the chest. His neck is bare, showing a smooth skin tone.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

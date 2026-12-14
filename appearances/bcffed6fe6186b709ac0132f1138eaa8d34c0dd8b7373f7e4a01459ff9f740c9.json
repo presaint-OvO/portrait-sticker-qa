@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bcffed6fe6186b709ac0132f1138eaa8d34c0dd8b7373f7e4a01459ff9f740c9",
+  "description": "The man has dark, thick, and slightly wavy hair on his chest and shoulders. His face features a prominent smile with a visible nose and a small, dark mole on his left cheek. He wears a blue snorkel with a clear plastic mouthpiece, and a blue snorkel mask rests on his forehead.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

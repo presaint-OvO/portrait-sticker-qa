@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0dce9f1302fc5e18832019f347b9f56a55229e6c2d5d997e19d71d9efcbc6086",
+  "description": "The boy has short, neatly styled hair with a slight wave, dark in tone. His face features a round nose, small mouth, and a calm expression. He wears a dark brown, long-sleeved shirt with a round neckline. The neck shows a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

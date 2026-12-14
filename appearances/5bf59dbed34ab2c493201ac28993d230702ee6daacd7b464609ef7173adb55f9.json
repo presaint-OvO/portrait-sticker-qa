@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5bf59dbed34ab2c493201ac28993d230702ee6daacd7b464609ef7173adb55f9",
+  "description": "The child has short, wavy brown hair with a slightly messy appearance. Their face features large, dark eyes and a small, round nose. They wear a light-colored, short-sleeved top with a simple round neckline. The garment is light gray with a subtle texture.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

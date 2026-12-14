@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2432637cb85258e2a4b15cd6e25246b90ce8832ee1afdf25d8e1d83691b21ba7",
+  "description": "The young man has short, dark hair with a slightly wavy texture and a neat, tidy appearance. His facial features include a broad smile, a prominent nose, and a youthful, expressive look. He wears a black-and-white striped polo shirt with a classic collar, and a small rainbow-colored pendant hangs from a thin chain around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
