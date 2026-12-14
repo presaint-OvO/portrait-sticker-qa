@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8a78d3c6dbe790e0578cfd401710fd705bebf37ea7e2f36c608d37e1bf8f5aeb",
+  "description": "The woman has long, wavy hair with a light brown base and golden highlights, falling past her shoulders. Her face features a soft smile, defined eyes, and a small nose, with a gentle expression. She wears a blue baseball cap with a white \"NY\" logo, a strapless top with a subtle pattern, and a small silver necklace at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

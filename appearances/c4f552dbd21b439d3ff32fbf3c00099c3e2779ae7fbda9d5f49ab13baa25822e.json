@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c4f552dbd21b439d3ff32fbf3c00099c3e2779ae7fbda9d5f49ab13baa25822e",
+  "description": "The soldier has short, dark hair with a slight curve, a strong jawline, and a focused expression. He wears a camouflage uniform with a digital pattern, a white collar, and a name tag reading \"MULLIN.\" A small American flag patch is visible on the left sleeve.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

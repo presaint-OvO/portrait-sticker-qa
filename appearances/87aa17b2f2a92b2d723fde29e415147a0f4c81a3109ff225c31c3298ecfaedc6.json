@@ -1,0 +1,6 @@
+{
+  "source_sha256": "87aa17b2f2a92b2d723fde29e415147a0f4c81a3109ff225c31c3298ecfaedc6",
+  "description": "The woman has long, dark brown hair with a slight wave, falling past her shoulders. Her face shows a tearful expression with a prominent nose and a downturned mouth. She wears a dark, quilted jacket with a high collar and a silver button at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

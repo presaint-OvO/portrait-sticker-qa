@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9fedff99287707376746e425f740c2352e9b7cb5dfddf7281addeb01606fdf9d",
+  "description": "The woman has short, light brown hair tied back in a casual bun. Her face features a soft smile with a visible nose and lips, and she wears a brown jacket with a V-neckline and a single button. A blue strap from a bag crosses her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "549a53830358dab10b0f8b336c94318490ac4b9b3b27cda987eb9d81d0fd5059",
+  "description": "The man has short, dark hair with a distinct, slightly wavy texture. His facial features include a prominent nose and a mustache, with a visible black mustache. He wears a dark suit jacket with a light-colored shirt and a patterned neckerchief. The neckerchief is tied in a bow, and he wears a dark, textured cap.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

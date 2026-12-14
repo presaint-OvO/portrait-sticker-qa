@@ -1,0 +1,6 @@
+{
+  "source_sha256": "55557454b21cb621f5f4c47d47dfa593cfa4f40d6824056c9fefebda18220c38",
+  "description": "The woman has long, wavy brown hair that falls past her shoulders. Her face features a gentle smile, light freckles, and small silver earrings. She wears a blue V-neck shirt under a black cardigan. Her neck is smooth with a visible collarbone.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

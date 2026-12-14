@@ -1,0 +1,6 @@
+{
+  "source_sha256": "54e07ebc5ec949313a9d50880e91283cebb15822f6402513642ec9b1d05c6447",
+  "description": "The woman has wavy, shoulder-length hair with warm brown tones and a soft, natural wave. Her face features a bright smile, defined eyes, and a gentle expression. She wears a black tank top with a beaded neckline and a silver chain necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

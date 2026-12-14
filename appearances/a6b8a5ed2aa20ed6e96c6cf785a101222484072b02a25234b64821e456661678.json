@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a6b8a5ed2aa20ed6e96c6cf785a101222484072b02a25234b64821e456661678",
+  "description": "The man has a receding hairline with short, light brown hair. His face features a prominent nose and a warm smile. He wears a dark suit with a white shirt and a patterned tie. The tie is red and beige with a diagonal stripe pattern. The necktie is visible and tied neatly.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

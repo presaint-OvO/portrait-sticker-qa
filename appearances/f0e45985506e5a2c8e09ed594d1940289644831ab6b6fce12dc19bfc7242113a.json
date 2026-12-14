@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f0e45985506e5a2c8e09ed594d1940289644831ab6b6fce12dc19bfc7242113a",
+  "description": "The man has short, dark brown hair with a neatly styled fade on the sides and a slightly longer top. He has a light stubble and a defined jawline. He wears a dark navy suit with a white shirt and a red and white striped tie. A name tag is visible at the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

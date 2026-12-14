@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ee92aab82042ddf816b32eb56c5b1cee929af9ebf5289085330ef93d622bcae8",
+  "description": "The hair is long, dark, and straight, falling past the shoulders. The face features pale skin, dark eyes, and bold red lips. The white garment has a ruffled, lace-trimmed collar and a black veil. A small green tag is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

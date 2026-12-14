@@ -1,0 +1,6 @@
+{
+  "source_sha256": "213a529a1a4af4c4b15a844092e3e86560cd66e1272073a9499bab8dc8ed9874",
+  "description": "The woman has long, wavy brown hair that falls past her shoulders. She wears a white cap with a colorful graphic, a gray hoodie with a gold emblem, and a blue shirt. Her face features a bright smile, rosy cheeks, and a small earring. The neckline is a simple crew neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

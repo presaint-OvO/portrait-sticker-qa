@@ -1,0 +1,6 @@
+{
+  "source_sha256": "cec4c72ff4a8e4250dcd9f46e2b005ca80f9d8574a2b94a1c1cf077f4d80ab93",
+  "description": "The man has short, light brown hair with a slight curve at the front. He wears black-rimmed glasses, a dark gray t-shirt with a graphic print, and a brown cap with colorful text. The cap has a curved brim and a visible logo on the front. The neck has a black crew neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

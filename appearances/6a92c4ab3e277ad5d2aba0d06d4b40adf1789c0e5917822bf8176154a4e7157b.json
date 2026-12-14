@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6a92c4ab3e277ad5d2aba0d06d4b40adf1789c0e5917822bf8176154a4e7157b",
+  "description": "The woman has long, dark brown hair with soft waves, falling over her shoulders. She wears a dark blue top with a simple, round neckline and a colorful beaded necklace with small, varied beads. Her face features a warm smile, dark eyes, and a visible ear ring.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

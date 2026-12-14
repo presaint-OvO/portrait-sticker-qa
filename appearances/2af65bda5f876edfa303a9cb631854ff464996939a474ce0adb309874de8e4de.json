@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2af65bda5f876edfa303a9cb631854ff464996939a474ce0adb309874de8e4de",
+  "description": "The man has short, dark hair with a receding hairline, a prominent forehead, and a warm smile. He wears a gray t-shirt with a black graphic, a lanyard with \"BBC\" and \"AMERICA\" visible, and a silver microphone on a stand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

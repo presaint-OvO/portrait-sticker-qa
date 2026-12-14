@@ -1,0 +1,6 @@
+{
+  "source_sha256": "55cc5c0141e5d7bba14e3ce818bc7943ff59a07c5494b23454c0066f7aa063f9",
+  "description": "The woman has wavy, shoulder-length dark brown hair with soft curls framing her face. Her eyes are dark, and she wears a cream-colored, chunky-knit scarf with a high, wide collar. The scarf is wrapped snugly around her neck, and she wears no visible accessories.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

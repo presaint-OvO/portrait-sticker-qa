@@ -1,0 +1,6 @@
+{
+  "source_sha256": "31890665cad95960e3cd2ac74daba63fd019224c7b3170266c2ca282c3806887",
+  "description": "The man has short, neatly styled hair with a dark brown color, cut in a modern, slightly tapered fashion. His facial features include a straight nose and a calm expression, with a light stubble. He wears a light gray vest over a white collared shirt, featuring a subtle patterned tie and a white rose boutonniere at the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

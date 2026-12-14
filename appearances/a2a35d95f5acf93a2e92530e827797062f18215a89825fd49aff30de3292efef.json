@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a2a35d95f5acf93a2e92530e827797062f18215a89825fd49aff30de3292efef",
+  "description": "The man has a bald head with a smooth, rounded shape and no visible hair. His face features deep wrinkles, a prominent nose, and a slightly open mouth. He wears a dark jacket with a high collar and a visible zipper. The neck shows a light-colored, possibly white, shirt collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fc3ed2b01b498df686a5dc1d7aec57b093126a768f004de6cfa299c56a2f63b7",
+  "description": "The child has short, rounded hair with a natural, dark brown color. His face features large, dark eyes and a small, slightly downturned mouth. He wears a dark blue sweater with a red and white striped collar. The neck shows a simple, round neckline with a thin red trim.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

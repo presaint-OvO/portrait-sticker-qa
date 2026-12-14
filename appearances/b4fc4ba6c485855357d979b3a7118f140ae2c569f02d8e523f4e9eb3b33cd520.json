@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b4fc4ba6c485855357d979b3a7118f140ae2c569f02d8e523f4e9eb3b33cd520",
+  "description": "The boy has short, straight brown hair with a slight wave, falling just past his ears. His face features a gentle smile, light freckles, and a prominent nose. He wears a red t-shirt with a yellow graphic and a black lanyard around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

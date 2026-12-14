@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e8812587f254fdb79cb5267af15ee52c148bf2ed8277aedc15102f1a4d4b8732",
+  "description": "The child has curly, light-brown hair that is short and voluminous, framing a round face with large, dark eyes and a small, closed mouth. The child wears a yellow t-shirt with a black graphic print and a crew neck. A small, light-colored accessory is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

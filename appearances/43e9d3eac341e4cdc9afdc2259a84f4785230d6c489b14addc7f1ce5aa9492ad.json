@@ -1,0 +1,6 @@
+{
+  "source_sha256": "43e9d3eac341e4cdc9afdc2259a84f4785230d6c489b14addc7f1ce5aa9492ad",
+  "description": "The baby has short, fine, light-blonde hair with a rounded top and a slightly wavy texture. The face features bright, wide eyes, a small nose, and a joyful smile with visible teeth. The baby wears a dark blue polo shirt with a green collar and a small green emblem on the left chest. The neck has a simple, clean collar with no visible accessories.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

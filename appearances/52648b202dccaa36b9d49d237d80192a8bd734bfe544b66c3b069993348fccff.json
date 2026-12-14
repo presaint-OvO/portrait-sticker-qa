@@ -1,0 +1,6 @@
+{
+  "source_sha256": "52648b202dccaa36b9d49d237d80192a8bd734bfe544b66c3b069993348fccff",
+  "description": "The man has short, slightly tousled hair with a mix of light brown and gray tones. His facial features include a warm smile, a defined jawline, and light stubble. He wears a beige sweater over a striped collared shirt with a V-neckline. A blank name tag is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

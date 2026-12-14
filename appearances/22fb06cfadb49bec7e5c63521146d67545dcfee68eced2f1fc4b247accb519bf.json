@@ -1,0 +1,6 @@
+{
+  "source_sha256": "22fb06cfadb49bec7e5c63521146d67545dcfee68eced2f1fc4b247accb519bf",
+  "description": "The man has short, dark hair with a slight curve at the front, a small mole on his left cheek, and a green T-shirt with a red \"Teenage Mutant Ninja Turtles\" logo. He wears a green cap with a red brim and dark sunglasses with reflective lenses. The neckline is a round crew neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

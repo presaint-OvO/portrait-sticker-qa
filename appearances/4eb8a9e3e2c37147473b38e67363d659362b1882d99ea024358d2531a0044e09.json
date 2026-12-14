@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4eb8a9e3e2c37147473b38e67363d659362b1882d99ea024358d2531a0044e09",
+  "description": "The woman has a long, dark brown braid tied in a ponytail, with a smooth, straight texture. Her face features a soft smile, light brown eyes, and a defined nose. She wears a white chef's jacket with dark blue trim, a high collar, and a black chef's hat. The neck has a visible dark blue trim.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

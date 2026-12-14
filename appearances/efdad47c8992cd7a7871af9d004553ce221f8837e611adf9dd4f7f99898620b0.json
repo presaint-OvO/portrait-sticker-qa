@@ -1,0 +1,6 @@
+{
+  "source_sha256": "efdad47c8992cd7a7871af9d004553ce221f8837e611adf9dd4f7f99898620b0",
+  "description": "The woman has wavy, shoulder-length brown hair with a natural, sun-kissed tone. Her face features a bright smile, dark eyes, and a defined nose. She wears a vibrant orange sleeveless top with a yellow geometric pattern and a round neckline. A yellow sunflower headband adorns her forehead.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

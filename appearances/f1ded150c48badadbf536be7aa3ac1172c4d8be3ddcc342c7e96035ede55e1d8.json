@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f1ded150c48badadbf536be7aa3ac1172c4d8be3ddcc342c7e96035ede55e1d8",
+  "description": "The man has short, dark brown hair with a slight fade on the sides. His face features a broad smile with a prominent nose and a light stubble. He wears a brown polo shirt with a white collar and a red apron over it. The apron has a handwritten name and slogan.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

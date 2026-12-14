@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5b55a70f9fca6acf365b22c643e0915d5d5575965087dcbad2ed277aa3dcbe7b",
+  "description": "The woman has shoulder-length, wavy brown hair with a natural, soft texture. Her facial features include a defined jawline and expressive eyes, with a slight smile. She wears a royal blue cardigan with a ruffled neckline, and a black headset rests around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

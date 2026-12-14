@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2543d70f0043130d80b47721390c15f8e13e2282ef4f3e6eceebc279925adc63",
+  "description": "The boy has short, straight brown hair with a slightly tousled look. His face features a bright smile, visible braces, and a round, expressive eye. He wears a dark gray long-sleeved shirt with a crew neck. The neck has a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

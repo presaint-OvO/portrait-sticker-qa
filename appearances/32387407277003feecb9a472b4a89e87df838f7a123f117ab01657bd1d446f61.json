@@ -1,0 +1,6 @@
+{
+  "source_sha256": "32387407277003feecb9a472b4a89e87df838f7a123f117ab01657bd1d446f61",
+  "description": "The boy has short, spiky hair with a distinct mohawk style, dark in tone. His facial features include a prominent nose and a slightly downturned mouth. He wears a dark t-shirt with a light-colored, textured graphic on the chest. The neckline is round, and the neck shows a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0784679aa087e8c17480a51b8bc78319f20ae36cc0c73af4d8b792a16f393950",
+  "description": "The boy has short, neatly styled hair with a light brown color, cut straight across the forehead. His facial features include a small nose, light-colored eyes, and a slightly open mouth showing a few teeth. He wears a red t-shirt with a yellow \"Mad Vants\" logo featuring a cartoon animal head on the chest. The neckline is round, and the shirt has a simple, clean design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

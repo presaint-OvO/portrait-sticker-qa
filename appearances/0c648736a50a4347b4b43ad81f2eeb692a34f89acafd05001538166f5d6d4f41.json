@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0c648736a50a4347b4b43ad81f2eeb692a34f89acafd05001538166f5d6d4f41",
+  "description": "The man has short, dark hair with a slight wave, a neatly trimmed beard, and a warm smile. He wears a black vest over a light blue checkered shirt with a collar, and the neck shows a thin, dark tie.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

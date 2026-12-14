@@ -1,0 +1,6 @@
+{
+  "source_sha256": "283dc7b691c89f88df4900391250b3e6a13b82b33f4a25162d0b70db481799d6",
+  "description": "The woman has shoulder-length, wavy brown hair with a natural, sun-kissed tone. She wears dark sunglasses, a white t-shirt with a simple round neckline, and a black lanyard around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

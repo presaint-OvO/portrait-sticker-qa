@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a43c1106c360122eaea7229e02ed827dd213a3d8628b876da5850be9d587727c",
+  "description": "The man has short, neatly styled hair with a slight curve, appearing dark in tone. He wears glasses with round frames, and his face features a broad smile with visible teeth. He is wearing a dark jacket with a collar, a small logo on the chest, and a buttoned placket. The neck shows a simple, clean collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

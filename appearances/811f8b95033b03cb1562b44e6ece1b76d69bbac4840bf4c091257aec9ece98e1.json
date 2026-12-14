@@ -1,0 +1,6 @@
+{
+  "source_sha256": "811f8b95033b03cb1562b44e6ece1b76d69bbac4840bf4c091257aec9ece98e1",
+  "description": "The boy has short, dark hair with a slightly rounded shape and a short length. His face features a prominent nose and a subtle smile. He wears a yellow polo shirt with a green collar and a black vest. A green and yellow lanyard is visible around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

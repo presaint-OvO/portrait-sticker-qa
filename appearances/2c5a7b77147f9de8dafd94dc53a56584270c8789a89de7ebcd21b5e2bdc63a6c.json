@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2c5a7b77147f9de8dafd94dc53a56584270c8789a89de7ebcd21b5e2bdc63a6c",
+  "description": "The woman has short, wavy, reddish-brown hair with a natural, slightly tousled texture. Her facial features include a firm jawline, a straight nose, and a neutral expression. She wears a dark, zippered jacket with a high collar and a visible zipper. Her sunglasses are perched on her head, with dark frames and a slight reflection.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "da07067301f7d0a83e3cb95be9dfa5a29429ed7ea09b4a14d75e5189608872c7",
+  "description": "The man has curly, short gray hair with a textured, slightly wavy appearance. His face features prominent wrinkles and a defined jawline, with a light blue shirt and beige jacket. A pair of glasses rests on his jacket, and a small black pen is tucked into the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "03e1db1e4c9046faf1acbf890508ca35647d05c2219e92e0129d917b26c2fa12",
+  "description": "The boy has short, dark brown hair with a distinct mohawk style. He wears glasses with dark frames and a green t-shirt featuring a white logo on the chest. The neckline is a crew neck, and the shirt has a small white square with a design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "788424d04a4bf80051a45d01dcd631e6efbc01dbcba412779e6d27386b697306",
+  "description": "The boy has short, neatly cut hair with a slightly curved shape, dark brown in color. His face features a prominent nose and a small, round ear, with a light tan complexion. He wears a light yellow t-shirt with a blue patterned design and a round neckline. A small white object is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

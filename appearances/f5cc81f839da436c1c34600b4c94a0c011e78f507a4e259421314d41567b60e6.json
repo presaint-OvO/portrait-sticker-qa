@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f5cc81f839da436c1c34600b4c94a0c011e78f507a4e259421314d41567b60e6",
+  "description": "The child has short, dark hair with a slight wave, framing a round face with large, dark eyes and a small nose. The child wears a red t-shirt with a colorful animal print, including a giraffe, elephant, and zebra, and a yellow cap with black ear flaps. The cap has a visible black brim and a yellow front panel.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

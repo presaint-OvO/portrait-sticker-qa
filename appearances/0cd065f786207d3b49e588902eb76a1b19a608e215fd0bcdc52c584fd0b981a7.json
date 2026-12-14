@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0cd065f786207d3b49e588902eb76a1b19a608e215fd0bcdc52c584fd0b981a7",
+  "description": "The woman has long, wavy, light brown hair that falls over her shoulders. Her face shows wide eyes and an open mouth, with a small, dark mole on her left cheek. She wears a blue and white striped tank top with a V-neckline. A dark, textured accessory is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

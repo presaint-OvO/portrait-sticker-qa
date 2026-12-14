@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ffdaa0502975ed9fa504b1fa302c8318b38657e7ea453d08d46c970f11c52fa0",
+  "description": "The woman has short, straight, light-blonde hair with a neat, side-swept style. Her face features a gentle expression with prominent cheekbones and a subtle smile. She wears a black jacket with a round, ornate brooch at the collar, and a silver necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

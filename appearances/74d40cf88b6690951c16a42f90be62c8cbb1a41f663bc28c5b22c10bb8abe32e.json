@@ -1,0 +1,6 @@
+{
+  "source_sha256": "74d40cf88b6690951c16a42f90be62c8cbb1a41f663bc28c5b22c10bb8abe32e",
+  "description": "The boy has short, tousled brown hair with a slightly messy texture. His eyes are wide and red, and his mouth is open in a playful expression. He wears a grey, loose-fitting robe with a high, rounded neckline. The robe has a soft, textured fabric and is tied at the waist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

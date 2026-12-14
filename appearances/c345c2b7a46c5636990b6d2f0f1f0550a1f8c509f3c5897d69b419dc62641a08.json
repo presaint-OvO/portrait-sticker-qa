@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c345c2b7a46c5636990b6d2f0f1f0550a1f8c509f3c5897d69b419dc62641a08",
+  "description": "The boy has short, dark hair with a slightly rounded shape, falling just past his ears. His face features large, dark eyes and a small, closed mouth. He wears a green shirt with a black and white V-neck collar. The neck shows a clean, white collar with a black stripe.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

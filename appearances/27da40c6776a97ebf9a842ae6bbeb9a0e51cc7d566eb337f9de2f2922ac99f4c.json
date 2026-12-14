@@ -1,0 +1,6 @@
+{
+  "source_sha256": "27da40c6776a97ebf9a842ae6bbeb9a0e51cc7d566eb337f9de2f2922ac99f4c",
+  "description": "The man has short, dark hair with a receding hairline, a light beard, and a prominent nose. He wears a dark gray t-shirt with a simple crew neck, a white lanyard around his neck, and a brown leather watch on his left wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

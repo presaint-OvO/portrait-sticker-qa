@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ddd6ef2919a6e6c27b91cafd8819917226d7d31eb2e4411decac148e138e0614",
+  "description": "The woman has dark brown hair pulled back into a ponytail, with a smooth, straight texture. She wears a dark brown cardigan with a light-colored, patterned scarf around her neck. Her face features a bright smile, with defined eyes and a small cross pendant visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7564b3f4dfd58ac277c2fc7389ec2eec8bd047d17f3c08cd782e9a2df6d85d63",
+  "description": "The child has short, light brown hair with a slightly wavy texture, falling just past the ears. Their face features a bright smile with rosy cheeks and dark eyes, and they wear a blue sleeveless top with a small, embroidered pattern on the chest. The neckline is rounded with a subtle, decorative trim.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

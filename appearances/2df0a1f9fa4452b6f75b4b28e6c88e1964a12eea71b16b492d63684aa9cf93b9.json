@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2df0a1f9fa4452b6f75b4b28e6c88e1964a12eea71b16b492d63684aa9cf93b9",
+  "description": "The woman has shoulder-length, wavy, light brown hair with a soft, natural texture. Her face features a warm smile, light freckles, and a gentle expression. She wears a simple white V-neck shirt with a smooth, clean neckline. A small, silver ring is visible on her left hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
