@@ -848,6 +848,22 @@
     "source_sha256": "45c4b5be1e66b4f7b6267bb647d053a1385a33ae65c94da4df899a591953ae8a"
   },
   {
+    "id": "p0218",
+    "category": "Girl",
+    "source_id": "v13_042741",
+    "author": "korbinian_polk",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c1.staticflickr.com/6/5101/5727382352_140454228c_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/148932eb02160d08_12808539.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task03",
+    "sheet": "task03/sheets/p0218.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0218_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0218_source.png",
+    "sheet_sha256": "6d4821645dc1ddc13f7b08ceaf9e66adb5eef7cb6c42d3276d24f93fe9095b9e",
+    "source_sha256": "74b8e3917d5d0bc870b7cb598a86644f216ff5e1b4a1d82b2ac81d73263d1e27"
+  },
+  {
     "id": "p0301",
     "category": "Man",
     "source_id": "v13_045878",

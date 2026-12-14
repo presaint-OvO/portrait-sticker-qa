@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5ce4dd14bc2e716f42ff6931c0813745d67025c7182c4397ae65a3b1e6fea458",
+  "description": "The man has short, dark hair with a slightly curved shape, falling just past his ears. His facial features include a straight nose, dark eyes, and a subtle smile. He wears a plaid shirt with a mix of dark and light tones, featuring a collar. The neck is visible with a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

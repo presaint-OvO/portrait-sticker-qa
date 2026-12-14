@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3184dd31fe473619bf1368147646890edae556a7c5a6c5a3eb26f391e0d18af1",
+  "description": "The man has a short, dark hair with a slight curl at the front, a mustache, and a goatee. He wears a red plaid shirt with a collar, a gold chain necklace, and a yellow and black top hat with a white rim.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

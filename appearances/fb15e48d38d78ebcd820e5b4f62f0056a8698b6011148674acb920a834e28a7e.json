@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fb15e48d38d78ebcd820e5b4f62f0056a8698b6011148674acb920a834e28a7e",
+  "description": "The baby has short, fine, light-brown hair with a slightly wavy texture. The face features a round, soft nose and dark, expressive eyes. The baby wears a light green knitted sweater with a textured pattern and a soft, rounded neckline. A small, light-colored bow is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
