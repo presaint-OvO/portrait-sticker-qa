@@ -1,0 +1,6 @@
+{
+  "source_sha256": "33977d3c754f27095b9c1b5d604d09af1d552c2cbbc24945f0617e7c02da3846",
+  "description": "The child has short, dark hair with a slight curl at the front, a round face with a prominent nose and wide smile showing teeth, and a black jacket with a high collar. The neck has a small brown patch on the left side.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

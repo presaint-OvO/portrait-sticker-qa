@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4ac53c764bf22ad29a96f2c04dfc755d4413cbe5995627adef8d5799f969bba9",
+  "description": "The subject has short, neatly styled brown hair with a slight wave. His facial features include a straight nose, light stubble, and a subtle smile. He wears a black hoodie with a red circular logo on the chest, a white collar, and a black backpack strap over his shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

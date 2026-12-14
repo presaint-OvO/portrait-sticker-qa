@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0f724dda3eac08d2fa3c12a276ec6ceadbf4e110a9baa2c0e43029ae46921200",
+  "description": "The child has tousled, light-brown hair with a prominent spike on top, short and slightly messy. The face features a small nose, closed eyes, and a faint smile. The child wears a bright blue rash guard with a green logo on the chest, a high collar, and a small green emblem at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "429254dc50bcea3309550eda79fdbf10e9ac3d6e93e15e82ec2cf4a8926c2f27",
+  "description": "The woman has long, dark hair with a straight fringe and a slight wave, falling past her shoulders. Her face features dark, defined eyes, a bright smile, and a visible black necklace. She wears a dark green jacket with a high collar and a visible zipper.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

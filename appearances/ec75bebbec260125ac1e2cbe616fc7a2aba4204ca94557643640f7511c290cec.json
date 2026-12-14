@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ec75bebbec260125ac1e2cbe616fc7a2aba4204ca94557643640f7511c290cec",
+  "description": "The man has a receding hairline with short, dark hair on the sides and a thin, light-colored fringe. He has a full beard with a mix of dark and light hairs, and a prominent nose. He wears a patterned shirt with geometric designs in earthy tones, a button-down collar, and a visible necklace with a small pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

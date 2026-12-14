@@ -1,0 +1,6 @@
+{
+  "source_sha256": "048504b051ed86d55a19b2b427b8ecf9fab2fb99594778f0fcb8e8adf4c616ce",
+  "description": "The man has short, dark brown hair with a slightly tousled texture. His facial features include a gentle smile and a prominent nose. He wears a royal blue polo shirt with a white \"roboat\" logo featuring a sailboat and waves. The collar is neatly folded, and the neck is visible with a clean, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

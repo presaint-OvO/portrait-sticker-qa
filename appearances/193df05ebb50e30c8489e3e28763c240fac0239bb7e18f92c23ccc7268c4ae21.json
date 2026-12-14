@@ -1,0 +1,6 @@
+{
+  "source_sha256": "193df05ebb50e30c8489e3e28763c240fac0239bb7e18f92c23ccc7268c4ae21",
+  "description": "The man has short, dark hair with a slightly tousled texture, cut to the middle of the scalp. His face features a strong jawline, deep-set eyes, and a prominent nose, with a slight stubble. He wears a white tank top with a round neckline, and the neck shows a clean, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d1071bf46b6382bbbf8e26b6753c63878467c6d71d70bafb5fb8f3933e5004e7",
+  "description": "The man has short, wavy, light-brown hair with a slight wave and a natural, slightly tousled appearance. His face features deep-set eyes, a prominent nose, and a subtle smile, with visible wrinkles around the eyes and mouth. He wears a dark gray jacket with a collar, a red shirt, and a small black microphone clipped to his collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

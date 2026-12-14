@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2f45e53dfe35b3f89a21db90307a4cc69f8bf9a05c089de5320815bbfc71aef4",
+  "description": "The man has short, neatly styled hair with a light brown color, swept slightly to the side. His facial features include a warm smile, a defined jawline, and a prominent nose. He wears a dark blue jacket with a high collar and a black scarf wrapped snugly around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

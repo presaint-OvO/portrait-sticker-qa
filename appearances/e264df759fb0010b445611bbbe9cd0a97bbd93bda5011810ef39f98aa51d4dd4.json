@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e264df759fb0010b445611bbbe9cd0a97bbd93bda5011810ef39f98aa51d4dd4",
+  "description": "The man has dark, slightly wavy hair that falls to his jawline, with a noticeable side part. His face features a strong jawline, a thin mustache, and a slight stubble. He wears a red puffer jacket with a white fur-lined collar and a black necktie.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

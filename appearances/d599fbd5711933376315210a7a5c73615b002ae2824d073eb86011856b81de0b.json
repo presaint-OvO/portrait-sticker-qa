@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d599fbd5711933376315210a7a5c73615b002ae2824d073eb86011856b81de0b",
+  "description": "The man has a neatly trimmed beard with a dark, almost black color and a slight mustache. His hair is short, dark, and appears to be closely cropped. He wears a light-colored cap with a curved brim and a simple, round neckline. The neck is bare, showing a smooth, light skin tone.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

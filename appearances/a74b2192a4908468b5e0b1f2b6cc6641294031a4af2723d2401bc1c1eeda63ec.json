@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a74b2192a4908468b5e0b1f2b6cc6641294031a4af2723d2401bc1c1eeda63ec",
+  "description": "The person has short, curly black hair with a textured, slightly tousled appearance. They have a bright smile, rosy cheeks, and a small, rounded nose. The individual wears a white top with red leopard print and a V-neckline. A dark green beret sits on their head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

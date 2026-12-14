@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5888c5dec4b0b134c6e2d4b0cef568002cd72122098d3dbaf19c1484c83e9f5c",
+  "description": "The child has short, dark hair with a slightly rounded shape, falling just past the ears. Their face features large, dark eyes, a small nose, and a neutral expression. They wear a white t-shirt with a simple black graphic on the chest, a round neckline, and a small earring on the left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

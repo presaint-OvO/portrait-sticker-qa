@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ed9526155cd8b0eb625a87b53f80914ecb4e899620a6433fc39e8a1c1318b03b",
+  "description": "The woman has short, reddish-brown hair with a slight wave, framing her face. Her facial features include a soft, neutral expression, a small mole on her left cheek, and a subtle red lip. She wears a dark gray jacket with a high collar, a plaid scarf in shades of red, blue, and white, and a brown knitted beanie.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

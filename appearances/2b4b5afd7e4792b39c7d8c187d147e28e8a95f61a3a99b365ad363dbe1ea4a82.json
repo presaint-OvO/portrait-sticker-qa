@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2b4b5afd7e4792b39c7d8c187d147e28e8a95f61a3a99b365ad363dbe1ea4a82",
+  "description": "The woman has shoulder-length, dark brown hair with a straight, slightly wavy fringe. She wears glasses with dark frames, a white blouse with a V-neckline, and a colorful scarf with teal, yellow, and white patterns. Her necklace is a simple silver chain.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

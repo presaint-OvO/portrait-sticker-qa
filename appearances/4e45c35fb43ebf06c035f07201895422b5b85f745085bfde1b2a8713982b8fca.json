@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4e45c35fb43ebf06c035f07201895422b5b85f745085bfde1b2a8713982b8fca",
+  "description": "The girl has dark, straight hair tied into two pigtails with a pink hair clip. Her face features large, expressive eyes and a small nose. She wears a bright pink jacket with a high collar and a floral pattern on the inner layer. The jacket has a zipper on the front.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

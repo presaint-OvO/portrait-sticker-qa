@@ -1,0 +1,6 @@
+{
+  "source_sha256": "87792fd95da9a9bb311b0212752fe8275b030eda615dfa994f249c47ece18ac1",
+  "description": "The boy has short, tousled brown hair with a slightly wavy texture. His face features bright blue eyes, a small nose, and a cheerful smile. He wears a gray hoodie with a simple round neckline. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

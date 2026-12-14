@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2e0ea27a7a89eb1944228de1c925338e8aac9ffd455f13e4fe8e2fb1ed354d77",
+  "description": "The man has dark, thick dreadlocks with a natural, slightly wavy texture. His facial features include a strong jawline, a prominent nose, and a light stubble. He wears a dark, long-sleeved shirt with a simple crew neck and a beige strap over his shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

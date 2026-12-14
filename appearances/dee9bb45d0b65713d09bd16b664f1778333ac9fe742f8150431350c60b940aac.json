@@ -1,0 +1,6 @@
+{
+  "source_sha256": "dee9bb45d0b65713d09bd16b664f1778333ac9fe742f8150431350c60b940aac",
+  "description": "The boy has short, tousled blonde hair with a slightly wavy texture, falling just past his ears. His face features a gentle smile, light freckles, and a soft, round nose. He wears a bright blue polo shirt with a collar and a single button, and the neck is visible with a clean, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

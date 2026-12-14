@@ -1,0 +1,6 @@
+{
+  "source_sha256": "62bf7c9cb8b14f9cea04f294be7b873892ed506733967b0dd14d46b808e40c6c",
+  "description": "The woman has shoulder-length, wavy blonde hair with a side-swept fringe. Her face features a bright smile, defined eyes, and a small nose, with a visible pearl earring on her left ear. She wears a dark, textured jacket with a high collar, and her neck is visible with a thin, dark strap.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

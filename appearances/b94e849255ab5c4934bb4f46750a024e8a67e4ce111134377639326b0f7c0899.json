@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b94e849255ab5c4934bb4f46750a024e8a67e4ce111134377639326b0f7c0899",
+  "description": "The woman has dark, wavy hair pulled back into a ponytail, with a visible part. Her face features a straight nose, full lips, and a neutral expression. She wears a light gray hoodie with a front zipper, a hood, and a silver zipper pull. A black backpack is visible over her shoulders.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

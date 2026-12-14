@@ -1,0 +1,6 @@
+{
+  "source_sha256": "362bd9ce6ab70387d2ebf077ce4816db47c6ff41ed54c56da1b200e3ce3c1245",
+  "description": "The hair is long, wavy, and a rich brown with a straight fringe. The face features defined eyes, a soft smile, and a black top with a high neckline. The jacket is multicolored with a textured pattern and a black collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

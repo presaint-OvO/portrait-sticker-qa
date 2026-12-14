@@ -1,0 +1,6 @@
+{
+  "source_sha256": "803d103c3fe46d98f64a35803b68d4af0c374f36951f68fd442e7e42e4855713",
+  "description": "The woman has voluminous, wavy brown hair with a full, rounded shape and medium length. Her facial features include a soft, gentle expression, a defined nose, and subtle makeup. She wears a dark, textured jacket with a V-neckline and a delicate silver necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

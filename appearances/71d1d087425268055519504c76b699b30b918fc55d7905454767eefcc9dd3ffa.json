@@ -1,0 +1,6 @@
+{
+  "source_sha256": "71d1d087425268055519504c76b699b30b918fc55d7905454767eefcc9dd3ffa",
+  "description": "The boy has dark, curly hair with a distinct shape, short in length, and a mix of dark brown and black tones. His facial features include a straight nose and a neutral expression. He wears a light blue polo shirt with a collar and a small logo on the left chest. A dark blue undershirt is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

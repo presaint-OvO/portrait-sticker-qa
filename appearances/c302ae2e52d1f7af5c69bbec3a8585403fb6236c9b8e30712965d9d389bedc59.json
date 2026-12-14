@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c302ae2e52d1f7af5c69bbec3a8585403fb6236c9b8e30712965d9d389bedc59",
+  "description": "The person has a short, wavy brown hair tied back in a bun. Their face features a warm smile, light eyes, and a small nose. They wear a white yarmulke with blue embroidery, a red scarf, and a white jacket with a blue patterned sash around the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

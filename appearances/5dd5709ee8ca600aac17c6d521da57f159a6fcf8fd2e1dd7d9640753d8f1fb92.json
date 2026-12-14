@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5dd5709ee8ca600aac17c6d521da57f159a6fcf8fd2e1dd7d9640753d8f1fb92",
+  "description": "The woman has dark, curly hair with a voluminous, wavy texture that falls to her shoulders. Her face features a bright smile with red lipstick, dark eyes, and a defined nose. She wears a white collared shirt with a simple, straight neckline. A delicate necklace is visible at her neck. A colorful, patterned hair accessory adorns her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

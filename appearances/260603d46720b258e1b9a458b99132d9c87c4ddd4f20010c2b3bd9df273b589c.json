@@ -1,0 +1,6 @@
+{
+  "source_sha256": "260603d46720b258e1b9a458b99132d9c87c4ddd4f20010c2b3bd9df273b589c",
+  "description": "The woman has dark, shoulder-length hair with a slight wave, framing her face. She wears white-framed glasses, a gray shirt with a purple graphic and a navy trim, and a silver bracelet on her right wrist. Her neck is visible with a dark, thin necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

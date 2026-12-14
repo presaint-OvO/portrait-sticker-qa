@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8a604f2136975008dade0ad18398242bc363f558dd0e47e0d872d101278f282d",
+  "description": "The woman has short, curly gray hair with a soft, rounded shape. Her face features deep wrinkles and a warm smile, with bright blue eyes. She wears a white jacket over a blue patterned blouse with a high collar and a large turquoise pendant necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

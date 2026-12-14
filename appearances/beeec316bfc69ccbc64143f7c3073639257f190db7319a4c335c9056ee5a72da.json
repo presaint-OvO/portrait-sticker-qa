@@ -1,0 +1,6 @@
+{
+  "source_sha256": "beeec316bfc69ccbc64143f7c3073639257f190db7319a4c335c9056ee5a72da",
+  "description": "The baby has short, dark hair with a slightly rounded top and a straight fringe. The face features large, dark eyes, a small nose, and a subtle frown. The child wears a red shirt with a white collar and a white jacket draped over the shoulders. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

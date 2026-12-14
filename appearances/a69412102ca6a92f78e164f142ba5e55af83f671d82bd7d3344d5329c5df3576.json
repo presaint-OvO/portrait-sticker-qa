@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a69412102ca6a92f78e164f142ba5e55af83f671d82bd7d3344d5329c5df3576",
+  "description": "The man has a bald head with a smooth, rounded shape and no visible hair. His face features a prominent nose, a slightly puckered mouth, and a small ear piercing. He wears a white tank top with a simple round neckline. A large, ornate earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

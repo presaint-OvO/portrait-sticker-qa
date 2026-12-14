@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2d61ad97f7b2334015585cc3d622fa0f2ad9df135e2e12bedb5f09560d78379c",
+  "description": "The man has a bald head with a thin, receding hairline, short gray hair, and a prominent forehead. His face features deep wrinkles, a mustache, and a goatee. He wears a gray suit jacket with a notched collar, a light-colored shirt, and a pair of glasses.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

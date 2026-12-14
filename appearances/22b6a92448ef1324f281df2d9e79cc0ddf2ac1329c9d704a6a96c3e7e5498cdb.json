@@ -1,0 +1,6 @@
+{
+  "source_sha256": "22b6a92448ef1324f281df2d9e79cc0ddf2ac1329c9d704a6a96c3e7e5498cdb",
+  "description": "The woman has long, wavy dark brown hair with a slight wave, falling over her shoulders. She wears a white strapless top with a ruffled texture and a black lanyard around her neck. Her face features a warm smile, defined eyes, and a small, light-colored pendant on the lanyard.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

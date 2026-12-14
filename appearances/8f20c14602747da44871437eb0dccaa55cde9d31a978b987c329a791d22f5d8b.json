@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8f20c14602747da44871437eb0dccaa55cde9d31a978b987c329a791d22f5d8b",
+  "description": "The woman has long, wavy brown hair that falls past her shoulders. She wears a blue ribbed sweater with a round neckline. Her face features a prominent nose and a slight smile. She holds a glass to her lips, drinking.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

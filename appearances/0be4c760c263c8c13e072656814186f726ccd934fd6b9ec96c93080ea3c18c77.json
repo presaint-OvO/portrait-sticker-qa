@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0be4c760c263c8c13e072656814186f726ccd934fd6b9ec96c93080ea3c18c77",
+  "description": "The woman has long, straight, light brown hair with a slight wave, falling over her shoulders. She wears a red scarf wrapped tightly around her neck, with a black leather jacket featuring a high collar. Her face shows a bright smile, with defined eyes and a small, dark hair clip on the side of her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

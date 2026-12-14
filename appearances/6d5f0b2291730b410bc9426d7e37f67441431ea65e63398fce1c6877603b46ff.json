@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6d5f0b2291730b410bc9426d7e37f67441431ea65e63398fce1c6877603b46ff",
+  "description": "The hair is short, wavy, and dark brown with a slightly tousled texture. The face features a light complexion, a small nose, and a subtle smile. The person wears a blue t-shirt with a circular graphic and a crew neck. A blue bandana is tied around the head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

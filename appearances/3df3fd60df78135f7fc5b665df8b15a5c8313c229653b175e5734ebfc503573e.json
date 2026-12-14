@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3df3fd60df78135f7fc5b665df8b15a5c8313c229653b175e5734ebfc503573e",
+  "description": "The man has short, thinning hair with a receding hairline, light brown in color. His facial features include a prominent nose and a slight smile, with a visible ear and a small tattoo on the neck. He wears a dark blue shirt with a white fish pattern and a collar, and a small black lanyard is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
