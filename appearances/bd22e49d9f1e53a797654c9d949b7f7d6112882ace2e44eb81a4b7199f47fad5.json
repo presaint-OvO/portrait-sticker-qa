@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bd22e49d9f1e53a797654c9d949b7f7d6112882ace2e44eb81a4b7199f47fad5",
+  "description": "The man has short, dark brown hair with a slightly receding hairline. His facial features include a light stubble and a focused expression. He wears a brown t-shirt with a green graphic design and a V-neckline. A silver watch is visible on his left wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

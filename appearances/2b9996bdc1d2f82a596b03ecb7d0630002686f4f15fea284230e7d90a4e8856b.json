@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2b9996bdc1d2f82a596b03ecb7d0630002686f4f15fea284230e7d90a4e8856b",
+  "description": "The woman has long, wavy hair with a mix of dark and light tones, falling over her shoulders. Her face features dark eyes, a defined nose, and a subtle smile, with a red lipstick accentuating her lips. She wears a sleeveless top in a deep purple hue, with a high neckline. A small, dark accessory is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ca8e3bef9633816ba85e81c02accbeff4eec383fcd6dc7835afff1f6085da7f1",
+  "description": "The child has short, light brown hair with a slightly wavy texture, falling just above the ears. The face features a round, chubby appearance with a small nose and a gentle expression. The child wears a white shirt with colorful dinosaur patterns and a blue trim around the neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

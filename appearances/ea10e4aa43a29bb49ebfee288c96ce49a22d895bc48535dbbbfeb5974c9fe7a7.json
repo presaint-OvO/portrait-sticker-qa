@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ea10e4aa43a29bb49ebfee288c96ce49a22d895bc48535dbbbfeb5974c9fe7a7",
+  "description": "The woman has shoulder-length, wavy hair with a soft, natural texture. Her face features a bright smile, with a visible ear piercing and a small earring. She wears a plaid shirt with a classic collar, and the neck shows a simple, clean neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

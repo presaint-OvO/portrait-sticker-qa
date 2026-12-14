@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8b98ae3da53b4e8f3bf14e480efe4ec31f8fea47c0435fe08efb113a25141a49",
+  "description": "The man has short, dark brown hair with a slightly tousled texture. His face features a prominent nose, intense eyes, and a wide open mouth with visible teeth. He wears a black t-shirt with a simple crew neck. A thin gold-colored microphone is clipped to his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7a91c77026c9a1fe91f17758c7ef98b421052867d4676809d197ddba5faadbf7",
+  "description": "The woman has short, dark brown hair styled in a bun with loose strands framing her face. Her facial features include a warm smile, defined eyebrows, and a soft, natural complexion. She wears a dark coat with a high, rounded neckline and a light gray scarf with a subtle striped pattern. The scarf is wrapped loosely around her neck, with a visible white stripe near the center.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "68ddcfcbc910b6094777a82b2dcc71c54da579423f326f3d5395af673d65a34c",
+  "description": "The child has short, straight, light blonde hair with a slight wave at the front. Their face features a soft smile, dark eyes, and a small nose. They wear a light blue collared shirt under denim overalls with a visible button at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

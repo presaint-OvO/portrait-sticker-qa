@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7e601d68f73a5d29c15818ea4685652adc9dce2d35dd3b4ae016e3b1acb54443",
+  "description": "The boy has messy, short brown hair with a small tuft on top. His face features bright blue eyes, a wide smile showing a missing front tooth, and a round nose. He wears a brown t-shirt with a yellow Hawaii hand gesture graphic and a round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

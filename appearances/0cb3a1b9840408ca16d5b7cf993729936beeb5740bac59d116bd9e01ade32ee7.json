@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0cb3a1b9840408ca16d5b7cf993729936beeb5740bac59d116bd9e01ade32ee7",
+  "description": "The man has short, neatly styled brown hair with a slight wave. His facial features include a straight nose and a neutral expression. He wears a dark gray, collared shirt with a subtle texture. A small, round, silver button is visible at the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3f32928ac18f50e17176375fd835c56b9a1d6dbc0cabd4b7896d6f527276be03",
+  "description": "The woman has long, wavy brown hair that falls over her shoulders. She wears a blue graduation cap and a red and blue gown with a high, rounded neckline. Her glasses have black frames, and she smiles warmly.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

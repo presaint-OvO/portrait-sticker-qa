@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b791432364646d4507536d67d2fae0e8ebb249bcd5246cb5522c4bd1a1423590",
+  "description": "The man has short, light brown hair with a slight wave, a neatly trimmed beard, and a warm smile. He wears a light blue, collared shirt with a simple, unadorned neckline. A light-colored cowboy hat sits atop his head, and a small, dark accessory is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

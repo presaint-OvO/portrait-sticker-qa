@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d88e577310461a008c8cf594303ca091f01533c64d3755d350dea4be03ce7793",
+  "description": "The child has short, straight brown hair with a fringe. Their face features a round nose, wide eyes, and a slightly chubby cheeks. They wear a black-and-white striped sweater with a high collar. A small black accessory is visible on the left side of the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4af1b602bb3f79ad7dac1c3bbb8ba651a7aa337106b4e9740931ecc34e2b532f",
+  "description": "The man has short, white hair with a slightly wavy texture, falling just past his ears. His face features deep wrinkles around the eyes and mouth, with a broad smile showing white teeth. He wears a navy blue polo shirt with white and beige horizontal stripes, a collar, and a small red logo on the left chest. The neck has a visible dark collar with a small red emblem.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

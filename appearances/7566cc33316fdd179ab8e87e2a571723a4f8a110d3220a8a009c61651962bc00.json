@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7566cc33316fdd179ab8e87e2a571723a4f8a110d3220a8a009c61651962bc00",
+  "description": "The woman has long, dark hair with a slight wave, falling over her shoulders. Her facial features include a defined jawline and a subtle smile, with a visible necklace at her neck. She wears a light-colored, V-neck top with a soft, ruffled sleeve.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

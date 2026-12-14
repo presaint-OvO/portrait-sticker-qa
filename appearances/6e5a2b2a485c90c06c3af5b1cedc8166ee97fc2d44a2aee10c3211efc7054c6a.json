@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6e5a2b2a485c90c06c3af5b1cedc8166ee97fc2d44a2aee10c3211efc7054c6a",
+  "description": "The woman has long, wavy, reddish-blonde hair that falls over her shoulders. Her face features pale skin, blue eyes, and a neutral expression. She wears a black top with a high, choker-style neckline. A thin gold necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

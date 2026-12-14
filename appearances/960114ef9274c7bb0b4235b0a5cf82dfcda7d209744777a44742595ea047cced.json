@@ -1,0 +1,6 @@
+{
+  "source_sha256": "960114ef9274c7bb0b4235b0a5cf82dfcda7d209744777a44742595ea047cced",
+  "description": "The man has short, dark hair with a slight curve at the front, a light stubble, and a subtle smile. He wears a dark blue t-shirt with a crew neck, a black cap with a red \"M\" logo, and aviator sunglasses.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

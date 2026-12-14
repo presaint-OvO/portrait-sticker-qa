@@ -1,0 +1,6 @@
+{
+  "source_sha256": "35c35369ca7c877d10183171bc6c39ee05a4ca9a1ada52c0d51dc419f0b4fd05",
+  "description": "The man has short, light gray hair with a slightly wavy texture, neatly styled. His face features a prominent nose and a gentle smile, with a visible stubble. He wears a dark green sweater with a white name tag on the chest, and the neckline is a simple crew neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

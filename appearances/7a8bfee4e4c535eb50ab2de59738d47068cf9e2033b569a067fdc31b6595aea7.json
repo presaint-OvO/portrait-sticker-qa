@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7a8bfee4e4c535eb50ab2de59738d47068cf9e2033b569a067fdc31b6595aea7",
+  "description": "The child has wavy, shoulder-length hair in a light brown tone, with a distinct side-swept fringe. Their face features a soft, round nose and a gentle expression, with a small, dark mole on the left cheek. The child wears a white t-shirt with a faint, embroidered logo on the chest, and a simple crew neck. A small, dark hair clip is visible at the top of the head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

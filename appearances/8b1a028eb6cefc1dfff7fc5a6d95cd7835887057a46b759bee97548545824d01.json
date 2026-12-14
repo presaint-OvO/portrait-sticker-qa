@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8b1a028eb6cefc1dfff7fc5a6d95cd7835887057a46b759bee97548545824d01",
+  "description": "The boy has short, neatly styled hair with a dark brown color, cut to the side. His facial features include a prominent nose and a slightly furrowed brow, with a light complexion. He wears a light blue, collared shirt with a simple button-down front. The neck shows a dark, thin collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

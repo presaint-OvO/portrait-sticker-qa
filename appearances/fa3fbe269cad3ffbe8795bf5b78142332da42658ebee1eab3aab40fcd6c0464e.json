@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fa3fbe269cad3ffbe8795bf5b78142332da42658ebee1eab3aab40fcd6c0464e",
+  "description": "The child has short, dark hair with a slightly wavy texture, falling just past the ears. The face features a round, soft expression with a small, dark nose and a faint smile. The child wears a bright red zip-up hoodie with a simple, rounded neckline. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

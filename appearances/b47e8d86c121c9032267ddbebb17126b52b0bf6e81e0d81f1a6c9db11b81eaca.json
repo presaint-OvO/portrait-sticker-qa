@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b47e8d86c121c9032267ddbebb17126b52b0bf6e81e0d81f1a6c9db11b81eaca",
+  "description": "The woman has short, light-brown hair styled in a neat, slightly tousled bob. She wears thin-framed glasses, a black tank top with a simple scoop neckline, and a visible necklace with a small pendant. Her expression is calm, and her skin tone is fair.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

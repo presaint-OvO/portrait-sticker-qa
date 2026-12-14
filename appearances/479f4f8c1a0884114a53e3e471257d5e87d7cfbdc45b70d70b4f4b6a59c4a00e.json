@@ -1,0 +1,6 @@
+{
+  "source_sha256": "479f4f8c1a0884114a53e3e471257d5e87d7cfbdc45b70d70b4f4b6a59c4a00e",
+  "description": "The subject has short, dark hair with a straight fringe. The hair is cut to a chin-length, with a soft, rounded shape. The face features a subtle smile, with a defined nose and soft lips. The person wears a textured, ribbed sweater in a neutral tone, with a high, rounded neckline. A dark shadow rests on the sweater's chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

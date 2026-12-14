@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e55989ce943cc66c9d385e4cef4ebb5ae2fbff45210b6eb1e61e9c48568bd58c",
+  "description": "The child has short, smooth hair that is dark brown, with a slight sheen. Their face features bright blue eyes, a wide smile, and a small, rounded nose. They wear a purple garment with a simple round neckline. The neck has a visible dark, circular mark.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

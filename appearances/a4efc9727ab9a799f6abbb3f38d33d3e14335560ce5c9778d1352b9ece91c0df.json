@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a4efc9727ab9a799f6abbb3f38d33d3e14335560ce5c9778d1352b9ece91c0df",
+  "description": "The man has short, white hair with a distinct, slightly wavy texture. He wears a dark suit jacket with a white collared shirt and a dark tie. His face features a warm smile, and he wears glasses with a simple frame. A name tag is visible on his left lapel.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

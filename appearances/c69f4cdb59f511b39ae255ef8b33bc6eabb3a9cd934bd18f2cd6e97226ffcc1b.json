@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c69f4cdb59f511b39ae255ef8b33bc6eabb3a9cd934bd18f2cd6e97226ffcc1b",
+  "description": "The woman has shoulder-length, dark brown hair with a straight fringe. Her face features a bright smile, a defined nose, and a visible red sweater cuff. She wears a dark blue coat with a high collar and a visible red inner lining. A brown strap from a bag is visible over her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

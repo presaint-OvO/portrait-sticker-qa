@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d9a4644fd6821d5a5bf5955e031c0c58def828b703ddbe849a8133481b6ce642",
+  "description": "The woman has shoulder-length, wavy blonde hair with a soft, natural wave. Her facial features include a warm smile, light makeup, and a defined nose. She wears a light-colored, textured top with a round neckline. A thin bracelet is visible on her left wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

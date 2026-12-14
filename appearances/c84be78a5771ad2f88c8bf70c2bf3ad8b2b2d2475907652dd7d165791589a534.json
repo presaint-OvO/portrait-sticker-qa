@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c84be78a5771ad2f88c8bf70c2bf3ad8b2b2d2475907652dd7d165791589a534",
+  "description": "The man has short, graying hair with a distinct side part, a neatly trimmed beard, and a calm expression. He wears a dark V-neck sweater over a plaid shirt, with a visible collar and a subtle pattern. A clear glass is in front of him, reflecting light.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

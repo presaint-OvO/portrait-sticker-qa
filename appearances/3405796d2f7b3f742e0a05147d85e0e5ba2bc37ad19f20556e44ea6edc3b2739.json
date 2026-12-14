@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3405796d2f7b3f742e0a05147d85e0e5ba2bc37ad19f20556e44ea6edc3b2739",
+  "description": "The baby has short, fine hair with a slight wave, light brown in color, and a rounded shape. The baby's face features large, bright blue eyes, a small nose, and a soft, chubby cheeks. The baby wears a dark purple velvet coat with a high collar and round buttons. The neck has a smooth, rounded collar with a small, dark brown ribbon tied around it.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

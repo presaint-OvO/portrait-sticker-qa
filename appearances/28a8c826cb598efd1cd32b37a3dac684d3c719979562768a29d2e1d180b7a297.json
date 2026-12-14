@@ -1,0 +1,6 @@
+{
+  "source_sha256": "28a8c826cb598efd1cd32b37a3dac684d3c719979562768a29d2e1d180b7a297",
+  "description": "The girl has long, wavy brown hair with a slight wave, falling past her shoulders. She wears glasses with dark frames, a red sweatshirt with a blue shark logo, and a black leash attached to her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

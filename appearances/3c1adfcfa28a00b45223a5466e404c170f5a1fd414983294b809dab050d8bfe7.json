@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3c1adfcfa28a00b45223a5466e404c170f5a1fd414983294b809dab050d8bfe7",
+  "description": "The girl has long, straight brown hair that falls past her shoulders. Her face features a bright smile, dark eyes, and a small earring on her left ear. She wears a white polo shirt with a collar and a small embroidered logo on the left chest. The neck has a visible collar with a small button.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

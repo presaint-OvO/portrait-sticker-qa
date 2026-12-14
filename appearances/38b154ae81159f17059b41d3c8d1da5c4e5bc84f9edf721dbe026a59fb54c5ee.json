@@ -1,0 +1,6 @@
+{
+  "source_sha256": "38b154ae81159f17059b41d3c8d1da5c4e5bc84f9edf721dbe026a59fb54c5ee",
+  "description": "The boy has short, neatly styled hair with a light brown color, swept to the side. His eyes are wide and blue, with a surprised expression, and his mouth is slightly open. He wears a dark jacket with a blue zipper pull and a patterned shirt visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

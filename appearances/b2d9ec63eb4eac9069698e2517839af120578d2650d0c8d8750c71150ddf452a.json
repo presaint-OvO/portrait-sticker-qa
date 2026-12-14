@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b2d9ec63eb4eac9069698e2517839af120578d2650d0c8d8750c71150ddf452a",
+  "description": "The baby has short, wavy hair with a light, almost white tone, framing a round face with dark, expressive eyes. The child wears a light-colored t-shirt with \"TEAM AWESOME\" in bold, dark letters, featuring a round neckline and a beaded necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7e43b8b6cc935a26d68df65b83a26b6c01629782bf6b23bce30001a367210a00",
+  "description": "The man has a short, closely cropped haircut with a dark, almost black color. His facial features include a prominent nose and a slight stubble. He wears a dark suit with a white shirt and a teal bow tie. A red rose is pinned to his lapel.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

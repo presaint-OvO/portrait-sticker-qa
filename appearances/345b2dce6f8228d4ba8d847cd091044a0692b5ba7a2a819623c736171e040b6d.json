@@ -1,0 +1,6 @@
+{
+  "source_sha256": "345b2dce6f8228d4ba8d847cd091044a0692b5ba7a2a819623c736171e040b6d",
+  "description": "The child has short, light-brown hair with a slightly tousled texture, falling just past the ears. The face features a small, round nose and a focused expression, with a visible chin and a small, dark mole on the cheek. The child wears a vertically striped, collared shirt in dark and light tones, with a visible tie at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

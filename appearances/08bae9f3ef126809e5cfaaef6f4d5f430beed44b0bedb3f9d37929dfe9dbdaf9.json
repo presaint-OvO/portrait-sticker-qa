@@ -1,0 +1,6 @@
+{
+  "source_sha256": "08bae9f3ef126809e5cfaaef6f4d5f430beed44b0bedb3f9d37929dfe9dbdaf9",
+  "description": "The man has short, dark brown hair with a slightly tousled texture. His facial features include a bright smile, light blue eyes, and a clean-shaven face. He wears a plaid shirt with blue, green, and white stripes, layered over a gray t-shirt. The shirt has a collar and a button-down front.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

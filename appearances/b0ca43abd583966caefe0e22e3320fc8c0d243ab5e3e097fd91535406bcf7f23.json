@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b0ca43abd583966caefe0e22e3320fc8c0d243ab5e3e097fd91535406bcf7f23",
+  "description": "The woman has shoulder-length, wavy hair with warm, golden-brown tones. Her face features defined eyes, a soft smile, and a subtle blush. She wears a dark blue top with a sheer black neckline and a delicate gold necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

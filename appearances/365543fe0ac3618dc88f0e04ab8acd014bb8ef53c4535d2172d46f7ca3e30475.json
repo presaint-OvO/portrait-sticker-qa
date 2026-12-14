@@ -1,0 +1,6 @@
+{
+  "source_sha256": "365543fe0ac3618dc88f0e04ab8acd014bb8ef53c4535d2172d46f7ca3e30475",
+  "description": "The person has short, dark hair with a slight wave, styled neatly on the sides. Their face features light-colored, textured markings on the cheeks and forehead, with a soft smile. They wear a dark top with a white collar and a necklace of round, dark beads.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b1b6c157b6329c9f3e1403a53f4ed72ba7b4c62327b20bc7c6aceb6b0f682854",
+  "description": "The woman has a ponytail with brown hair, a slight smile, and glasses. She wears a white shirt with a gray strap over her shoulder, a necklace, and a black-framed pair of glasses.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

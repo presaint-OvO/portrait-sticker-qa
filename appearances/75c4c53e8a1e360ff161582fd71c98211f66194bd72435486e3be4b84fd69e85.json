@@ -1,0 +1,6 @@
+{
+  "source_sha256": "75c4c53e8a1e360ff161582fd71c98211f66194bd72435486e3be4b84fd69e85",
+  "description": "The woman has long, wavy brown hair that falls over her shoulders. She wears a black tank top with a scoop neckline and a spiked bracelet on her left wrist. Her face features a nose ring, a tattoo on her left hand, and a bright smile.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

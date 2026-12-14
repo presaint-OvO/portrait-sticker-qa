@@ -272,6 +272,22 @@
     "source_sha256": "09fbbfc2f762434644c7e244c5b424faa7826f189897505ccca08984d39349d4"
   },
   {
+    "id": "p0018",
+    "category": "Man",
+    "source_id": "v13_047088",
+    "author": "Protest Photos1",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm2.staticflickr.com/5136/5564721098_8932725134_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/d4fa83d563a9f791_bd69260a.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0018.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0018_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0018_source.png",
+    "sheet_sha256": "90cd77cbf32a07e11968a570b6fde2699f716cc0a6456120bd62d56090d7a4e5",
+    "source_sha256": "a507802c47afda8f69e2797bf536e9b1b61f8476b938d8316a6fde88ed2bdf62"
+  },
+  {
     "id": "p0101",
     "category": "Woman",
     "source_id": "v13_049441",
@@ -542,6 +558,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0117_source.png",
     "sheet_sha256": "c1091567878277a5a716870356e10778c45fba0d5d5d7bafc010d465242a9ef7",
     "source_sha256": "01072e71984b807b24bcb47a56fc83d1050e49c421b6f944799409d6a4774713"
+  },
+  {
+    "id": "p0118",
+    "category": "Boy",
+    "source_id": "v13_040550",
+    "author": "Lachlan Hardy",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c1.staticflickr.com/4/3218/3043610513_aa8403646b_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/3606c02ff8ab5428_f200d772.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task02",
+    "sheet": "task02/sheets/p0118.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0118_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0118_source.png",
+    "sheet_sha256": "d4ccb54ee3c7e1b92d69f8f1b13092bdcdfd888fe924c9af814e289fa4fed801",
+    "source_sha256": "bf00bdaad8c6fef697424d91eb524c67dd29afa4d0d0faa9555e54e0718cb4ab"
   },
   {
     "id": "p0201",
@@ -1888,6 +1920,22 @@
     "source_sha256": "6ce55cdb1a5d97d0e122704579093c92cf547fe03b775e8e696e6df9bb68dbbc"
   },
   {
+    "id": "p0617",
+    "category": "Woman",
+    "source_id": "v13_048023",
+    "author": "BurnAway",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c2.staticflickr.com/7/6235/6327470015_184612d405_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/3736f6f2174703e9_c5d867ba.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task07",
+    "sheet": "task07/sheets/p0617.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0617_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0617_source.png",
+    "sheet_sha256": "8df12efddf887f795d60321aa03e90cff65e8a7821b9dd7c2a64e04ab23bf346",
+    "source_sha256": "70766c84be8d92ba70ace63c1e861bd862c4ea8589d44570190a54fa63e49004"
+  },
+  {
     "id": "p0701",
     "category": "Boy",
     "source_id": "v13_040776",
@@ -2142,6 +2190,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-08/p0716_source.png",
     "sheet_sha256": "ad7be1c204793fdf71f902707543c6a0979c5f353b124e2ac4b8ea27c5343865",
     "source_sha256": "97381d15b086f7598a85ae0cfb9aa53ff8065c34a21f1421e5f6b40d3c4358d2"
+  },
+  {
+    "id": "p0717",
+    "category": "Boy",
+    "source_id": "v13_040768",
+    "author": "buyalex",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm8.staticflickr.com/2840/12290111286_9c955e4106_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/4d246a4374f49497_25cb374a.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task08",
+    "sheet": "task08/sheets/p0717.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-08/p0717_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-08/p0717_source.png",
+    "sheet_sha256": "4a000e067c4530d7ef3e86a11a004def46fca92168dab0b41707f75a433750ec",
+    "source_sha256": "a13b4a32b5e764e9fb16a140cba3727b626794b0e8abaf74886d4c52229970c5"
   },
   {
     "id": "p0801",
@@ -2400,6 +2464,22 @@
     "source_sha256": "f6d0997797ecb5d544ee4b2457afcd11be25c997ee52bca32914e2664cd96cc9"
   },
   {
+    "id": "p0817",
+    "category": "Boy",
+    "source_id": "v13_040801",
+    "author": "David",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c3.staticflickr.com/8/7213/6859042510_ebd2300611_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/51160cbb15f58cfa_49afba4a.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task09",
+    "sheet": "task09/sheets/p0817.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-09/p0817_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-09/p0817_source.png",
+    "sheet_sha256": "0d24f8c98726b997ed8cf35e13aab06d9daee5941b7c003a7b242d12348b43b8",
+    "source_sha256": "982d3a7535d9d4e31ef0fc36a3ae402b3148bb31c83f9f0aa8d2c7eba7da8e59"
+  },
+  {
     "id": "p0901",
     "category": "Woman",
     "source_id": "v13_047591",
@@ -2654,5 +2734,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0916_source.png",
     "sheet_sha256": "f116380e10db4aea288153c9408d6273f566fee492fa473eb74cddbceacb052d",
     "source_sha256": "41f52c31c4bf7d886460138da432fabad3444968e54b8e73f87ee310fc05b786"
+  },
+  {
+    "id": "p0917",
+    "category": "Man",
+    "source_id": "v13_045894",
+    "author": "karendotcom127",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c1.staticflickr.com/1/56/178075080_1232d4889e_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/5a5acd420d5d5978_f5e9934f.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task10",
+    "sheet": "task10/sheets/p0917.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0917_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0917_source.png",
+    "sheet_sha256": "54528cc02b9169f03abe9d5a254519cb2fb7f0f2afc0bed6cb800c67ec424a3d",
+    "source_sha256": "e7379ba1f7747762a707e9a94a541d6f38b0d254587b6b9a32b3206c159d5431"
   }
 ]

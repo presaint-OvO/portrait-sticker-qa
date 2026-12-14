@@ -1,0 +1,6 @@
+{
+  "source_sha256": "163da5ba9f7d5a2360ea9943582bac5e36bf7efe03cf204a768d77c19b263476",
+  "description": "The man has short, white hair with a slightly wavy texture, neatly combed back. He wears thin-rimmed glasses, a dark suit jacket, a white shirt, and a green tie with a floral pattern. A small black microphone is clipped to his shirt collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

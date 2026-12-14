@@ -1,0 +1,6 @@
+{
+  "source_sha256": "65b5015ed0adef159eb35d5aa9b1869260380255a44f73f39520d5d756dea4c1",
+  "description": "The woman has curly, short hair with a mix of light brown and gray tones. She wears glasses with a thin metal frame, and her face features a warm smile with visible laugh lines. Her floral blouse is green, brown, and white with a V-neckline, and her neck is visible with a simple collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

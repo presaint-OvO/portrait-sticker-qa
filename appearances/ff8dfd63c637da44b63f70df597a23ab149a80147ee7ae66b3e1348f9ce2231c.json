@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ff8dfd63c637da44b63f70df597a23ab149a80147ee7ae66b3e1348f9ce2231c",
+  "description": "The woman has dark, wavy hair with a straight fringe, falling to her shoulders. Her face features a neutral expression, with prominent eyes and a defined nose. She wears a blue and black plaid top with a round neckline, and a black strap with red text is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

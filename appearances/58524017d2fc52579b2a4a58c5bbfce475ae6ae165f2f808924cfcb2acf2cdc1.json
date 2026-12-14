@@ -1,0 +1,6 @@
+{
+  "source_sha256": "58524017d2fc52579b2a4a58c5bbfce475ae6ae165f2f808924cfcb2acf2cdc1",
+  "description": "The man has short, spiky, light-brown hair with a slightly uneven texture. He has a light stubble and a gentle smile. He wears a dark gray hoodie with orange lettering and a ribbed neckline. The neck has a visible collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

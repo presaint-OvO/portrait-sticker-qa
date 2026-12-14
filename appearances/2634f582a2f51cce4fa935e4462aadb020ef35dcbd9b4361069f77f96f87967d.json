@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2634f582a2f51cce4fa935e4462aadb020ef35dcbd9b4361069f77f96f87967d",
+  "description": "The man has short, dark hair with a slight curve at the front, appearing to be dark brown. His facial features include a prominent nose and a slight smile, with visible eyes and a defined jawline. He wears a dark blue V-neck shirt and a dark necklace with a cross pendant. He holds a microphone in his right hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

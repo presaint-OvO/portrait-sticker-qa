@@ -1,0 +1,6 @@
+{
+  "source_sha256": "496555e17711ca3b7feaf119f6002f4d08f045cb5806f6e5299be5bf2f888cc0",
+  "description": "The person has wavy, shoulder-length brown hair with a soft, natural texture. Their face features a bright smile with visible teeth and freckles, and they wear a black hooded sweatshirt with a \"California\" graphic and a red star pattern. The neckline is round with a subtle red trim. A black hood is visible, and the person wears a striped long-sleeve shirt underneath.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

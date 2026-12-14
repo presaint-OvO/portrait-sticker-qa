@@ -1,0 +1,6 @@
+{
+  "source_sha256": "14abb231659af4955bc1b840ae82c3702d494cb9ed554da113eb86e4ffbe3dd0",
+  "description": "The man has a short, neatly trimmed beard with a mustache, and his hair is dark and closely cropped. He wears a dark, textured cap and a light gray sweater with a V-neckline. A dark, striped neckerchief is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

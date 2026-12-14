@@ -1,0 +1,6 @@
+{
+  "source_sha256": "65e2194d8b65a67be22817817216223e386e473cf3bf1065a308598f1af3125f",
+  "description": "The woman has short, dark brown hair tied back with a light blue bandana. She wears glasses, a dark blue V-neck shirt, and a silver bracelet on her right wrist. Her smile reveals a bright, friendly expression.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
