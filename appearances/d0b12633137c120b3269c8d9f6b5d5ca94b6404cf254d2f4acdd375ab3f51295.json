@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d0b12633137c120b3269c8d9f6b5d5ca94b6404cf254d2f4acdd375ab3f51295",
+  "description": "The boy has short, neatly styled hair with a light brown color. His face features a bright smile with visible teeth and a small, rounded ear. He wears a light-colored long-sleeved shirt with a \"Initiating\" graphic on the chest and a round neckline. The neck area shows a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

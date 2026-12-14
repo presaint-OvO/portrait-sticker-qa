@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a4772a52a64f00e6feb36782827c898d4e6430585bf0294e3a733a9dc020cac8",
+  "description": "The woman has shoulder-length, dark brown hair with a slight wave, framing her face. She wears a vibrant blue top with a V-neckline and a delicate necklace featuring light-colored, floral-shaped beads. Her smile reveals white teeth, and she wears small, round earrings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

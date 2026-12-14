@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3933b3f3fb72c3dfbaf663bdfcf1841ffee5fdf5158eba6f3d64e38e7b27cc2f",
+  "description": "The baby has short, light brown hair with a slightly wavy texture, cut to the top of the head. The face features large, expressive blue eyes, a small nose, and a slightly open mouth. The child wears a green long-sleeved shirt with a white pattern and a round neckline. The neck has a simple, rounded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

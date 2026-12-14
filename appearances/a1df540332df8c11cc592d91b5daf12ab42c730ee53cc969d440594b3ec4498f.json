@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a1df540332df8c11cc592d91b5daf12ab42c730ee53cc969d440594b3ec4498f",
+  "description": "The woman has long, straight brown hair with a slight wave, falling past her shoulders. She wears a black beanie with \"HARLEY\" embroidered on it, a black t-shirt with a floral pattern, and a silver necklace with a small, round pendant. Her face features a soft smile, and she wears red-tinted goggles.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

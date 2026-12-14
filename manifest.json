@@ -160,6 +160,22 @@
     "source_sha256": "a27e87a3cca43209e5258be606517da7eaf70f8a7bcc243ebfee5b31574b7d7a"
   },
   {
+    "id": "p0011",
+    "category": "Girl",
+    "source_id": "v13_043922",
+    "author": "hairdresseronfire",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c5.staticflickr.com/3/2619/4120721792_1d289555dc_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/8a1589645b9cb1bc_26fa8686.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0011.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0011_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0011_source.png",
+    "sheet_sha256": "d22fd4a7e0a15beec52fbad65778bb79ee46b650647b15afe7a4091487cbf653",
+    "source_sha256": "51c4cbb8fd435ec810b69ff6a3908a71120963dc1b3c92b7b4b58b83bd41e99d"
+  },
+  {
     "id": "p0101",
     "category": "Woman",
     "source_id": "v13_049441",
@@ -318,6 +334,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0110_source.png",
     "sheet_sha256": "35f9f78ffda6833f76f4358ac1e79f7b06f04169c3f9104b04da1d8146fb0693",
     "source_sha256": "cdd192f868a79912aa81a87bed07f2cc220ba56e37a20aac9cd6fd1775888f73"
+  },
+  {
+    "id": "p0111",
+    "category": "Boy",
+    "source_id": "v13_040380",
+    "author": "Jessie.yang",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c3.staticflickr.com/8/7535/15682998389_07c568a532_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/238a175f26de6e4a_a502f130.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task02",
+    "sheet": "task02/sheets/p0111.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0111_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0111_source.png",
+    "sheet_sha256": "716bd31828e8d5cfc3ac8f322d92448c3462cf952b4ee6e74ddae7887c98df92",
+    "source_sha256": "eb63f14837714050b331c2d1adb9cc9fea9c14bccde03287826a2d0751a50fd1"
   },
   {
     "id": "p0201",

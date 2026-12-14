@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b0245d9d12a611cc1addb59430dc46f6d523572229710e732476d12ac26c0cb3",
+  "description": "The woman has red hair styled in a half-up, half-down bob with a side part. Her face features defined eyebrows, dark eyes, and a pink lip. She wears a purple t-shirt with a graphic of two cats and the text \"Come with Us\" on the front. A gold chain necklace with a blue bead hangs at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

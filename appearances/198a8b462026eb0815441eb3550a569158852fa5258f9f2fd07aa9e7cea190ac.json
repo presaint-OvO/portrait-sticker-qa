@@ -1,0 +1,6 @@
+{
+  "source_sha256": "198a8b462026eb0815441eb3550a569158852fa5258f9f2fd07aa9e7cea190ac",
+  "description": "The woman has long, dark brown hair with a natural, slightly tousled texture. Her face features a soft smile, light eyes, and a gentle expression. She wears a dark blue sleeveless top with yellow \"NIRVANA\" lettering and a round neckline. A delicate silver necklace with a small pendant is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
