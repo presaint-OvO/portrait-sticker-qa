@@ -1,0 +1,6 @@
+{
+  "source_sha256": "647eee134d3243c3e83e64b4d791baec8304b21e25786a28005eed69783dbe65",
+  "description": "The woman has wavy, shoulder-length brown hair with a natural, soft texture. Her face features a bright smile with visible teeth, rosy cheeks, and a gentle gaze. She wears a blue and white striped shirt with a round neckline, and a small blue accessory is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

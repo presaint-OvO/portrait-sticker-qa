@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4bfa4b09754d7455bbf2fb0e91dc94f011d84c24912f48d0e13b7eb8ee099ee8",
+  "description": "The child has curly, medium-length hair with dark tones, framing a face marked by freckles and a wide, expressive grin. The child wears a dark zip-up jacket with a high collar, and the neck shows a textured, layered fabric.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

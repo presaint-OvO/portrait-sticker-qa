@@ -1,0 +1,6 @@
+{
+  "source_sha256": "46f920516b0061413e44a83ccd49df3020e0d1d7b6f2dc38933dcbe4019ed0a7",
+  "description": "The woman has short, light-brown hair styled in a neat, slightly tousled updo. Her face features a soft smile, with defined cheekbones and a subtle nose. She wears a dark blue knitted sweater with a green trim and a V-neckline. A blue lanyard with white text is visible around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

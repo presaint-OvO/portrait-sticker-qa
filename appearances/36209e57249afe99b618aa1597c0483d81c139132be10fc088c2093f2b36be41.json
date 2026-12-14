@@ -1,0 +1,6 @@
+{
+  "source_sha256": "36209e57249afe99b618aa1597c0483d81c139132be10fc088c2093f2b36be41",
+  "description": "The baby has short, fine, light brown hair with a rounded top and a slightly wavy texture. The face features a soft, round shape with a small, slightly upturned nose and a gentle expression. The child wears a pink long-sleeved shirt with a simple round neckline and a small, subtle pattern on the sleeve. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

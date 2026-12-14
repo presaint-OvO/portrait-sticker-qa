@@ -1,0 +1,6 @@
+{
+  "source_sha256": "dea7e55bd2d2705c2d252fcffe8a57ccfa5d2cb2850ddccdbc0689f01e97d277",
+  "description": "The man has a bald head with a smooth, rounded shape and no visible hair. His facial features include a prominent nose, a thin mustache, and a goatee. He wears a dark suit jacket with a light blue, checkered shirt and a white pocket square. The neck has a visible white tie.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

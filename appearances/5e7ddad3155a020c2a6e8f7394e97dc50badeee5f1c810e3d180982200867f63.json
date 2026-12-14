@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5e7ddad3155a020c2a6e8f7394e97dc50badeee5f1c810e3d180982200867f63",
+  "description": "The boy has short, dark brown hair with a slightly tousled texture. His face features a prominent nose and a light stubble. He wears a gray t-shirt with a white name tag reading \"Max\" and a blue circular logo on the sleeve. A gray wristband with text is visible on his left wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

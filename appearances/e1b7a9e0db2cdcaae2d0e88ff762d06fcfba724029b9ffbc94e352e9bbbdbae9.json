@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e1b7a9e0db2cdcaae2d0e88ff762d06fcfba724029b9ffbc94e352e9bbbdbae9",
+  "description": "The man has short, light brown hair with a slight wave, cut neatly at the sides. He wears a red polo shirt with a white collar and a small green crocodile logo on the left chest. A black cap with a white stripe sits on his head, and a pair of sunglasses hangs from his shirt collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

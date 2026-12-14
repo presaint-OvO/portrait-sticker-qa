@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b0d43a65fae951911a0bbf911915e1b61a844fd55b709159c844e03dcc4393ef",
+  "description": "The woman has a short, straight bob with dark, rich black hair. She wears glasses with thin frames, a pearl necklace, and a black blazer with a V-neckline. Her smile reveals white teeth, and she wears a simple silver necklace with round beads.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

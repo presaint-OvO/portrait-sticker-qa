@@ -1,0 +1,6 @@
+{
+  "source_sha256": "11e6f6c4f071b8f6acc0555127bc92f474af67658ab233106ec92896451bf884",
+  "description": "The man has short, light brown hair with a slightly tousled appearance, falling just past his ears. He has a broad smile, showing white teeth, and a prominent nose. He wears a white t-shirt with a colorful graphic on the front, featuring a blue circle and yellow accents. A bright red scarf with fringes is wrapped around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

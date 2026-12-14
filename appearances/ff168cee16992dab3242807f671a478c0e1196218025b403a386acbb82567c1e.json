@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ff168cee16992dab3242807f671a478c0e1196218025b403a386acbb82567c1e",
+  "description": "The woman has a short, straight, blonde bob with a side-swept fringe. Her facial features include wide eyes, a prominent nose, and a slightly parted mouth. She wears a green ribbed tank top with a V-neckline and a circular pendant at the neck. A black strap from a bag is visible over her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4a67e23554b356f71d19679ac0e1a85a0570679807cc141901c58028d3f004b2",
+  "description": "The man has short, slightly tousled brown hair with a distinct mohawk-like shape. His facial features include a straight nose and a neutral expression. He wears a blue jacket with a red hood and white stripes on the shoulders. The jacket has a zipper and a round collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

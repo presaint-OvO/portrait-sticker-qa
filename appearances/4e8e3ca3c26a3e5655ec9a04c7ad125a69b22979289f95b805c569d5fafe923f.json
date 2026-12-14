@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4e8e3ca3c26a3e5655ec9a04c7ad125a69b22979289f95b805c569d5fafe923f",
+  "description": "The girl has wavy, shoulder-length brown hair with a soft, natural wave. Her face features a round, youthful expression with a slightly open mouth and small, bright eyes. She wears a pink Hello Kitty tank top with a heart pattern and a round neckline. A pearl headband adorns her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

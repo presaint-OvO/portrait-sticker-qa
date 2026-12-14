@@ -1,0 +1,6 @@
+{
+  "source_sha256": "05522e76f341ac1262dbabda9b34c8e63437ae82452f309a24c60e90067f31b7",
+  "description": "The child has light brown hair tied in a high ponytail with loose strands framing the face. The hair is shoulder-length, with a soft, natural texture. The face features a round nose, full lips, and a calm expression. The child wears a white t-shirt with a faint pink graphic on the chest, a round neckline, and a visible necklace with a small pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

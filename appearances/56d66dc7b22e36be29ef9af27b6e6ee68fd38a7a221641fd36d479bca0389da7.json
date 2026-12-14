@@ -1,0 +1,6 @@
+{
+  "source_sha256": "56d66dc7b22e36be29ef9af27b6e6ee68fd38a7a221641fd36d479bca0389da7",
+  "description": "The child has short, wavy, light brown hair with a slightly tousled appearance. His face features a round face with a small nose and a faint smile. He wears a blue and orange plaid shirt with a collar and a single button at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

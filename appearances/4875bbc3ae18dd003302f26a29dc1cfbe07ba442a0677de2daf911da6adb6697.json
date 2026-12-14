@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4875bbc3ae18dd003302f26a29dc1cfbe07ba442a0677de2daf911da6adb6697",
+  "description": "The woman has shoulder-length, dark brown hair with a slight wave, framing her face. Her facial features include a soft smile, red lipstick, and a visible tattoo on her left arm. She wears a white t-shirt with a red polka-dot scarf tied around her neck, featuring a white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1390d825af252c00d1d262561219e21f8577b016bd24daeebdc800bf769d8f47",
+  "description": "The man has short, dark brown hair with a slight wave, styled neatly on the sides. His face features a bright smile, with a clean-shaven jaw and light stubble. He wears a dark gray zip-up jacket with a black pocket on the left chest, featuring the \"Crushoppers\" logo in orange. The jacket has a high collar and a black zipper.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

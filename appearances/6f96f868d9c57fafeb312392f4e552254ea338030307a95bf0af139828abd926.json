@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6f96f868d9c57fafeb312392f4e552254ea338030307a95bf0af139828abd926",
+  "description": "The man has thinning, light brown hair with a receding hairline. He wears glasses with thin frames, and his face shows wrinkles and a mustache. He wears a blue cardigan over a striped shirt with a buttoned front. A small, embroidered patch is visible on the left chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

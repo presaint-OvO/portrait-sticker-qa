@@ -1,0 +1,6 @@
+{
+  "source_sha256": "406cb6ee2ea3662e1b24e68f7032181f4487767d0bbba61811325e4f4dd3baa9",
+  "description": "The woman has a neat, pulled-back ponytail with dark brown hair. Her face features a soft smile, a small nose, and a visible ear piercing. She wears a light blue collared shirt with a simple, clean neckline. A small, round earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

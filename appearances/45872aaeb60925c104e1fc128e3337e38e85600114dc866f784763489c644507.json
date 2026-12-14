@@ -1,0 +1,6 @@
+{
+  "source_sha256": "45872aaeb60925c104e1fc128e3337e38e85600114dc866f784763489c644507",
+  "description": "The man has a short, closely cropped haircut with a smooth, rounded shape. His facial features include a neatly trimmed beard and mustache, with a prominent nose and defined jawline. He wears a bright blue t-shirt with a circular graphic design and a crew neck. The neck has a visible collar, and no accessories are present.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

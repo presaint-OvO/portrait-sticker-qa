@@ -1,0 +1,6 @@
+{
+  "source_sha256": "026f2c84e97c73cb507f5cec4fe7f4b9758b32846e3fd6fa375d1e8e859d1e0a",
+  "description": "The child has short, dark brown hair with a slightly wavy texture. His face features a bright smile, large eyes, and a small nose. He wears a red long-sleeved shirt with a white collar. A small black object is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

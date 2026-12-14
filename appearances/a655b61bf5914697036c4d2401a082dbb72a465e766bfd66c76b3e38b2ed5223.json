@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a655b61bf5914697036c4d2401a082dbb72a465e766bfd66c76b3e38b2ed5223",
+  "description": "The man has short, dark hair with a neatly trimmed, slightly tapered shape. His facial features include a straight nose, a light stubble, and a subtle smile. He wears a bright red, collared shirt with a simple, unadorned neckline. A thin, dark necklace with a small pendant is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

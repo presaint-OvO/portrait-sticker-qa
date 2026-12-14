@@ -1,0 +1,6 @@
+{
+  "source_sha256": "68c822923c4ab2e61bb0d0c8d514bc01223d0566240f99a8ee620a39a3cbd669",
+  "description": "The woman has wavy, shoulder-length brown hair with a soft, natural curve. Her face features a defined nose, subtle makeup, and a small earring. She wears a light pink top with a simple round neckline and a sheer veil over her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

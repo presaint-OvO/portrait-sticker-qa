@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4402a403d2728c7b4e593ad41818fcb3e8fcc5bc1c256ef8939c9b0eaa723ece",
+  "description": "The girl has long, dark brown hair with a slight wave, falling over her shoulders. Her face features a gentle smile, soft eyes, and a small nose. She wears a blue cardigan over a striped shirt with a white lace collar. The neck shows a delicate lace trim.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

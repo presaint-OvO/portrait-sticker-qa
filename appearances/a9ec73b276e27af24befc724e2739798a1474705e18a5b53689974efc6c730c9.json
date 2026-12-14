@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a9ec73b276e27af24befc724e2739798a1474705e18a5b53689974efc6c730c9",
+  "description": "The woman has long, wavy hair with a greenish tint, falling past her shoulders. Her face features a wide, open-mouthed expression with dark eyes and a prominent nose. She wears a light blue jacket with a floral pattern and a round neckline. A small, dark accessory is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "54f60d1a7863c77e0748b7c0f4d762c236509711fb688a1dda8410e8b63eabbd",
+  "description": "The man has short, light-colored hair with a distinct parting and a slight wave. His face features a prominent nose and a focused expression. He wears a light green, button-up shirt with a collar, and a small black microphone is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

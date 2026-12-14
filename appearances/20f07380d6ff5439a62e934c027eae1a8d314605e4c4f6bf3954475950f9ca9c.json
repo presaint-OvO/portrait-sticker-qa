@@ -1,0 +1,6 @@
+{
+  "source_sha256": "20f07380d6ff5439a62e934c027eae1a8d314605e4c4f6bf3954475950f9ca9c",
+  "description": "The child has short, curly hair with a soft, rounded texture, appearing dark in tone. Her facial features include large, expressive eyes and a slightly puckered mouth, with a gentle expression. She wears a light-colored, long-sleeved top with a polka-dot pattern and a rounded neckline. A decorative flower hair clip is visible on her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

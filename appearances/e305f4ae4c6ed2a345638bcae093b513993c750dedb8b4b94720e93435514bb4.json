@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e305f4ae4c6ed2a345638bcae093b513993c750dedb8b4b94720e93435514bb4",
+  "description": "The man has short, dark hair with a slightly receding hairline, and his facial features include a light stubble and a small earring in his left ear. He wears a red, collared shirt with a subtle texture, and a white undershirt is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

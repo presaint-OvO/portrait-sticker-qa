@@ -1,0 +1,6 @@
+{
+  "source_sha256": "73c4aa77defd6f97ec3a5a82d2ccd3ca49ed8258ea707f89290c523b42c6b063",
+  "description": "The boy has short, light brown hair with a slight curl at the front. His face features a prominent nose and a playful expression with his tongue out. He wears a black hoodie with white lettering and a graphic design, and the neckline is a simple crew neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

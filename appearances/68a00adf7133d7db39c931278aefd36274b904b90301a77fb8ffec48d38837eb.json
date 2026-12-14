@@ -1,0 +1,6 @@
+{
+  "source_sha256": "68a00adf7133d7db39c931278aefd36274b904b90301a77fb8ffec48d38837eb",
+  "description": "The girl has wavy, shoulder-length blonde hair with a side braid. Her face features a small nose, full lips, and a subtle smile. She wears a navy blue shirt with a white polka-dotted bow at the neckline. A pink and blue hair clip is visible on her left side.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

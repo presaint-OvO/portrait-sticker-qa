@@ -1,0 +1,6 @@
+{
+  "source_sha256": "81b73a73b3ebc95efeebe6205bc60ccbf22b4f64b2908add6aa0a751e07dac6f",
+  "description": "The girl has dark brown hair styled in two braids with yellow beads, falling to her shoulders. Her face features large, dark eyes and a small, neutral expression. She wears a white sleeveless top with a round neckline and a small gold emblem at the chest. A white headband with blue stars adorns her forehead.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

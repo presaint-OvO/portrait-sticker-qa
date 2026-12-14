@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3802bfb7466263a101c97364439c1c5f4d7ff2a83bf12f2919d1a913708d868b",
+  "description": "The man has a receding hairline with short, thinning hair that is mostly gray. His face shows deep wrinkles and a serious expression. He wears a dark suit with a light blue shirt and a red and blue striped tie. The necktie is visible, and the collar is neatly buttoned.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

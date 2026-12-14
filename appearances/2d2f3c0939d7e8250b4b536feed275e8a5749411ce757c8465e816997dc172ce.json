@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2d2f3c0939d7e8250b4b536feed275e8a5749411ce757c8465e816997dc172ce",
+  "description": "The man has curly, reddish-brown hair that is short and voluminous, framing his face. His facial features include a light beard and mustache, with blue eyes and a neutral expression. He wears a gray V-neck t-shirt with a simple, unpatterned design. A black cord necklace is visible around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

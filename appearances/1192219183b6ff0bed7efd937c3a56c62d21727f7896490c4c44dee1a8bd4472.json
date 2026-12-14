@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1192219183b6ff0bed7efd937c3a56c62d21727f7896490c4c44dee1a8bd4472",
+  "description": "The man has a bald head with a smooth, rounded shape and no visible hair. His facial features include a prominent nose, a slight smile, and a visible chin. He wears a dark coat with a high collar and a striped scarf around his neck. The scarf has black and white stripes and is tied with a light-colored rope.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

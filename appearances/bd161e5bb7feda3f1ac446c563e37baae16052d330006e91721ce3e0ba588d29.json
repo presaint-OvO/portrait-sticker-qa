@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bd161e5bb7feda3f1ac446c563e37baae16052d330006e91721ce3e0ba588d29",
+  "description": "The woman has shoulder-length, dark brown hair with a straight, smooth texture. Her face features a warm smile, dark eyes, and a small nose ring. She wears a dark green cardigan with a round neckline and a gold pendant necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

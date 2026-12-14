@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4e4db73e54fe418639179455f21e00c5aad9cb445959284b19b79f415f05a15d",
+  "description": "The woman has short, spiky blonde hair with a high, textured top. Her face features a prominent nose and red lips, with a slightly open mouth. She wears a red, sparkly top with an off-shoulder neckline. A small, silver earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

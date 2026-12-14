@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d8e543679f19637a13582d2a51191c7bcde4562a5c1e228faf84f6c7325caafe",
+  "description": "The child has short, straight, dark brown hair with a straight fringe. Her face features large, dark eyes, a small nose, and a slightly open mouth. She wears a pink long-sleeved shirt with a white front featuring a floral pattern and a round neckline. The neck has a simple, rounded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

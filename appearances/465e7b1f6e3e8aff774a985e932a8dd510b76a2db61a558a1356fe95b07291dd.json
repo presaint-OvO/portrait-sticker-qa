@@ -1,0 +1,6 @@
+{
+  "source_sha256": "465e7b1f6e3e8aff774a985e932a8dd510b76a2db61a558a1356fe95b07291dd",
+  "description": "The man has short, light brown hair with a slight fade, a prominent forehead, and a deep-set nose. He wears a dark blue blazer over a light blue collared shirt, with a small gold pin on the left lapel. A black headset with a microphone is visible on his right ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

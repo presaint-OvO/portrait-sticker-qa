@@ -1,0 +1,6 @@
+{
+  "source_sha256": "51385c93a47ba6989308154098fb59919023e750e5fecb0a6af240a7ac2c2f02",
+  "description": "The man has wavy, medium-length brown hair with a slight curl at the front. His facial features include a prominent nose and a subtle smile. He wears a white collared shirt under a black jacket with a zipper and a small zipper detail on the right side. The neck shows a clean collar with no visible accessories.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

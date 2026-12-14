@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e85faf616a5f999b2bd47834f6811fbae364b15bb18ecfa87b658db3846d6ab8",
+  "description": "The boy has short, neatly trimmed brown hair with a slight wave. His face features a soft, round nose and a gentle expression. He wears a bright orange shirt with a black and gold embroidered collar and a decorative, patterned scarf draped over his shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

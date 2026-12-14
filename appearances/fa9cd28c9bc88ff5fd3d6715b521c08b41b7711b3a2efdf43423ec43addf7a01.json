@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fa9cd28c9bc88ff5fd3d6715b521c08b41b7711b3a2efdf43423ec43addf7a01",
+  "description": "The girl has long, dark braids with a natural, slightly wavy texture. Her face features a soft, round shape with a gentle expression, and her eyes are dark and expressive. She wears a bright green t-shirt with a butterfly graphic and a simple round neckline. A small, dark earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

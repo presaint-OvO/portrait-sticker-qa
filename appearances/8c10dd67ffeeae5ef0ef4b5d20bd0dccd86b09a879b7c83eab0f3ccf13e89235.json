@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8c10dd67ffeeae5ef0ef4b5d20bd0dccd86b09a879b7c83eab0f3ccf13e89235",
+  "description": "The woman has long, straight, light-brown hair that falls past her shoulders. Her face features a small, dark piercing on her left cheek and a prominent lip piercing. She wears a dark hoodie with a skull and crossbones pattern, a white flower necklace, and a visible silver chain.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

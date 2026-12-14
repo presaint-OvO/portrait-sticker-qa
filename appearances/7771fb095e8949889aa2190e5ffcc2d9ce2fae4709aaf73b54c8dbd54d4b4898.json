@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7771fb095e8949889aa2190e5ffcc2d9ce2fae4709aaf73b54c8dbd54d4b4898",
+  "description": "The man wears a bright yellow beret, short and neatly styled, with a smooth texture. His face features a warm smile, a goatee, and a red neckerchief with a black strap over his shoulder. He wears a gray jacket with a red collar and black sunglasses reflecting the flag of South Africa.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

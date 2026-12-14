@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a17378a9819224d1511a02e266eaa2606d23424a3af5f59f6a06cdbd1df3dab0",
+  "description": "The man has short, dark hair with a slight curve at the temples, a light stubble, and a warm smile. He wears a black jacket with a white t-shirt underneath, featuring a star pattern and a round neckline. A dark cap sits on his head, and the neck shows a simple white t-shirt with a small black star design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

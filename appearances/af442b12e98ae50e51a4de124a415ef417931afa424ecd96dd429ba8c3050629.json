@@ -1,0 +1,6 @@
+{
+  "source_sha256": "af442b12e98ae50e51a4de124a415ef417931afa424ecd96dd429ba8c3050629",
+  "description": "The woman has long, wavy brown hair that falls over her shoulders. She wears a dark purple sweater with a cowl neck and a textured pattern. Her face features a bright smile, and her hand rests gently on her cheek.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
