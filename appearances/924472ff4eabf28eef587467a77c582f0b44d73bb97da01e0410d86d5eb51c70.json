@@ -1,0 +1,6 @@
+{
+  "source_sha256": "924472ff4eabf28eef587467a77c582f0b44d73bb97da01e0410d86d5eb51c70",
+  "description": "The woman has dark, wavy hair that falls to her shoulders. She wears black-rimmed glasses, a blue knitted top with a V-neckline, and a colorful beaded necklace with a red square pendant. Her hands are visible, holding a tablet.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

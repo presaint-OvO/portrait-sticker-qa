@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ed3978645f4cd40a210f9361d8248265845b3c10003a38465fd0b2ba083362b9",
+  "description": "The woman has straight, shoulder-length blonde hair with a soft, natural wave. Her face features a gentle smile, light makeup, and a defined nose. She wears a cream-colored blouse with a bow at the neckline and lace trim on the sleeves. A small, simple earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

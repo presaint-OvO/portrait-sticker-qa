@@ -1,0 +1,6 @@
+{
+  "source_sha256": "45ebd55593020cc0fc538d13eee5953ad57c7f1518031fd706db084e3901603e",
+  "description": "The subject has short, dark hair with a slightly tousled texture, falling to the jawline. She wears a dark, plaid blazer with a notched collar, and a blue lanyard is visible around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

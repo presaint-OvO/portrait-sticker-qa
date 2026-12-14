@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c4b6f36ac77e7cfc5141113d62087afbc50158df4b84135121e77b72a64cc115",
+  "description": "The woman has long, wavy brown hair that falls over her shoulders. Her face features a bright smile, dark eyes, and a visible necklace with small beads. She wears a black top with a V-neckline and a red pin on her left shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

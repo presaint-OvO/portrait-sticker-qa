@@ -1,0 +1,6 @@
+{
+  "source_sha256": "37292ecf8b2c181d4a5ff104e762af88e4079c9f348b295ad271c5e8f75a04cf",
+  "description": "The woman has short, wavy, light brown hair with a slight side part. She wears a bright pink visor, round glasses, and a black cardigan over a green top with a V-neckline. A delicate silver necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

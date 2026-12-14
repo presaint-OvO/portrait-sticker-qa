@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0d60c7d71704efdbaac7d5dbd290c890990a5b513fcb3e97dc2202c1529e840b",
+  "description": "The baby has short, fine, light brown hair with a slightly wavy texture. The face features large, bright eyes, a small nose, and a soft smile. The baby wears a light blue and white polo shirt with a collar and a small blue tag at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7f450914627f22a2fed4c0d29924d10ec431fc53dad0a0ca37fb56ed3e6bea9d",
+  "description": "The man has reddish-brown hair with a slight wave, styled in a short, neat cut. He has a goatee and a mustache, with a prominent nose and a slightly furrowed brow. He wears a dark pinstripe shirt with a collar, and a gray strap crosses his chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

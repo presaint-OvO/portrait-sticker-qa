@@ -1,0 +1,6 @@
+{
+  "source_sha256": "87ece342320aa6312fd8afe92dff7d616a42d8981b5fcdbe50269d9a6888e115",
+  "description": "The man has short, curly black hair with a textured, tightly coiled appearance. His facial features include a straight nose, a defined jawline, and a calm expression. He wears a light purple, vertically striped button-up shirt with a collar. A dark, thin necklace with a small pendant rests at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

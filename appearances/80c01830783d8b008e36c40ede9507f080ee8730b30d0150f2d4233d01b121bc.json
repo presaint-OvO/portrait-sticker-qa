@@ -1,0 +1,6 @@
+{
+  "source_sha256": "80c01830783d8b008e36c40ede9507f080ee8730b30d0150f2d4233d01b121bc",
+  "description": "The woman has long, wavy black hair that falls over her shoulders. Her face features a bright smile, defined eyebrows, and a nose ring. She wears a white tank top with a round neckline and a black scarf draped around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

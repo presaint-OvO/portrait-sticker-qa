@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2b0b22bfe1bd8630f1c036b3715cf4292fe9de339bffe65f3b52a2c1e23cdc06",
+  "description": "The woman has short, dark hair with a slight wave, cut to the jawline. Her face features a broad smile, dark eyes, and a prominent nose. She wears a brown garment with red stripes on the sleeves and a simple round neckline. A thin, dark necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

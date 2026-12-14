@@ -1,0 +1,6 @@
+{
+  "source_sha256": "cca4a8cd7af779fc7fb88e0db93589505683c4e72a0fedfbf654b31f11dddcd0",
+  "description": "The woman has short, dark hair with a slight wave, framing her face. Her eyes are dark and expressive, with a gentle smile. She wears a black sleeveless top with a patterned necklace featuring geometric shapes. The neckline is round, and the necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

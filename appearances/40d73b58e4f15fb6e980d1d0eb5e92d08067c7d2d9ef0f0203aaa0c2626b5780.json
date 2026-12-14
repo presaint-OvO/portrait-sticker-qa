@@ -1,0 +1,6 @@
+{
+  "source_sha256": "40d73b58e4f15fb6e980d1d0eb5e92d08067c7d2d9ef0f0203aaa0c2626b5780",
+  "description": "The woman has short, straight brown hair with a slightly tousled texture. She wears a red, round-necked shirt with a gold pendant necklace. Her face features a bright smile, and she wears black sunglasses.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

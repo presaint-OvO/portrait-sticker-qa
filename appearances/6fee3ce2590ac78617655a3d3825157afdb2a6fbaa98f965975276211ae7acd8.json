@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6fee3ce2590ac78617655a3d3825157afdb2a6fbaa98f965975276211ae7acd8",
+  "description": "The man has short, dark hair with a slightly wavy texture and a light brown color. He has a well-defined smile with a prominent nose and a goatee. He wears a black V-neck shirt with a visible silver necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

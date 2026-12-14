@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8cf37872bea6a2334dda8e7fae45ff70a641bcd8b057fce061d942c51ba100d1",
+  "description": "The child has short, light-brown hair with a slightly wavy texture, falling just past the ears. Their face features bright blue eyes, a small nose, and a faint smile, with a few crumbs on the cheek. The child wears a red shirt with a plaid pattern and a light blue bib over it, which has a visible blue name embroidered on the front.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "71da79df741536fb1e5d8b1b4e7d1d5ff887dce431992cce7f175bf7c333bf08",
+  "description": "The baby has a smooth, bald head with a rounded shape and no visible hair. The facial features include large, bright blue eyes, a small nose, and a gentle smile. The baby wears a white t-shirt under a gray vest with a V-neckline. A black tie is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

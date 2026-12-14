@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1aa7015a3350d360be5a243b5bcc8e2360c7fbea6ebca745b3cdbfb885ec2826",
+  "description": "The man has curly, dark brown hair that is medium-length and voluminous, framing his face. His eyes are wide and expressive, with a surprised look, and he wears a green jacket with a dark brown fleece collar and a light gray inner lining. The neck is visible, showing a dark blue shirt with a white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

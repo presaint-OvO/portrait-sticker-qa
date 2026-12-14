@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8197410d70970ac8294d8fc81642a9b6ac2f3d63171b60318869668f549f676f",
+  "description": "The woman has a short, wavy blonde bob with a side-swept fringe. Her blue eyes are bright, and she wears a white blouse with a high, structured collar. A gold and silver chain necklace rests at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

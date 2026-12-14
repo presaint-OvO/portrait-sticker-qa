@@ -1,0 +1,6 @@
+{
+  "source_sha256": "73c07495fffd9abd3f5f37079360ff97ad5ea66fa29e65b3138e153639663d88",
+  "description": "The man has short, white hair with a slightly wavy texture, and his face features prominent wrinkles and a warm smile. He wears a beige jacket with a white collar, an orange turtleneck, and dark sunglasses.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

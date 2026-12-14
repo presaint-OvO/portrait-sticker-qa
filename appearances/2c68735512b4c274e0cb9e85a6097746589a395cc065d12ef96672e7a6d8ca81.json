@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2c68735512b4c274e0cb9e85a6097746589a395cc065d12ef96672e7a6d8ca81",
+  "description": "The child has wavy, medium-length hair in a light brown shade, with a soft, natural texture. The face features large, expressive eyes and a slightly parted mouth, with a gentle expression. The child wears a gray t-shirt with two yellow stars and a curved design on the chest, and a simple crew neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

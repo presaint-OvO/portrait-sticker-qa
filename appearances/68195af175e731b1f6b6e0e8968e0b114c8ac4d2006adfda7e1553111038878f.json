@@ -1,0 +1,6 @@
+{
+  "source_sha256": "68195af175e731b1f6b6e0e8968e0b114c8ac4d2006adfda7e1553111038878f",
+  "description": "The man has short, dark hair with a slightly tousled texture, cut on the sides and longer on top. His facial features include a prominent nose and a defined jawline, with a slight stubble. He wears a red t-shirt with a simple crew neck, and his neck is visible with a black microphone stand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

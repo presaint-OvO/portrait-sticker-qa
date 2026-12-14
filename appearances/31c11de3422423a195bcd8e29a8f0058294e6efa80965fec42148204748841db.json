@@ -1,0 +1,6 @@
+{
+  "source_sha256": "31c11de3422423a195bcd8e29a8f0058294e6efa80965fec42148204748841db",
+  "description": "The woman has a short, straight bob haircut with a blunt fringe. Her face features defined eyebrows, dark eyes, and a subtle smile. She wears a black blazer with a V-neckline over a light gray top. Her large, ornate earrings are visible.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
