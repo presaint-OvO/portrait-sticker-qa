@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e5b09d9f99959dbc15560f51ae737b3ec393e2522acf5b39d843cdcf1669dbc6",
+  "description": "The woman has long, straight brown hair with bangs framing her face. Her facial features include a small lip piercing and a subtle smile. She wears a dark green tank top with a black trim and a scoop neckline. Her neck is visible, showing a thin, dark collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b14cbe809213d3c6083c0b5f8dfa12b694a6bbd24a1128ff9e434ee1b8b04c5f",
+  "description": "The woman has a voluminous, updo hairstyle with blonde hair, styled in a high bun with loose waves framing her face. Her face features a bright smile, red lipstick, and large, round sunglasses with a gold frame. She wears a black, sequined jacket with a fur collar and a V-neckline. A thin, dark strap is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

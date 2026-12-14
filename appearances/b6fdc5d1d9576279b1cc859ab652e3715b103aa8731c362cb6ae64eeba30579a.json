@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b6fdc5d1d9576279b1cc859ab652e3715b103aa8731c362cb6ae64eeba30579a",
+  "description": "The subject has dark, straight hair with a slight wave, falling to his shoulders. He wears a dark gray zip-up hoodie with a white inner collar and a small silver zipper. A small silver earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

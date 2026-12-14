@@ -1,0 +1,6 @@
+{
+  "source_sha256": "868c1749ae6e5f48695d35bcd82c11fd9dc75e5b1cbd73d4e6da207d539b3e4b",
+  "description": "The man has short, dark hair with a slight fade on the sides, a light beard, and a subtle smile. He wears a black t-shirt with white \"555\" text and a crew neck. A black backpack strap is visible over his right shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

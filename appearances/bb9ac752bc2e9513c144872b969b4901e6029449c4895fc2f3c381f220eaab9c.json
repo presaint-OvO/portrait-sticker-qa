@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bb9ac752bc2e9513c144872b969b4901e6029449c4895fc2f3c381f220eaab9c",
+  "description": "The girl has dark, braided hair with a side braid and a ponytail, falling to her shoulders. Her face features dark eyes, a small nose, and a slightly open mouth. She wears a floral dress with orange, yellow, and white flowers, a round neckline, and a red-orange top. A colorful headband is visible at her hairline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

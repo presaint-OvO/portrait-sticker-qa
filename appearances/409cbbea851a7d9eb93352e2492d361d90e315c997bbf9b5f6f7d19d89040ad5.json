@@ -1,0 +1,6 @@
+{
+  "source_sha256": "409cbbea851a7d9eb93352e2492d361d90e315c997bbf9b5f6f7d19d89040ad5",
+  "description": "The baby has short, dark hair with a slight curl at the front, a round face with a small nose and a faint smile, and wears a white shirt with red trim and a red heart-shaped logo. The baby wears a blue helmet with a white ear flap and a white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

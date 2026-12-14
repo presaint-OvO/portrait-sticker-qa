@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c6189c3624838cbcb4236e0dc25baacd7fa921c814ea44780126d360a2a8f96b",
+  "description": "The woman has curly, medium-length hair with golden-brown tones. Her face features a focused expression with a prominent nose and soft, closed eyes. She wears a sparkly gray sweater with a silver brooch at the neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "69f150c163b6f41c1ed388b7bdeb955fe84b6e23f965626a8160fd107486a6f1",
+  "description": "The girl has dark, straight hair styled in two pigtails with pink bows. Her face features large, dark eyes and a small, neutral expression. She wears a bright pink sleeveless top with a ruffled neckline and a pink bow at the front. A delicate silver necklace with a small pendant is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4e5831f3a693475aed9e424e1d479d230c4ea7b8730f046ce2a0e3d4b064d91e",
+  "description": "The baby has short, neatly styled hair with a dark, almost black color. The facial features include large, dark eyes and a small, slightly open mouth. The baby wears a simple, light-colored garment with a rounded neckline. The neck has a visible, thin, dark band.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

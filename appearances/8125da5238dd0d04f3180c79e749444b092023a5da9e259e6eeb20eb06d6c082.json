@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8125da5238dd0d04f3180c79e749444b092023a5da9e259e6eeb20eb06d6c082",
+  "description": "The woman has short, dark brown hair with a slightly wavy texture, cut to the jawline. Her face features a defined jawline, a straight nose, and a focused expression. She wears a dark blazer with a high collar, a yellow lanyard with text, and a ring on her left hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

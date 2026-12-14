@@ -1,0 +1,6 @@
+{
+  "source_sha256": "44c39fdf4101a77ea6a6959bf4cad11086d506ae7ca9c8678abfd1977d0d71d7",
+  "description": "The boy has short, dark hair with a slight curl at the front, a small, round nose, and a faint smile. He wears a light-colored shirt with a collar, brown corduroy overalls, and a black bowler hat. The neck has a simple, round collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

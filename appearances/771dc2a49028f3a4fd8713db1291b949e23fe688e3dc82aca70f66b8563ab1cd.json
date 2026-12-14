@@ -1,0 +1,6 @@
+{
+  "source_sha256": "771dc2a49028f3a4fd8713db1291b949e23fe688e3dc82aca70f66b8563ab1cd",
+  "description": "The child has short, neatly braided hair with a warm brown tone. Their face features a calm expression with dark eyes and a small, defined nose. They wear a light blue, long-sleeved shirt with a white collar and a simple, clean neckline. No accessories are visible.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

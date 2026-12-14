@@ -1,0 +1,6 @@
+{
+  "source_sha256": "43f70b13db40295965fbb11468720fe405b81bcd3dd3c7ecd5484b74b011003e",
+  "description": "The woman has short, wavy, light brown hair with a side-swept fringe. Her facial features include a defined jawline, a subtle smile, and a pearl earring. She wears a colorful floral blouse with a V-neckline, and her neck is adorned with a thin, dark necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

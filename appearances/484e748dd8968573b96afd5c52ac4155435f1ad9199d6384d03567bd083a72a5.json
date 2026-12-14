@@ -1,0 +1,6 @@
+{
+  "source_sha256": "484e748dd8968573b96afd5c52ac4155435f1ad9199d6384d03567bd083a72a5",
+  "description": "The woman has shoulder-length, dark brown hair with a straight fringe. She has a warm smile, light freckles, and a visible nose ring. She wears an orange shirt with a repeating pattern of symbols and a V-neckline. A green backpack strap is visible over her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0b3c127d00c9d381d11161fc4e38c10366c14d6cb4afe153ab9d683c4fad5e05",
+  "description": "The subject has short, straight, dark brown hair with a straight fringe. The face features a smooth complexion, a small nose, and a subtle smile. The person wears a black hoodie with a white stripe on the chest and a high, folded collar. The neck shows a dark, folded collar with a small white logo.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

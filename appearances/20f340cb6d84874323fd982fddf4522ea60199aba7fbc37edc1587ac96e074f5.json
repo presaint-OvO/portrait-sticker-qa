@@ -1,0 +1,6 @@
+{
+  "source_sha256": "20f340cb6d84874323fd982fddf4522ea60199aba7fbc37edc1587ac96e074f5",
+  "description": "The child has short, wavy hair that is light brown, with a soft, rounded shape. The face features a bright smile, large eyes, and a small nose. The child wears a pink hooded jacket with a white zipper and a white trim around the collar. A light blue beanie covers the head, and a small, round, white ear warmer is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

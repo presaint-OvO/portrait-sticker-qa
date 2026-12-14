@@ -1,0 +1,6 @@
+{
+  "source_sha256": "414ea837ff31109d0b083f53f40f9a5d935b13d7ffd6d0742661198f175d8b9d",
+  "description": "The woman has long, dark hair with a soft, wavy texture that falls over her shoulders. Her facial features include a defined jawline, light-colored eyes, and a subtle smile. She wears a black jacket with a high collar and a visible zipper, and her neck is bare. A ring is visible on her left hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

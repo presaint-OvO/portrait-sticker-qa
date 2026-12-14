@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8abe6ee707f3646ec76d82bdc7a5095fa5e46e7df845845935eeac5ee223e3fa",
+  "description": "The man has short, dark hair with a slightly wavy texture, cut to the side. He has a light beard and mustache, with a prominent nose and a visible ear piercing. He wears a black t-shirt with a small yellow logo on the left chest, a round watch with a silver face on his left wrist, and a tattoo on his right arm.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

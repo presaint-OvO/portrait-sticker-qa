@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ad1ddc214fa5bc8c19967164cc52bc416b7c6fb502f258e1462ad2e99584a57c",
+  "description": "The man has a full, wavy, salt-and-pepper hairline with a mix of gray and white, reaching to his jawline. He has a thick, graying beard and mustache, and a warm smile. He wears a black collared shirt with a small guitar-shaped emblem on the chest. A small, dark pendant hangs at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

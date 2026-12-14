@@ -1,0 +1,6 @@
+{
+  "source_sha256": "45d4bde315e544056db48041a14703048f8de0be9e59748b2fe9abe9548f90ba",
+  "description": "The woman has shoulder-length, wavy blonde hair with a straight fringe. Her face features a bright smile, dark eyes, and a small mole on her left cheek. She wears a light gray coat with black buttons and a high collar. A red and white patterned scarf is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

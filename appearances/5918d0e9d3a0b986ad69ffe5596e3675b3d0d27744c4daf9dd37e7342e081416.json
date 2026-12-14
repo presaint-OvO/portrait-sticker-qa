@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5918d0e9d3a0b986ad69ffe5596e3675b3d0d27744c4daf9dd37e7342e081416",
+  "description": "The woman has short, dark hair with a slightly wavy texture, styled in a neat, pulled-back manner. She wears black-framed glasses with red accents, a black tank top with a leopard print pattern, and a ruffled neckline. Her neck is visible with a black strap from the top of the tank top.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

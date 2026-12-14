@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c6f92cb117224f9dc5c0675f498d9bb9cf39acfe89400de67e7733f1b8310977",
+  "description": "The girl has short, straight, light-brown hair with a slight wave, framing her face. Her eyes are dark, and her expression is focused. She wears a navy blue hoodie with a floral pattern and a round, white button at the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

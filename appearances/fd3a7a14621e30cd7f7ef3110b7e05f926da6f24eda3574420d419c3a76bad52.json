@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fd3a7a14621e30cd7f7ef3110b7e05f926da6f24eda3574420d419c3a76bad52",
+  "description": "The woman has short, dark hair with a slight wave, styled in a neat, pulled-back manner. Her face features dark eyes, defined eyebrows, and a warm smile. She wears a gold headband and a gold, patterned choker with a shiny, textured design. The garment is white with a V-neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3a8c78ec63cc0094c7bea7a740f121d86e4554896616373af47b5eb93e26d726",
+  "description": "The boy has short, neatly styled hair that is dark brown with a slight sheen. His face features a gentle smile, dark eyes, and a small mole on his left cheek. He wears a white t-shirt with a black \"CoderDojo\" logo and a yin-yang symbol, featuring a round neckline with a thin white cord hanging from the collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

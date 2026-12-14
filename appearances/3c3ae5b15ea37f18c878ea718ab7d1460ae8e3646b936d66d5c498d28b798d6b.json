@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3c3ae5b15ea37f18c878ea718ab7d1460ae8e3646b936d66d5c498d28b798d6b",
+  "description": "The man has a full, wavy beard with a mix of brown and gray tones, and his hair is medium-length, falling to his jawline. He wears a light-colored straw hat with a woven pattern, glasses, and a white lab coat over a black t-shirt with a green lanyard around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

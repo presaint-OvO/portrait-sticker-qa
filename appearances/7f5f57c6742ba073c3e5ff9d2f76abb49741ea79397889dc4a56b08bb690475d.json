@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7f5f57c6742ba073c3e5ff9d2f76abb49741ea79397889dc4a56b08bb690475d",
+  "description": "The man has short, dark hair with a slight side part, a defined jawline, and a warm smile. He wears a bright orange t-shirt with a graphic print and a black lanyard around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

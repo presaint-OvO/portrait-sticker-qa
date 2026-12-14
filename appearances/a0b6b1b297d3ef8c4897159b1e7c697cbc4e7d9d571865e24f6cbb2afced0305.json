@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a0b6b1b297d3ef8c4897159b1e7c697cbc4e7d9d571865e24f6cbb2afced0305",
+  "description": "The person has a closely cropped, short haircut with a smooth, rounded shape and light brown color. Their facial features include light blue eyes, a straight nose, and a subtle smile. They wear a black polo shirt with yellow stripes on the collar and a yellow emblem on the left chest. A small gold earring is visible on the left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

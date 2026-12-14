@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3fe07d71ba4305e39fe009d66e13f9edf860184ea53aa975dc8718c19a370169",
+  "description": "The woman has short, dark hair with a slight wave, framing her face. Her facial features include light-colored eyes and a soft, neutral complexion. She wears a gray top with a V-neckline, and a vibrant orange scarf with white stripes drapes over her head and shoulders.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
