@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7593d70f165adb1dc6370902217bc0f267946541702b1ea726d405d9e90fa385",
+  "description": "The child has light brown hair with a slightly messy, wavy texture and a fringe that falls over the forehead. The face features large, expressive eyes and a small, slightly downturned mouth. The child wears a black top with white horizontal stripes and a round neckline. A black harness with a visible \"GRACO\" logo is worn around the chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

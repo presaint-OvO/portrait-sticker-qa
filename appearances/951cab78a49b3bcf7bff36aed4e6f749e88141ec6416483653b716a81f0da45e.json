@@ -1,0 +1,6 @@
+{
+  "source_sha256": "951cab78a49b3bcf7bff36aed4e6f749e88141ec6416483653b716a81f0da45e",
+  "description": "The man has short, gray hair with a slightly wavy texture, falling just above his ears. He wears a dark pinstripe suit with a white shirt and a dark tie, and a blue lanyard with a badge is visible at his neck. He wears glasses with thin frames and a small pin on his lapel.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

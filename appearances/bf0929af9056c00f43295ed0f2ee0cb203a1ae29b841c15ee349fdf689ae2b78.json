@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bf0929af9056c00f43295ed0f2ee0cb203a1ae29b841c15ee349fdf689ae2b78",
+  "description": "The boy has short, dark brown hair with a slightly tousled texture. His face features a bright smile, light freckles, and a small nose. He wears a green t-shirt with a white collar and a blue graphic on the front.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
