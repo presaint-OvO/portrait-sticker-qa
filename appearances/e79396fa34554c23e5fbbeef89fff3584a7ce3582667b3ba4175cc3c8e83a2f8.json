@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e79396fa34554c23e5fbbeef89fff3584a7ce3582667b3ba4175cc3c8e83a2f8",
+  "description": "The woman has long, dark brown hair with a slight wave, falling over her shoulders. She wears large hoop earrings and a green jacket with red stitching, featuring a zipper and a round neckline. Her face shows a bright smile with defined eyes and a visible necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

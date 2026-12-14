@@ -1,0 +1,6 @@
+{
+  "source_sha256": "cae91ee8bc1d7a5fba3358376ce65af31ad4a95c86a0ff0d3c0506db07278a5b",
+  "description": "The boy has short, tousled hair with light brown tones and a slightly wavy texture. His face features a soft, round cheek and a gentle expression, with a small, natural nose and lips. He wears a dark blue t-shirt with a simple crew neck and a black strap around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

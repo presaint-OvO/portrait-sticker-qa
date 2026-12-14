@@ -1,0 +1,6 @@
+{
+  "source_sha256": "114db2aee1b5abaa3bc26366b6a83f00aede82712a8c958393883b9559c0f6de",
+  "description": "The woman has short, dark brown hair with a slightly tousled texture, cut to the jawline. Her facial features include a defined jawline, a straight nose, and a calm expression. She wears a dark green fleece jacket with a blue polo shirt underneath, featuring a white lanyard with the European Space Agency logo at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e7ce33a3420d6535ee0269a8a958a5073ff6c777dd12e7983b8cf5286c35b25d",
+  "description": "The child has short, light brown hair with a slightly wavy texture, cut neatly around the face. Their eyes are dark and expressive, framed by soft, natural-looking eyebrows. The child wears a dark brown turtleneck sweater with a high, rounded neckline. The neck is smooth and unadorned, with no visible accessories.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

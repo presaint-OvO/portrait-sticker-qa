@@ -1,0 +1,6 @@
+{
+  "source_sha256": "1fd87eff4de32077e54aa805f9012e3d7e5bb3ea5befaf4fa517a62f182d4d40",
+  "description": "The woman has wavy, shoulder-length brown hair with a soft, sunlit glow. Her face features a bright smile, defined eyebrows, and a small gold pendant necklace. She wears a black jacket with a high collar and a silver necklace with a small pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

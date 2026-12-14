@@ -1,0 +1,6 @@
+{
+  "source_sha256": "eafafbc843f3e44050e55f9ed54c2be76c4a5b3c90dbdc3c51f50aeaec8606a6",
+  "description": "The woman has shoulder-length, wavy brown hair with a natural, slightly tousled texture. Her facial features include soft, expressive eyes and a subtle, natural-looking nose. She wears a dark blue coat with a patterned scarf featuring circular motifs and a V-neckline. A small, dark accessory is visible at her ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

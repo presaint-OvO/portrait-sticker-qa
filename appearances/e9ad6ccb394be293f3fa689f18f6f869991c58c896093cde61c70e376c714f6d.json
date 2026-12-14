@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e9ad6ccb394be293f3fa689f18f6f869991c58c896093cde61c70e376c714f6d",
+  "description": "The hair is long, straight, and black with a slight wave, falling past the shoulders. The face features a pale complexion, defined eyes, and a subtle smile. The person wears a pink strapless top with a delicate necklace featuring a small pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

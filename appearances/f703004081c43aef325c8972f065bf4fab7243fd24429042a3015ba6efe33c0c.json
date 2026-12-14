@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f703004081c43aef325c8972f065bf4fab7243fd24429042a3015ba6efe33c0c",
+  "description": "The woman has short, dark hair with a slightly wavy texture, cut in a neat bob style. She wears glasses, a pearl necklace, and a maroon blazer with a V-neckline, and a small pink flower pinned to her left shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

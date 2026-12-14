@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4735899bbb3abb5ad9a1378b829cbbfae8e6ccad37d86dd800453baa96ee67cd",
+  "description": "The boy has short, slightly tousled hair with a mix of brown and light blonde tones. His facial features include a soft, gentle expression with a small, closed mouth and light-colored eyes. He wears a black leather jacket with a high collar and a graphic t-shirt featuring a white animal design. The neck has a visible zipper on the jacket.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bc16dbd9ec426feba5c760954b58ac4362a8566a494989d5e700b4e251ae03e0",
+  "description": "The woman has straight, shoulder-length blonde hair with a soft wave. Her face features a gentle smile, light makeup, and a defined nose. She wears a dark jacket with a fur-lined hood and a high collar. The neck has a visible black scarf.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

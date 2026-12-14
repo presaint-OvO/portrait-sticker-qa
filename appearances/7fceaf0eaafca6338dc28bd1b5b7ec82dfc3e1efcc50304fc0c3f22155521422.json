@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7fceaf0eaafca6338dc28bd1b5b7ec82dfc3e1efcc50304fc0c3f22155521422",
+  "description": "The girl has dark, straight hair pulled back from her face, with a slight wave at the front. Her eyes are dark and expressive, framed by soft, natural-looking skin. She wears a white tank top with blue and yellow straps, and a small silver earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

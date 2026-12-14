@@ -1,0 +1,6 @@
+{
+  "source_sha256": "44ab3a4613bda5250d69aded784f2638ebf5f2113170a263befc7b0ace866bbf",
+  "description": "The child has light brown, wavy hair tied into a small bun on the side, with a few strands framing the face. The face features large, expressive eyes and a slightly open mouth, with a soft, round nose. The child wears a light purple bib with a white trim and a ruffled pink sleeve, and a delicate chain necklace is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

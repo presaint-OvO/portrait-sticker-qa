@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ec4057bae80cc4e25ddb0f77ebd22f4a8717cb23a8a667445b02f35b606272ff",
+  "description": "The man has a bald head with a smooth, rounded shape and no visible hair. His facial features include a straight nose, a slight stubble, and a neutral expression. He wears a dark navy polo shirt with a maroon crest featuring \"S&D\" and \"SUPERDRY\" text, a high collar, and a single button. The neck shows a clean, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

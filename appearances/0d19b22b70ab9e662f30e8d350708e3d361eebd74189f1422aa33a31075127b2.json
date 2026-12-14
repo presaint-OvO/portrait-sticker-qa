@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0d19b22b70ab9e662f30e8d350708e3d361eebd74189f1422aa33a31075127b2",
+  "description": "The baby has short, wavy brown hair with a slightly messy top. The face features a round face, chubby cheeks, and a wide smile with a visible tooth. The baby wears a red and green striped long-sleeved shirt with a buttoned collar. The neck has a white collar with a small button.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

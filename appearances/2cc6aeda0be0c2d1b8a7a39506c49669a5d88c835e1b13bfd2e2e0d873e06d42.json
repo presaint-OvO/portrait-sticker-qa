@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2cc6aeda0be0c2d1b8a7a39506c49669a5d88c835e1b13bfd2e2e0d873e06d42",
+  "description": "The man has short, dark brown hair with a slightly tousled texture, and his face features a prominent nose and a bright smile. He wears a light blue t-shirt with a graphic print and a round neckline, and a black necklace is visible at his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

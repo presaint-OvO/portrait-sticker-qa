@@ -1,0 +1,6 @@
+{
+  "source_sha256": "82d9a311bee4dfaef701e0882408cde14646ce65a3b6d1c1f2dcded6573a48ee",
+  "description": "The woman has shoulder-length, wavy brown hair with bangs. Her face features a gentle smile, rosy cheeks, and a visible necklace with a heart-shaped pendant. She wears a black floral-patterned blouse with a V-neckline and a name tag at her collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

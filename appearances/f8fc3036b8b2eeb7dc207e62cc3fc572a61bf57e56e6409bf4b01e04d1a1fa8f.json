@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f8fc3036b8b2eeb7dc207e62cc3fc572a61bf57e56e6409bf4b01e04d1a1fa8f",
+  "description": "The man has dark, neatly styled hair with a prominent mustache. He wears a black button-up shirt with a collar, and the neck shows a simple, unadorned collar. The hair is short and well-groomed, with a slight sheen.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

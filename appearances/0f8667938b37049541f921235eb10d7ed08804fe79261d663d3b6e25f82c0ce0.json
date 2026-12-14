@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0f8667938b37049541f921235eb10d7ed08804fe79261d663d3b6e25f82c0ce0",
+  "description": "The child has short, neatly styled hair with a light brown color, swept back from the forehead. The face features wide eyes, a slightly open mouth, and a surprised expression. The child is shirtless, with a plain white neck and no visible accessories.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

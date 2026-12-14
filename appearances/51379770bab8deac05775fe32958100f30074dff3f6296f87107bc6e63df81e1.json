@@ -1,0 +1,6 @@
+{
+  "source_sha256": "51379770bab8deac05775fe32958100f30074dff3f6296f87107bc6e63df81e1",
+  "description": "The man has short, dark hair with a slight wave, cut close to the scalp. His facial features include a prominent nose, a mustache, and a deep-set eye, with a strong jawline. He wears a dark, long-sleeved garment with a high, rounded neckline. A small, dark accessory is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

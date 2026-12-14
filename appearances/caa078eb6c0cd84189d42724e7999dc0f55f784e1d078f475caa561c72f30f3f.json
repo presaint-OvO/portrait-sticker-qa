@@ -1,0 +1,6 @@
+{
+  "source_sha256": "caa078eb6c0cd84189d42724e7999dc0f55f784e1d078f475caa561c72f30f3f",
+  "description": "The woman has short, dark hair with a slightly wavy texture, cut to the jawline. She wears bright green sunglasses with dark lenses, a white tank top with a scoop neckline, and a green strap visible on her right shoulder. Her neck shows a smooth, sunlit skin tone with a faint shadow.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

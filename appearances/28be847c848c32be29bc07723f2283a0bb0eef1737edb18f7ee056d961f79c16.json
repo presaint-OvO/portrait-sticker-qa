@@ -1,0 +1,6 @@
+{
+  "source_sha256": "28be847c848c32be29bc07723f2283a0bb0eef1737edb18f7ee056d961f79c16",
+  "description": "The man has short, light gray hair with a slightly wavy texture, falling just past his ears. His face shows deep wrinkles, a prominent nose, and a red tie with a subtle pattern. He wears a dark pinstripe suit with a white shirt and a classic collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

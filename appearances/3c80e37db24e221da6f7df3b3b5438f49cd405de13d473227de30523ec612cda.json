@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3c80e37db24e221da6f7df3b3b5438f49cd405de13d473227de30523ec612cda",
+  "description": "The child has short, dark brown hair with a slightly messy texture. His face features a small mole on the left cheek and a gentle smile. He wears an orange polo shirt with horizontal stripes, a collar, and a small graphic on the chest. The neck has a visible white collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

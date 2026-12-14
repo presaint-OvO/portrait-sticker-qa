@@ -1,0 +1,6 @@
+{
+  "source_sha256": "76fa0b8de7d56ebb79f19610e4c270d70242f182a7578a793e9990b93e0d60ab",
+  "description": "The child has short, dark hair with a slightly wavy texture, falling just past the ears. The face features a round, expressive nose and wide, curious eyes. The child wears a white tank top with orange trim and a geometric pattern, featuring a round neckline. A small, silver spoon is visible in the child's hand.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

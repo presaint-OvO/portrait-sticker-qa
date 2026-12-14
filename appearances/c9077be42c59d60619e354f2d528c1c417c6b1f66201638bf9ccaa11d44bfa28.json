@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c9077be42c59d60619e354f2d528c1c417c6b1f66201638bf9ccaa11d44bfa28",
+  "description": "The baby has short, light brown hair with a small braid on the left side. The face features a round nose, dark eyes, and a small pink flower at the neck. The baby wears a colorful striped fleece jacket with a pink flower at the neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

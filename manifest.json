@@ -240,6 +240,22 @@
     "source_sha256": "bd020e4571489e3292fe81419c0899dfd43ed5f4c0625d51e36931bed17d5790"
   },
   {
+    "id": "p0016",
+    "category": "Woman",
+    "source_id": "v13_048274",
+    "author": "Sabine Mondestin",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm5.staticflickr.com/5066/5654693215_14103bfcd9_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/5078ae7e2c54b6d4_8a9ce1cf.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0016.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0016_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0016_source.png",
+    "sheet_sha256": "660d22d674bdb05781d6e9c8e33111ccb2ce5e6630b1a5fe66ab0aabe5484494",
+    "source_sha256": "35b53650b2e1433f25a99b029dcdf382defb12427b6a7c78ec547bbcbf629060"
+  },
+  {
     "id": "p0101",
     "category": "Woman",
     "source_id": "v13_049441",
@@ -480,6 +496,22 @@
     "source_sha256": "ed260649a95111355234d8b25fc9e429eb4d3d66846a96ca9818b367c846aaee"
   },
   {
+    "id": "p0116",
+    "category": "Boy",
+    "source_id": "v13_040253",
+    "author": "keri.",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm8.staticflickr.com/8789/17331168881_176f023e55_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/17e6eced00cc4737_42f39d57.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task02",
+    "sheet": "task02/sheets/p0116.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0116_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0116_source.png",
+    "sheet_sha256": "4257212ac77650b9aaa6deee4133bb750bd655314d040b9b4a9bd7cf5a4659de",
+    "source_sha256": "872bb068758f36732334bbff93cf35e2c4075a79fc8cc928a430a2953cb283ca"
+  },
+  {
     "id": "p0201",
     "category": "Woman",
     "source_id": "v13_047671",
@@ -718,6 +750,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0215_source.png",
     "sheet_sha256": "fd09ed6851a020403239b1fd96ddd2d049f8167b67f05dbd86909530bf0b19db",
     "source_sha256": "10b9d74289f8a0b76a37c3d21530470d9d1ba80ed2e147df2971d95b5963d030"
+  },
+  {
+    "id": "p0216",
+    "category": "Girl",
+    "source_id": "v13_042867",
+    "author": "Townsquare Media",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm5.staticflickr.com/3707/9007756572_d1abaac448_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/1e6f830aa080d154_24f0e7fd.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task03",
+    "sheet": "task03/sheets/p0216.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0216_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0216_source.png",
+    "sheet_sha256": "691739fdc1e999a275643fa080784d62e09837e784c30c3b918f297015b4251c",
+    "source_sha256": "43d6f7d8f597fa3de4527e2545e3850c192e698a59a390891f128cbb2c20b994"
   },
   {
     "id": "p0301",
@@ -1904,6 +1952,22 @@
     "source_sha256": "0602d2d94d17b299f04987db1e38402cfd10d9fdef56fcd300f7f8de169c6bd8"
   },
   {
+    "id": "p0715",
+    "category": "Man",
+    "source_id": "v13_047391",
+    "author": "David Shankbone",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c7.staticflickr.com/7/6024/5935943822_ec2cc3ff06_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/f3c8885e421d586e_1e1d4d6b.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task08",
+    "sheet": "task08/sheets/p0715.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-08/p0715_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-08/p0715_source.png",
+    "sheet_sha256": "12a074b33e4dd75cf76d113889a73e3911e5d51aa4996379822d58046037ddf4",
+    "source_sha256": "76454486e4e5619a22a9785490d5af447c750cd168ab49be3558365a776bca41"
+  },
+  {
     "id": "p0801",
     "category": "Man",
     "source_id": "v13_047270",
@@ -2128,6 +2192,22 @@
     "source_sha256": "9ba231aa0ad8e0ca9fd2c3cbfa553c7ff5c14bdb02b2582e0f5e9dae90d48ae1"
   },
   {
+    "id": "p0815",
+    "category": "Girl",
+    "source_id": "v13_044892",
+    "author": "srizki",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm2.staticflickr.com/4006/4593716439_ae19e80b09_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/f3ab297a30cd3d31_de6725ad.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task09",
+    "sheet": "task09/sheets/p0815.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-09/p0815_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-09/p0815_source.png",
+    "sheet_sha256": "719f007f1ea54b093439d5046b85b25806ebc7963ead989b336fb63449243588",
+    "source_sha256": "fce0dedcc5ae2f8568ba74be25a7bda11ea7b98f6bfa6cb660cf18d7889f7d08"
+  },
+  {
     "id": "p0901",
     "category": "Woman",
     "source_id": "v13_047591",
@@ -2350,5 +2430,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0914_source.png",
     "sheet_sha256": "f6e203fbbcb6e25ee33a281df2f24e478799b98cfa47cc77251bd3dc0d30a689",
     "source_sha256": "1e28da89bb064290db9fc1a77288424d688a7c85fd4095aff553c93cfc003ae1"
+  },
+  {
+    "id": "p0915",
+    "category": "Boy",
+    "source_id": "v13_041725",
+    "author": "Auburn Alumni Association",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c8.staticflickr.com/8/7444/8720712495_8255fddb3e_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/acdc3267193c478f_eeb4dc7e.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task10",
+    "sheet": "task10/sheets/p0915.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0915_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0915_source.png",
+    "sheet_sha256": "52039c2c35f033d100ec52b126777ca6c17958986d5943360815d0ad14a470a1",
+    "source_sha256": "ea0c09197ef81e8aad66f65c86a7842e52bcf75a8c626cab690c8c4397230ee8"
   }
 ]

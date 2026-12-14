@@ -1,0 +1,6 @@
+{
+  "source_sha256": "28d4265530d7ed111996b2da449257015e928cef0aca3926538e336b49a8e8f0",
+  "description": "The boy has short, straight, light brown hair with a slightly messy fringe. His face features a prominent nose and a serious expression, with a small, dark mole on his left cheek. He wears a striped, ribbed sweater in dark blue and gray, with a high, rounded neckline. A bright yellow wristband is visible on his left wrist.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4f7f587a6cac6684dc289c4eba49ad0311a314a5a0901a119c4ccec3beda2cab",
+  "description": "The man has a short, closely cropped haircut with a light brown color, a prominent beard, and a mustache. He wears a dark blue t-shirt with white text and a crew neck, and a black strap over his shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

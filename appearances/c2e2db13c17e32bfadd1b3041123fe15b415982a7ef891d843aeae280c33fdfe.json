@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c2e2db13c17e32bfadd1b3041123fe15b415982a7ef891d843aeae280c33fdfe",
+  "description": "The woman has shoulder-length, wavy red hair with bangs framing her face. She wears a black headband with a small gold charm, a black top with a blue lace trim, and a black lanyard around her neck. Her smile reveals white teeth, and she wears a light-colored cardigan with a subtle pattern.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

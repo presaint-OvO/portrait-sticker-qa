@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7b94a0e11e87fab58859e295ca4d1592afc68225e5c841bf7760f0b374262c39",
+  "description": "The woman has shoulder-length, wavy blonde hair with a soft, natural wave. Her face features a gentle smile, defined eyes, and a subtle nose. She wears a red V-neck top with a smooth texture. Her neck is bare, showing a clean, unadorned collarbone.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

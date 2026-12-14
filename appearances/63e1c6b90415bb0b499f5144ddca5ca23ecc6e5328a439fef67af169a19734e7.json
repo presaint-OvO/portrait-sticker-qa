@@ -1,0 +1,6 @@
+{
+  "source_sha256": "63e1c6b90415bb0b499f5144ddca5ca23ecc6e5328a439fef67af169a19734e7",
+  "description": "The boy has short, neatly styled brown hair with a slight wave. His face features a small, round nose and a gentle smile. He wears a gray pinstripe vest over a collared shirt with a red tie. A gold necklace with clear beads is visible around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

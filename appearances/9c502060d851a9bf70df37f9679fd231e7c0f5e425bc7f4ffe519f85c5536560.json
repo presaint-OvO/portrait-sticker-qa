@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9c502060d851a9bf70df37f9679fd231e7c0f5e425bc7f4ffe519f85c5536560",
+  "description": "The woman has shoulder-length, straight, light-brown hair with a side-swept fringe. Her face features a bright smile, defined eyes, and a small nose. She wears a black vest with white stripes and a round neckline. A black backpack strap is visible over her shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

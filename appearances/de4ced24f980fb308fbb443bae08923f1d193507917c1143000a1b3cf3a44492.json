@@ -1,0 +1,6 @@
+{
+  "source_sha256": "de4ced24f980fb308fbb443bae08923f1d193507917c1143000a1b3cf3a44492",
+  "description": "The boy has shoulder-length, light brown hair with a slight wave, framing his face. His facial features include a prominent nose and a neutral expression. He wears a red hoodie with a white and blue patterned logo, featuring a crew neck. A green backpack strap is visible over his shoulder.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b45592225523cc33c860ec9922a182882171b448797d97d36b642be6aa4c0714",
+  "description": "The man has short, dark brown hair with a slight curl at the front. He wears round glasses, a blue shirt, and a patterned tie with a comic book design. His jacket is a dark gray houndstooth pattern with a notched collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

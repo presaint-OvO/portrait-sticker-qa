@@ -1,0 +1,6 @@
+{
+  "source_sha256": "179030f94e623ce03582335799d3ea2cc4299ec4927f3fb93e0d730d56755dff",
+  "description": "The woman has a smooth, bald head with no visible hair, featuring a warm, radiant complexion. Her eyes are closed in a joyful expression, and she wears a red and white plaid top with a V-neckline. A thin red necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

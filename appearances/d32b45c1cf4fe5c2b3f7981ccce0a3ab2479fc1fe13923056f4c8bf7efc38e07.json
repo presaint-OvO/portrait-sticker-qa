@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d32b45c1cf4fe5c2b3f7981ccce0a3ab2479fc1fe13923056f4c8bf7efc38e07",
+  "description": "The woman has short, dark, tightly coiled hair with a sleek, textured appearance. Her face features a prominent nose ring and a subtle, focused expression. She wears a black top with a V-neckline, complemented by a vibrant green scarf draped over her shoulders. A long, beaded earring hangs from her ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

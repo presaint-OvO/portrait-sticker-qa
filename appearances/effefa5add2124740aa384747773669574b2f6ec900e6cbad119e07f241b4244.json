@@ -1,0 +1,6 @@
+{
+  "source_sha256": "effefa5add2124740aa384747773669574b2f6ec900e6cbad119e07f241b4244",
+  "description": "The man has short, dark hair with a slightly tapered shape, falling just above the ears. His facial features include a defined jawline, closed eyes, and a subtle mustache. He wears a simple black necklace with a white pendant, and the neckline is a straight, thin line.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

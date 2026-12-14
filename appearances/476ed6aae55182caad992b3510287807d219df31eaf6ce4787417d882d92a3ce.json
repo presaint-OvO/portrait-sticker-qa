@@ -1,0 +1,6 @@
+{
+  "source_sha256": "476ed6aae55182caad992b3510287807d219df31eaf6ce4787417d882d92a3ce",
+  "description": "The woman has shoulder-length, dark brown hair with a straight, smooth texture. She wears glasses with a blue-tinted frame, and her face features a bright smile with a visible nose and lips. She is wearing a striped shirt with orange, blue, and white polka dots, and a V-neckline. A small pink flower emblem is on the chest.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

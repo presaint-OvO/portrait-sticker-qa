@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c18e21c9c13b1845eb1901744a55f230d96f88d38922ec59c2674ed0bd2cc4c2",
+  "description": "The child has short, light brown hair with a slight wave, and a small, dark mole on the left cheek. He wears black-rimmed glasses, a blue and white striped shirt with a collar, and a blue cap with a pink logo. The neck features a small, dark patterned detail.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

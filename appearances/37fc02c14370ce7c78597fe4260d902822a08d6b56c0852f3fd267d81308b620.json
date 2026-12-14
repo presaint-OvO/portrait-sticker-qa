@@ -1,0 +1,6 @@
+{
+  "source_sha256": "37fc02c14370ce7c78597fe4260d902822a08d6b56c0852f3fd267d81308b620",
+  "description": "The boy has short, dark hair with a slightly wavy texture, cut to the front of his head. His face features a wide smile with a visible tooth, and he wears a plaid shirt with a white collar. The shirt has a pattern of brown, black, and white, and the neck has a small, embroidered patch.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

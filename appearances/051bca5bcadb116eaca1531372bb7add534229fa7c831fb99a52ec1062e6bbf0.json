@@ -1,0 +1,6 @@
+{
+  "source_sha256": "051bca5bcadb116eaca1531372bb7add534229fa7c831fb99a52ec1062e6bbf0",
+  "description": "The woman has long, dark, wavy hair that falls over her shoulders. She wears a patterned scarf with floral motifs in earthy tones, draped over a pink top with a round neckline. A gold necklace with a pendant is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

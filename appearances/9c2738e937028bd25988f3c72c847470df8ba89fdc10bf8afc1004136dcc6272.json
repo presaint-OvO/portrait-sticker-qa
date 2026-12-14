@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9c2738e937028bd25988f3c72c847470df8ba89fdc10bf8afc1004136dcc6272",
+  "description": "The woman has shoulder-length dark brown hair with a soft wave, framing her face. She wears a black strapless dress with a textured pattern and a delicate silver necklace. Her smile reveals bright white teeth, and her neck features a thin silver chain.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

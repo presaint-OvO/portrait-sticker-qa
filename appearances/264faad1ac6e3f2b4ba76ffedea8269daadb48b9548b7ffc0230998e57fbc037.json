@@ -1,0 +1,6 @@
+{
+  "source_sha256": "264faad1ac6e3f2b4ba76ffedea8269daadb48b9548b7ffc0230998e57fbc037",
+  "description": "The woman has shoulder-length, straight, light-brown hair with a soft, natural wave. Her face features a gentle smile, light freckles, and a warm, expressive gaze. She wears a bright red, short-sleeved t-shirt with a round neckline. A simple, thin necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

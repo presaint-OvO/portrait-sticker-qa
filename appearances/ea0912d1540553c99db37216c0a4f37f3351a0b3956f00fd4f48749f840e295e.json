@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ea0912d1540553c99db37216c0a4f37f3351a0b3956f00fd4f48749f840e295e",
+  "description": "The woman has long, wavy red hair that falls over her shoulders. Her face features a soft, natural expression with a subtle smile, and she wears a colorful, patterned top with a high neckline. A vibrant, beaded necklace with floral motifs adorns her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

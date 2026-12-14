@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e96fa1fffb88b989cf89fe05285807cac672df16828343fe0574256c642c279c",
+  "description": "The woman has a ponytail with dark brown hair, short and neatly styled. She wears glasses with dark frames, a green sweater with a V-neckline, and a necklace with a circular pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

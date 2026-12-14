@@ -1,0 +1,6 @@
+{
+  "source_sha256": "60b34eaeed159d2556cca4e2da92a6c8f4cbb093b4611edaf148f34524d541db",
+  "description": "The woman has long, dark hair with a soft, wavy texture that falls over her shoulders. Her face features a gentle smile, a defined nose, and a small earring on her left ear. She wears a thin, light-colored choker necklace with a simple, elegant design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

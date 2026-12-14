@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8ff61b89af6d9ccc20acf6517c68222a01ea06c8c97591e76c468f895eb4b2e6",
+  "description": "The woman has long, dark hair styled in a sleek, straight bob with a soft wave at the back. Her face features defined eyebrows, dark eyes, and a warm smile. She wears a white lace wedding dress with a square neckline and a delicate floral pattern. A sparkling silver necklace with a snowflake design adorns her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

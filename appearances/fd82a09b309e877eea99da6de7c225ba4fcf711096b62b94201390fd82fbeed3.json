@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fd82a09b309e877eea99da6de7c225ba4fcf711096b62b94201390fd82fbeed3",
+  "description": "The woman has long, dark brown hair with a slight wave, falling past her shoulders. She wears black-rimmed glasses, a bright green jacket with a high collar, and a brown strap over her shoulder. Her neck is visible with a thin, dark necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

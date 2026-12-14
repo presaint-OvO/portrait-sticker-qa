@@ -1,0 +1,6 @@
+{
+  "source_sha256": "882a677b16c062ddac82904d9b0cca9ba6c9be35e0d13701bf688468c28bb81e",
+  "description": "The child has short, dark hair with a slight wave, falling just past the ears. The face features a bright smile with closed eyes and a visible mole on the forehead. The child wears a green shirt with a light green collar and a simple round neckline. A small, dark accessory is visible at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

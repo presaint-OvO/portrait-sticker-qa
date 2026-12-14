@@ -1,0 +1,6 @@
+{
+  "source_sha256": "273bcef374e8482d2c41f1aa9dbb4b7fee6e1b60091d22cd880e533ede3dbc85",
+  "description": "The man has dark, short hair with a slightly wavy texture. His face features a prominent mustache and a wide, open-mouthed smile. He wears a gray shirt with a green bow tie and a white necklace. He holds a decorative frame with a wooden handle.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
