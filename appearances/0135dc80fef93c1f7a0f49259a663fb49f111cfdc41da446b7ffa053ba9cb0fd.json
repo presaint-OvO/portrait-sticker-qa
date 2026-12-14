@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0135dc80fef93c1f7a0f49259a663fb49f111cfdc41da446b7ffa053ba9cb0fd",
+  "description": "The woman has dark, straight hair pulled back from her face with a small clip. Her facial features include a warm smile, dark eyes, and a defined nose. She wears a blue and white striped shirt with a round neckline and a long necklace with large, round beads.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

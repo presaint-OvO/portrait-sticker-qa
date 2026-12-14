@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d4cb648777bc526e431fa476782742c7887c8b4b06136237fa1d1207fe481575",
+  "description": "The girl has wavy, shoulder-length brown hair with a distinct parting. Her face features large, expressive eyes and a small nose, with a gentle expression. She wears a purple sweater with a textured pattern and a simple necklace with a small pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

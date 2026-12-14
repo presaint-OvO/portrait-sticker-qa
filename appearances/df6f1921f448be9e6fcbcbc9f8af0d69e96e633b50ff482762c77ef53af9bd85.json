@@ -1,0 +1,6 @@
+{
+  "source_sha256": "df6f1921f448be9e6fcbcbc9f8af0d69e96e633b50ff482762c77ef53af9bd85",
+  "description": "The woman has voluminous, wavy blonde hair that falls to her shoulders. Her face features a warm smile, with prominent eyes and a defined nose. She wears a dark blazer with a white collared shirt, and a yellow ribbon is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

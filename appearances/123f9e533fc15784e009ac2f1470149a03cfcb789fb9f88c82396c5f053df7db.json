@@ -1,0 +1,6 @@
+{
+  "source_sha256": "123f9e533fc15784e009ac2f1470149a03cfcb789fb9f88c82396c5f053df7db",
+  "description": "The woman has long, wavy hair with a mix of dark and light tones, falling over her shoulders. Her facial features include a soft smile, defined cheekbones, and a subtle nose. She wears a light-colored top with a geometric neckline and a dark lanyard with \"SCHOOL\" text around her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

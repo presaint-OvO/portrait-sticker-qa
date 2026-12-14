@@ -1,0 +1,6 @@
+{
+  "source_sha256": "4a40dcc1f9246ea326ad313184227fa170a98b1325da30bf6956abc278ab2e9e",
+  "description": "The woman has a short, straight, dark brown bob with a straight fringe. Her face features a prominent nose and a slightly open mouth. She wears a dark blue sleeveless top with a yellow and black patterned trim. The neck has a yellow and black patterned strap.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

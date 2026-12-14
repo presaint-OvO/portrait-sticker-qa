@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f2f37ab63003f6c7abe86b0645114b6828ca0606cedf86c7cdab401bb4d1fe76",
+  "description": "The woman has shoulder-length dark brown hair with a straight, smooth texture. Her face features defined eyebrows, dark eyes, and a soft smile. She wears a dark blue strapless dress with a high neckline and a pearl necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

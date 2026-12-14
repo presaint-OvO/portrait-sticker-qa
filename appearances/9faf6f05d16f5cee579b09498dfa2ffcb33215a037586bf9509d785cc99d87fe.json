@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9faf6f05d16f5cee579b09498dfa2ffcb33215a037586bf9509d785cc99d87fe",
+  "description": "The hair is long, wavy, and a rich reddish-brown with a straight fringe. The face features dark eyes, a soft pink lip, and a subtle nose. The person wears a light blue collared shirt with a simple round neckline. The neck is visible with a thin, dark necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7eb498d0f2a6a8702c9b01b8d0c0e6525a52ab3e47e99494d5f03f3829e2c2b2",
+  "description": "The baby has a neatly styled, short haircut with a distinct mohawk-like shape, dark brown in color. The facial features include large, dark eyes, a small nose, and a slightly chubby cheeks. The child wears a striped polo shirt with light blue and white horizontal stripes and a light green collar. The neck has a soft, rounded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

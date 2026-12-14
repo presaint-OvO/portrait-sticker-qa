@@ -1,0 +1,6 @@
+{
+  "source_sha256": "242a57bf64af08cf55843337675fead1e03ab11b2ca63de409aaa7e1f8d91b18",
+  "description": "The child has shoulder-length, wavy brown hair with a soft, natural texture. Their face features a gentle smile, a slightly raised eyebrow, and a soft, youthful complexion. They wear a light gray sweater with a ribbed collar and a red inner lining, and the neck is visible with a simple, round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

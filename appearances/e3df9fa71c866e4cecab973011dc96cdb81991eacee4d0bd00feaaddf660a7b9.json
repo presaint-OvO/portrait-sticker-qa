@@ -1,0 +1,6 @@
+{
+  "source_sha256": "e3df9fa71c866e4cecab973011dc96cdb81991eacee4d0bd00feaaddf660a7b9",
+  "description": "The woman has short, neatly styled hair with a light brown color, cut in a bob. Her face features a bright smile, defined eyes, and a small nose. She wears a black top with a round neckline and a delicate necklace with a small pendant.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

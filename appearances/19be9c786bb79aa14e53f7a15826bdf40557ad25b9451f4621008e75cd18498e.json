@@ -1,0 +1,6 @@
+{
+  "source_sha256": "19be9c786bb79aa14e53f7a15826bdf40557ad25b9451f4621008e75cd18498e",
+  "description": "The child has straight, medium-length brown hair with a slight side part, falling to the shoulders. Their face features a gentle smile, visible braces, and a small mole on the left cheek. They wear a dark green cape with white text and logos, including \"St. Baldrick's Foundation,\" and a white collar at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

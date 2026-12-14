@@ -1,0 +1,6 @@
+{
+  "source_sha256": "356856c8223bc266de062cc8fcfdf0dd98a912f13ee095b572dd53816361c610",
+  "description": "The woman has shoulder-length, dark brown hair with a soft, wavy texture. Her face features a warm smile, defined eyes, and a subtle nose. She wears a gray blazer with a fine texture, a pink v-neck top, and a gold necklace with a long pendant. Her ears are adorned with small gold hoop earrings.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

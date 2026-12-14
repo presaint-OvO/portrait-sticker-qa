@@ -1,0 +1,6 @@
+{
+  "source_sha256": "afb8f9954ba6c96ba361d18988613b699cf46066c211b98f4f8f3ce9ebb1a3f6",
+  "description": "The man has short, graying hair with a slightly wavy texture, cut to the side. His face features a prominent nose and a slight smile, with a visible ear and a dark, simple collar. He wears a dark blue, collared shirt with a subtle texture. A pair of glasses rests on his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

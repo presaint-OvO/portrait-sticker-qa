@@ -1,0 +1,6 @@
+{
+  "source_sha256": "65c01e9dfd8735935eff2bbdf937db8eb9da75ccabb41a13df6669438ca555c8",
+  "description": "The man has a full beard with a mix of dark and light hairs, longer on the sides and shorter on the chin. He wears a camouflage cap with a \"VECTOR\" logo, dark sunglasses, and a black shirt over a blue t-shirt. The neck shows a blue t-shirt collar, and he wears a black button-up shirt with a V-neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

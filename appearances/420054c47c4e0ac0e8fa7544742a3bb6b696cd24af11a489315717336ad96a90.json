@@ -1,0 +1,6 @@
+{
+  "source_sha256": "420054c47c4e0ac0e8fa7544742a3bb6b696cd24af11a489315717336ad96a90",
+  "description": "The man has a receding hairline with short, dark hair on the sides and a thin, light-colored fringe. He has a full beard with a mix of dark and light tones, a warm smile, and a mustache. He wears a dark gray suit with a white collared shirt and a black tie. His glasses have thin frames and a small, round nose.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

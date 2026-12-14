@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7557a9f3c5cb542516480bc4169159b7355bb211789e8f241e64c1e726c1b883",
+  "description": "The woman has short, dark hair styled in a sleek, slightly tousled bob with a side part. Her face features a warm smile, defined eyes, and a soft pink lip color. She wears a white off-shoulder top with a light blue strap and a yellow heart-shaped pendant necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

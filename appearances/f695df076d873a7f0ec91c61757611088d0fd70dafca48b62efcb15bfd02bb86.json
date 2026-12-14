@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f695df076d873a7f0ec91c61757611088d0fd70dafca48b62efcb15bfd02bb86",
+  "description": "The woman has short, curly black hair with a rounded shape, falling just above her ears. Her face features a warm smile, prominent eyes, and a defined nose. She wears a light-colored, patterned top with a round neckline. A simple necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

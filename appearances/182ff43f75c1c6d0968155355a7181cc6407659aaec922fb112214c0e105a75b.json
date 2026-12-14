@@ -1,0 +1,6 @@
+{
+  "source_sha256": "182ff43f75c1c6d0968155355a7181cc6407659aaec922fb112214c0e105a75b",
+  "description": "The man has neatly combed, short, light brown hair with a slight side part. He wears black-rimmed glasses and a dark blue suit with a light blue shirt and a dark tie. A small red pin is visible on his left lapel. A small black microphone is attached to his ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

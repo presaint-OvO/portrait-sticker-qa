@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6463dae287c977501a368c26fcb5c390853a5cc6c873407b2b49322b5ea5391f",
+  "description": "The boy has short, dark brown hair with a slightly wavy texture. His face features a bright smile with a visible tooth, rosy cheeks, and a small nose. He wears a blue sweater with a white and dark blue argyle pattern and a round neckline. The neck is visible with a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

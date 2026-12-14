@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d27239c9caeaf403860460e2f1c1e176462c705e4c791bb3f86e05a02043be5f",
+  "description": "The man has short, dark hair with a slightly wavy texture, falling just above his ears. He wears black-framed glasses, a dark polo shirt with a visible Adidas logo, and a collar that is neatly folded. His hands are gently placed on the earcups of his headphones.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

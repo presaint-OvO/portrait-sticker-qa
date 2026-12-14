@@ -1,0 +1,6 @@
+{
+  "source_sha256": "05f16868ed02812431d33d6d0123b0d9233935975ba5383b946b35c078e19dbe",
+  "description": "The girl has shoulder-length brown hair with a straight fringe. Her face features a small nose, a soft chin, and a subtle smile. She wears a dark long-sleeved shirt with a white geometric pattern and a round white button at the neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

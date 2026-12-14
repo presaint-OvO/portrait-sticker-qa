@@ -1,0 +1,6 @@
+{
+  "source_sha256": "8e4b41c5283abfbe5573a1390ff9c854527dba3bb47e37b8eeaaaf3d4bf7e757",
+  "description": "The hair is long, straight, and dark with a reddish tint, falling past the shoulders. The face features a bright smile, soft eyes, and a small nose. The person wears a purple top with a plaid pattern and a yellow strap over the shoulder. The neck has a visible yellow strap.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

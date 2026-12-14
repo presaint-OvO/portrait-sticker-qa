@@ -1,0 +1,6 @@
+{
+  "source_sha256": "5bff162c0a02cd83aa51a75800b03f0d5d1cdb43a2d8f5588a6f1ae30d74eb9a",
+  "description": "The boy has short, straight brown hair with a slightly tousled look. His face features a bright smile, dark eyes, and a small nose. He wears a gray t-shirt with a car graphic on the chest, a simple round neckline, and a thin chain necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "34793886df11b6bca41e96244d759d631599d6b8f8d8604f32157b777d2cb85d",
+  "description": "The child has short, light blonde hair with a slightly wavy texture, falling just past the ears. Their face features large, dark eyes and a small nose, with a hint of yellow on the cheeks. The child wears a plaid shirt with blue, white, and black tones, featuring a collar and a buttoned front. The neck has a visible dark collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

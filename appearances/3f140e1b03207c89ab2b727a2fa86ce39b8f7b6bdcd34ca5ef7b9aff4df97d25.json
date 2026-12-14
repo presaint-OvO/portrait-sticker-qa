@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3f140e1b03207c89ab2b727a2fa86ce39b8f7b6bdcd34ca5ef7b9aff4df97d25",
+  "description": "The child has short, dark hair with a slightly wavy texture, falling just past the ears. His face features a small mole on the left cheek and a subtle expression. He wears a dark blue shirt with white stripes on the sleeves and a crew neck. A small red mark is visible on his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
