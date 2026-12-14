@@ -352,6 +352,22 @@
     "source_sha256": "8a30ef459bc63f385900c02a708fb170602b1f92d073c572fa317b7266d9f545"
   },
   {
+    "id": "p0023",
+    "category": "Man",
+    "source_id": "v13_046297",
+    "author": "LosMocanos.com",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c2.staticflickr.com/9/8329/8393111486_8bee134b48_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/7fe3c53c7f41dcd9_4bbb17e0.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0023.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0023_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0023_source.png",
+    "sheet_sha256": "66cf545f3a099e88e41900425a963fb228450a41dee074f502d884cd19ed35a9",
+    "source_sha256": "7320bffee40a13257942aac81ad86e9f23991e4f87cb12d8ae259285ed9268ac"
+  },
+  {
     "id": "p0101",
     "category": "Woman",
     "source_id": "v13_049441",
@@ -702,6 +718,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0122_source.png",
     "sheet_sha256": "9db0f2c98808bd8adea0da24b9ad8f8b3c95be9bf49847a7bfc33930917648e0",
     "source_sha256": "b43e8b3d7871f4b5d52ac7498d497cee918fb93f866f20f3731f4aaabcfe4fbc"
+  },
+  {
+    "id": "p0123",
+    "category": "Woman",
+    "source_id": "v13_049296",
+    "author": "lettera27",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm7.staticflickr.com/3138/2635686949_88eee80dc4_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/b39bb8aee72aff16_60d3f875.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task02",
+    "sheet": "task02/sheets/p0123.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0123_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-02/p0123_source.png",
+    "sheet_sha256": "e47b6c903ffbd725a7d459f295a253505ff6c3de4f47834465931d14701471ac",
+    "source_sha256": "b68b716dfa2b3b83f837eedcfa00d49f946d9cc0b1a5dafb4630c9a22536c0f4"
   },
   {
     "id": "p0201",
@@ -1056,6 +1088,22 @@
     "source_sha256": "6f9dd57d521509f4cfd5a902d592598ce8a65786e2dbdfd2c385c0e7b9bd4873"
   },
   {
+    "id": "p0223",
+    "category": "Woman",
+    "source_id": "v13_048960",
+    "author": "Jacob Ures",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c4.staticflickr.com/9/8439/7836058512_91ca9ed066_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/92e9d94ed90cfc4b_840d9a5f.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task03",
+    "sheet": "task03/sheets/p0223.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0223_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0223_source.png",
+    "sheet_sha256": "dab7ae1b39ce706d62654d19f928e7d098c9a8b5b59689bd19c10f41c496ea69",
+    "source_sha256": "af19db7ea85a9ddd806ac425c9601d0d0a78713d847584b07c0cb5d7b9179fed"
+  },
+  {
     "id": "p0301",
     "category": "Man",
     "source_id": "v13_045878",
@@ -1406,6 +1454,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-04/p0322_source.png",
     "sheet_sha256": "a0bc3af74a02dc5acc710fdc032e90fa0cdb06b8f65e5b010e680840f1d4cdd8",
     "source_sha256": "5ab2b1d71a6c864c58444db066d1699ceb3ae98c4e2f4557155bc3d5f878760a"
+  },
+  {
+    "id": "p0323",
+    "category": "Woman",
+    "source_id": "v13_047625",
+    "author": "University of Michigan School of Natural Resources &amp; Environment",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c2.staticflickr.com/6/5341/17218936548_1d8276be79_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/0d9526aa8fe8da49_9c55c73c.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task04",
+    "sheet": "task04/sheets/p0323.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-04/p0323_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-04/p0323_source.png",
+    "sheet_sha256": "de3916fffb5ae808d8d211b998efeae5b14d045c12524996c3dee2112dd93c05",
+    "source_sha256": "26a3a9bebba3b7d1f3322907364628c25e7aae68d5231dfa6cf927100e1aae24"
   },
   {
     "id": "p0401",
@@ -3502,5 +3566,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0921_source.png",
     "sheet_sha256": "f403f9396f17aff1316912c4ce315424bbeb7266fa82807fac0832f2b6d33287",
     "source_sha256": "f2e0ee19765d30248f2ec880c6c9bd07581cd7ddfa4a9950bfa1af934fdb6c72"
+  },
+  {
+    "id": "p0922",
+    "category": "Girl",
+    "source_id": "v13_042952",
+    "author": "Austin Lidey",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm6.staticflickr.com/8462/7923187944_aab0bd6564_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/26029c5e5e2851e5_e8dad085.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task10",
+    "sheet": "task10/sheets/p0922.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0922_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0922_source.png",
+    "sheet_sha256": "debe9969fba5a7437fd96a1d6018203a7b62bb1b871226d85b6e8f2e5fb84e16",
+    "source_sha256": "b6932cadc55772ac92ca7cf94f33913eb6b51cfee3841765d5043507324ebba7"
   }
 ]
