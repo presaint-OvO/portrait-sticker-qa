@@ -15,6 +15,7 @@ from .storage import checkpoint, now, png, valid, write
 
 HTTP = urllib.request.build_opener(urllib.request.ProxyHandler({}))
 BASE = "http://127.0.0.1:8188"
+CACHE_ARGS = ["--cache-lru", "280"]
 
 
 def api(route, body=None, timeout=20):
@@ -35,7 +36,7 @@ def server(comfy, logdir):
         argv = [sys.executable, str(comfy / "main.py"), "--listen", "127.0.0.1",
                 "--port", "8188", "--offline", "--disable-all-custom-nodes",
                 "--disable-product-tips", "--preview-method", "none",
-                "--use-pytorch-cross-attention", "--cache-none"]
+                "--use-pytorch-cross-attention", *CACHE_ARGS]
         env = dict(os.environ, OMP_NUM_THREADS="8", MKL_NUM_THREADS="8", HF_HUB_OFFLINE="1",
                    TRANSFORMERS_OFFLINE="1", HF_HUB_DISABLE_TELEMETRY="1",
                    PYTHONUNBUFFERED="1", PYTHONUTF8="1")
@@ -106,7 +107,7 @@ def execute(comfy, graph, key, path, node, mode):
     while time.monotonic() - started < 1200:
         history = api("/history/" + job_id).get(job_id)
         if history is None:
-            time.sleep(0.35)
+            time.sleep(0.12)
             continue
         status = history["status"]
         previous["events"] = status["messages"]

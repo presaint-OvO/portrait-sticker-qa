@@ -7,6 +7,7 @@ import re
 import shutil
 import time
 import uuid
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from PIL import Image, ImageFont, ImageOps
@@ -19,6 +20,16 @@ ROOT = Path(__file__).resolve().parents[1]
 ASSETS = imaging.ASSETS
 ANCHOR_DIGEST = "8c62234bcfa66aeba60c3f9142f22a4c7024f64666a8d155d1f3f465d2447524"
 ID = re.compile(r"p[0-9]{4,}")
+
+
+def person_key(config, appearance):
+    # Cache policy changes scheduling only. Preserve the original checkpoint keys
+    # while saving the actual ComfyUI argv in each sheet's recipe.
+    runtime = config["runtime"]
+    argv = runtime["argv"]
+    if argv[-len(comfy.CACHE_ARGS):] == comfy.CACHE_ARGS:
+        runtime = dict(runtime, argv=argv[:-len(comfy.CACHE_ARGS)] + ["--cache-none"])
+    return fingerprint([dict(config, runtime=runtime), appearance])
 
 
 def recipe(model_root, font_path, runtime):
@@ -153,7 +164,7 @@ def generate(work, comfy_path, namespace, ident, config, font, appearance):
         raise ValueError(f"{ident}: selected source SHA-256 mismatch")
     if appearance["source_sha256"] != source_hash or not appearance["description"].strip():
         raise ValueError(f"{ident}: invalid appearance record")
-    recipe_key = fingerprint([config, appearance])
+    recipe_key = person_key(config, appearance)
     folder = work / "completed" / ident
     folder.mkdir(parents=True, exist_ok=True)
     prefix = f"psqa/{namespace}/{ident}"
@@ -178,9 +189,16 @@ def generate(work, comfy_path, namespace, ident, config, font, appearance):
     neutral = draw_stage(comfy_path, folder, prefix, "neutral", folder / "anchor_input.png",
                          prompt, settings, recipe_key)
     stage_keys = {"neutral": neutral["fingerprint"]}
-    for kind, spec in emotions.items():
-        item = draw_stage(comfy_path, folder, prefix, kind, folder / "neutral.png", spec["prompt"], settings, recipe_key)
-        stage_keys[kind] = item["fingerprint"]
+    # All expressions share the same immutable anchor. Stage it before submitting
+    # independent jobs so CPU compositing can overlap the serial GPU queue.
+    anchor = folder / "neutral.png"
+    stage_copy(anchor, comfy_path / "input" / prefix / anchor.name)
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        jobs = {kind: pool.submit(draw_stage, comfy_path, folder, prefix, kind, anchor,
+                                  spec["prompt"], settings, recipe_key)
+                for kind, spec in emotions.items()}
+        for kind, job in jobs.items():
+            stage_keys[kind] = job.result()["fingerprint"]
     sheet = imaging.make_sheet(folder, emotions, font)
     digest = png(sheet, (2082, 2282), "RGB")
     marker = {"id": ident, "sheet": sheet.name, "sheet_sha256": digest, "source_sha256": source_hash,
@@ -253,7 +271,7 @@ def run(work, runtime, font_path):
                         folder = work / "completed" / info.stem
                         source = work / "inputs" / (info.stem + ".png")
                         source_hash = read(info)["sha256"]
-                        recipe_key = fingerprint([config, read(ROOT / "appearances" / (source_hash + ".json"))])
+                        recipe_key = person_key(config, read(ROOT / "appearances" / (source_hash + ".json")))
                         if not (valid(source, source_hash)
                                 and verified(folder, checkpoint(folder / "complete.json"), source_hash, recipe_key, kinds)):
                             logging.error("%s failed final integrity check; queued for recovery", info.stem)
