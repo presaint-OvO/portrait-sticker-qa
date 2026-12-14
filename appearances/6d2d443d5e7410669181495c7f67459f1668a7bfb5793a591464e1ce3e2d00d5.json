@@ -1,0 +1,6 @@
+{
+  "source_sha256": "6d2d443d5e7410669181495c7f67459f1668a7bfb5793a591464e1ce3e2d00d5",
+  "description": "The man has short, dark hair with a slight wave, styled in a casual, slightly tousled manner. His facial features include a strong jawline, defined cheekbones, and a neutral expression. He wears a black tank top with a deep V-neckline and a black baseball cap worn backward. A small earring is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

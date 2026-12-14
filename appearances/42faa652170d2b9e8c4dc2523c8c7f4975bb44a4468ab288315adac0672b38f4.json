@@ -1,0 +1,6 @@
+{
+  "source_sha256": "42faa652170d2b9e8c4dc2523c8c7f4975bb44a4468ab288315adac0672b38f4",
+  "description": "The child has short, tousled hair with light brown tones and a slightly wavy texture. Their facial features include a round face, soft cheeks, and a small, curious expression. The child wears a brown jacket with a yellow collar and a patch on the chest that reads \"Exploration.\" The neck has a visible dark blue shirt collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

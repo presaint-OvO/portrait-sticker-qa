@@ -1,0 +1,6 @@
+{
+  "source_sha256": "61e4175fc8c574c8dba820ca1756a7306e5c18e7d5032376e3e8b7924d37dd49",
+  "description": "The woman has dark, wavy hair that falls to her shoulders. Her face features a warm smile, with a prominent nose and defined cheekbones. She wears a black top with a striped apron, and the neckline is round. A small, silver necklace is visible at her neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a26ed6c051ee11802d0f85b4800010628ecdc984694d1b3f4c1e790f3c57c6b1",
+  "description": "The woman has a sleek, updo hairstyle with a side part, short to medium length, and dark brown. Her facial features include defined eyebrows, a soft smile, and a subtle nose ring. She wears a white sleeveless dress with a V-neckline and a visible necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

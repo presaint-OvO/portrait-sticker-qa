@@ -1,0 +1,6 @@
+{
+  "source_sha256": "aa3b5b412425fbd2b580b9b667ebe279e3d31ab4fa30117715ca0dee2e2024b1",
+  "description": "The woman has straight, medium-length brown hair with a straight fringe. Her facial features include wide eyes and a slightly open mouth. She wears a dark jacket with a high collar and a small, dangling earring.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "a79d3ba41f8d44048e8aa0f3f2a22a106200942bf0a3689385124b1f93e92b93",
+  "description": "The man has short, graying hair with a slightly wavy texture, mostly light brown with darker roots. His face features a prominent nose, a slight smile, and visible wrinkles around the eyes. He wears a dark suit jacket over a light blue, subtly patterned shirt with a classic collar. A small, light green pocket square is visible in his breast pocket.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

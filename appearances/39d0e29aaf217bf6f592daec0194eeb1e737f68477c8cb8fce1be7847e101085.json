@@ -1,0 +1,6 @@
+{
+  "source_sha256": "39d0e29aaf217bf6f592daec0194eeb1e737f68477c8cb8fce1be7847e101085",
+  "description": "The boy has short, neatly styled brown hair with a slight wave, falling just past his ears. His face features a bright smile with a small, visible mole on his left cheek and a soft, rounded nose. He wears a blue and black striped sweater with a ribbed crew neck. The neck has a smooth, rounded collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

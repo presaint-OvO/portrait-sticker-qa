@@ -1,0 +1,6 @@
+{
+  "source_sha256": "47ecb82a077293669a0ea5f8871d9c6592c940b5babe88686965f2042c3a5017",
+  "description": "The baby has short, light brown hair with a slightly tousled texture, falling just above the ears. The child's face features bright, wide eyes and a joyful expression with a large, open mouth. The baby wears a red long-sleeved shirt with a round neckline and a small white button at the chest. A small, dark blue bow is visible on the left side of the head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "f49d5e507ab441a01358c737b4a93c36661c0328014106ece50d88eb6a3d7aac",
+  "description": "The woman has short, dark brown hair pulled back from her face. Her facial features include a bright smile, defined eyebrows, and a small nose. She wears a dark brown jacket with a shearling collar, a gray t-shirt underneath, and a black button on the front.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

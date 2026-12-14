@@ -1,0 +1,6 @@
+{
+  "source_sha256": "9756a4137476ee102954cefdf8832be2aa13ea82adce73dc4caed4f80043da35",
+  "description": "The woman has short, wavy brown hair with a slight wave, falling to her shoulders. She wears a black blazer with a V-neckline, a dark purple top underneath, and a silver necklace with a small pendant. Her hands are raised to her head, and she has a subtle smile.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

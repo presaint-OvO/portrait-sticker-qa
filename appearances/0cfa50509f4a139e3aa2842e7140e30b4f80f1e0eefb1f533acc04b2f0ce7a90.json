@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0cfa50509f4a139e3aa2842e7140e30b4f80f1e0eefb1f533acc04b2f0ce7a90",
+  "description": "The baby has short, dark hair with a slight curl at the top, a round face with a bright smile, and a small, dark nose. The baby wears a white quilted jacket with a red necktie and a green knitted hat.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

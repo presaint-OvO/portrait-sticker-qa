@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d393d1f6d96548a97a0a22296673e453c4a0313b34f08b580a6ca9ef05cbe8f6",
+  "description": "The character has two long, braided pigtails with a light brown color and a slight sheen. Her face features bright blue eyes, a small nose, and a slightly open mouth. She wears a light blue blouse with a decorative pattern and a dark brown vest with floral embroidery. The neckline is high and features a detailed, embroidered design.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "3b9d618fe2c5e3a02ea6fe24e47bdbd2d6bd2eb486e152cd402f6776626301ff",
+  "description": "The woman has shoulder-length, straight, light brown hair with a soft wave. Her face features a warm smile, defined eyes, and a visible nose. She wears a black jacket with a round collar, a white shirt, and a small black button at the neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ad3ac3684c449a9c9d660096572acb9ba3b0231a1f01e0c1e06413c202d118d9",
+  "description": "The child has curly, light-brown hair that is short and voluminous, framing their face. Their eyes are wide and expressive, with a soft, neutral expression. They wear a green and yellow striped shirt with a round neckline. A small, dark accessory is visible at the back of their neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

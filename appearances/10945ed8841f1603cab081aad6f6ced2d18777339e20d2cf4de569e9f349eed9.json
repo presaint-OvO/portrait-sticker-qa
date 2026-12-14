@@ -1,0 +1,6 @@
+{
+  "source_sha256": "10945ed8841f1603cab081aad6f6ced2d18777339e20d2cf4de569e9f349eed9",
+  "description": "The woman has short, wavy hair with a light brown tone, styled in a bob cut. Her face features a prominent nose, a defined jawline, and a slightly open mouth. She wears a dark floral dress with a lace-trimmed neckline, a pearl necklace, and a large black hat with a decorative feather.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

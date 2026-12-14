@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7a0f19bc6968f4f9131419c8965a46fc1f618278840a32b6c1a7660fb70621ba",
+  "description": "The man has short, light-colored hair with a slightly wavy texture, appearing to be a mix of gray and white. He wears glasses with dark frames, a striped button-up shirt in shades of gray and white, and a small red pocket square. A black headset microphone is visible on his left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "06ae91163f55c467c15e468372a796db3aee32bc021d0bb7cd754d8b7d13e8f6",
+  "description": "The child has short, tightly coiled hair with a dark brown color. His face features a bright smile with white teeth, dark eyes, and a small nose. He wears a light blue t-shirt with a colorful patterned scarf tied around his neck.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

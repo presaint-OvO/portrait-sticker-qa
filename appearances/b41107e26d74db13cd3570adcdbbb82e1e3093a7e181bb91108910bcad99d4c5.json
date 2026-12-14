@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b41107e26d74db13cd3570adcdbbb82e1e3093a7e181bb91108910bcad99d4c5",
+  "description": "The boy has short, wavy brown hair with a slight side part. His face features a prominent nose and a slightly puckered mouth. He wears a dark blue tank top with red and white lettering, and the neckline is round.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

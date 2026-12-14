@@ -1,0 +1,6 @@
+{
+  "source_sha256": "d7e6ca60baaaf9f46138a26c0c534a6b14a6020c791424292296147a35a41a4c",
+  "description": "The man has short, dark brown hair with a receding hairline. He wears glasses with dark frames and a light-colored shirt with a floral pattern. The shirt has a button-down collar and a yellow base with white and green flowers. His neck is visible with a simple, unadorned collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

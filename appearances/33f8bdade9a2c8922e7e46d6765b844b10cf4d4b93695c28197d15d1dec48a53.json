@@ -1,0 +1,6 @@
+{
+  "source_sha256": "33f8bdade9a2c8922e7e46d6765b844b10cf4d4b93695c28197d15d1dec48a53",
+  "description": "The man has short, dark hair with a slight receding hairline, wearing a dark suit jacket over a light-colored, checkered shirt with a purple tie. He wears glasses with a simple frame, and the neck is visible with a light-colored, patterned shirt collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

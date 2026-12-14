@@ -1,0 +1,6 @@
+{
+  "source_sha256": "36f58cef6e8f299e6ad6d7f4c8431ff269f2346abc3edd9a48e814b90f248be9",
+  "description": "The woman has a braid of light brown hair tied back with a red ribbon, with a side-swept fringe. Her face features a defined nose, red lips, and a small pearl earring. She wears a white blouse with a red and blue floral collar, a black vest with yellow trim, and a red beaded necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

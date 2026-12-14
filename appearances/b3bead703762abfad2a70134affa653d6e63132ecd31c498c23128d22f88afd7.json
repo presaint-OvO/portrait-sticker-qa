@@ -1,0 +1,6 @@
+{
+  "source_sha256": "b3bead703762abfad2a70134affa653d6e63132ecd31c498c23128d22f88afd7",
+  "description": "The child has short, dark brown hair with a slight wave, cut at the chin. Their face features large, dark eyes, a small nose, and a slightly open mouth. They wear an orange t-shirt with black trim, a small Dutch flag patch on the left sleeve, and a white crest on the right chest. The neckline is a simple round collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

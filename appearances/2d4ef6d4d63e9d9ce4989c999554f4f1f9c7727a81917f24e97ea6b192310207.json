@@ -1,0 +1,6 @@
+{
+  "source_sha256": "2d4ef6d4d63e9d9ce4989c999554f4f1f9c7727a81917f24e97ea6b192310207",
+  "description": "The woman has long, wavy brown hair that falls over her shoulders. Her face features defined eyebrows, dark eyeliner, and a bright smile. She wears a white sleeveless top with a V-neckline. A silver hoop earring is visible on her left ear.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

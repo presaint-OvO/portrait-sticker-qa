@@ -1,0 +1,6 @@
+{
+  "source_sha256": "bb1623f031b4a1e971807fee08df89f7fcb11f734afc495fcb136d98e2496ea8",
+  "description": "The baby has curly, medium-length brown hair with a soft, wavy texture. The face features a round, chubby appearance with a small nose and a slightly open mouth. The baby wears a red and white striped sleeveless top with a high, rounded neckline. A beige bucket hat with a small tag is worn on the head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

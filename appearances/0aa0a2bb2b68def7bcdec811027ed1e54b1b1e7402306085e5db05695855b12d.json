@@ -1,0 +1,6 @@
+{
+  "source_sha256": "0aa0a2bb2b68def7bcdec811027ed1e54b1b1e7402306085e5db05695855b12d",
+  "description": "The child has short, light brown hair with a slightly wavy texture. She wears round glasses with a light brown frame, a pink and white patterned hat, and a floral dress with a blue background and red flowers. The neckline is a simple round neck with a white apron strap visible.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

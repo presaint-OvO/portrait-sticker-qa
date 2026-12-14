@@ -1,0 +1,6 @@
+{
+  "source_sha256": "95b7b2ff318914c23751ce03e4c831da9afc5db2c8688c759cf4ddfbe87471a1",
+  "description": "The man has short, dark hair with a smooth, rounded shape and a slight fade at the sides. His face features a broad smile with visible braces, dark eyes, and a defined jawline. He wears a red t-shirt with a blue and white \"USA\" patch on the chest, a crew neck, and a small, dark necklace.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

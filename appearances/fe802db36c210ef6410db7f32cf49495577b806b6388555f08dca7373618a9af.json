@@ -1,0 +1,6 @@
+{
+  "source_sha256": "fe802db36c210ef6410db7f32cf49495577b806b6388555f08dca7373618a9af",
+  "description": "The girl has dark, wavy hair tied in two pigtails with light green clips. Her face features large, dark eyes and a neutral expression. She wears a green and blue jacket with a high collar and white trim. The neck shows a simple, round neckline.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

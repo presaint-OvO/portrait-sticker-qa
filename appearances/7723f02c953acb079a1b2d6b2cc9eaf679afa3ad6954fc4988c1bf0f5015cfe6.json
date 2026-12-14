@@ -1,0 +1,6 @@
+{
+  "source_sha256": "7723f02c953acb079a1b2d6b2cc9eaf679afa3ad6954fc4988c1bf0f5015cfe6",
+  "description": "The child has short, dark, curly hair with a natural texture. Their face features large, dark eyes and a small, slightly chubby nose. They wear a purple sweater with a colorful, patterned design and a round neckline. The neck is visible, showing a simple, round collar.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

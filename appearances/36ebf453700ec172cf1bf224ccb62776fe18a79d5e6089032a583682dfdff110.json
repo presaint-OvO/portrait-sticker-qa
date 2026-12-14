@@ -1,0 +1,6 @@
+{
+  "source_sha256": "36ebf453700ec172cf1bf224ccb62776fe18a79d5e6089032a583682dfdff110",
+  "description": "The woman has wavy, shoulder-length brown hair with a natural, sun-kissed tone. Her face features bright green eyes, a wide smile, and a prominent nose. She wears a black off-shoulder top with a textured, light-colored graphic and a heart design. A pair of sunglasses rests on her head.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}

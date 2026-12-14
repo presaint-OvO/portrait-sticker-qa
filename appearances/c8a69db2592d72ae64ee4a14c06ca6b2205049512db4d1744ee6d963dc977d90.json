@@ -1,0 +1,6 @@
+{
+  "source_sha256": "c8a69db2592d72ae64ee4a14c06ca6b2205049512db4d1744ee6d963dc977d90",
+  "description": "The subject has shoulder-length, dark brown hair with a slight wave, falling over the right side of the face. The facial features include a soft, neutral complexion, a straight nose, and a calm expression. The person wears a light gray, textured jacket with a high collar and a small, embroidered emblem on the left chest. The neck has a visible black zipper pull.",
+  "possessive": "their",
+  "method": "Qwen/Qwen3-VL-2B-Instruct@89644892e4d85e24eaac8bacfd4f463576704203/anchor-crop"
+}
