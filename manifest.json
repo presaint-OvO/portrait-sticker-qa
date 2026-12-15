@@ -752,6 +752,22 @@
     "source_sha256": "e385cdc81601f766901f63e6150dae1780aa0864903a1c0ef8a0fc7884901fab"
   },
   {
+    "id": "p0048",
+    "category": "Woman",
+    "source_id": "v13_047929",
+    "author": "Shimabara.Tayuu",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c1.staticflickr.com/3/2423/3636334696_dde1c069d7_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/2d4e6812690ec768_9de395c4.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task01",
+    "sheet": "task01/sheets/p0048.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0048_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-01/p0048_source.png",
+    "sheet_sha256": "006b2517760e5e79860f7c594f3c2c10e8c2e4160b6b4a501b57bab1470dbcc9",
+    "source_sha256": "389f7288b5bad93efd75272eb8937731af413f1746e3d285ff03d1abe118d950"
+  },
+  {
     "id": "p0101",
     "category": "Woman",
     "source_id": "v13_049441",
@@ -2992,6 +3008,22 @@
     "source_sha256": "1c8361e31263c2c57ce958be07f39ec5bade339455517ae2ddaf012095bdef60"
   },
   {
+    "id": "p0347",
+    "category": "Boy",
+    "source_id": "v13_041898",
+    "author": "clint gordon-carroll",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c6.staticflickr.com/1/186/371458707_42daea0563_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/bb92d69e3cb272fd_c0cd65d8.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task04",
+    "sheet": "task04/sheets/p0347.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-04/p0347_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-04/p0347_source.png",
+    "sheet_sha256": "c66b8fd5a2469c75981997a2ccec0537aa0ac4aec819151f71ea76137ac11e23",
+    "source_sha256": "1e5a7b99038b0d97ce3d1ff079da841173f8ccb3825e72e5aa0834eb941ce8f7"
+  },
+  {
     "id": "p0401",
     "category": "Girl",
     "source_id": "v13_042898",
@@ -3726,6 +3758,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-05/p0446_source.png",
     "sheet_sha256": "c7cdc8ea4d21a16b9b3a163555e62f30dd59ded57af11865a34308dd4035a90f",
     "source_sha256": "2fe0aa4e8a6297d34b86d5b36f86cbd32f4bcf8f7dae6116619ede6042e451e3"
+  },
+  {
+    "id": "p0447",
+    "category": "Girl",
+    "source_id": "v13_042648",
+    "author": "Glen Edelson",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm3.staticflickr.com/4073/4745711174_5814cec835_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/0cbdab54ef3214a2_f78da5fb.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task05",
+    "sheet": "task05/sheets/p0447.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-05/p0447_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-05/p0447_source.png",
+    "sheet_sha256": "0fe0f8a80d729978e6bb915e1aa6cec910d49a2a12bdb1436e6ad82fa782c37e",
+    "source_sha256": "17194aeb3325d0c0c0eea31e7e69a58ff501f965ecfd5f67312b5b4201a3ce0d"
   },
   {
     "id": "p0501",
@@ -4464,6 +4512,22 @@
     "source_sha256": "f82b5ac005eda40b37c0e9ce1f690ff5cfc4021ea1986d80c4b9d46fd22eb875"
   },
   {
+    "id": "p0547",
+    "category": "Woman",
+    "source_id": "v13_048856",
+    "author": "Brian Solis",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c6.staticflickr.com/1/196/493635952_ad94d5229c_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/89702a19344916bd_b710e35a.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task06",
+    "sheet": "task06/sheets/p0547.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-06/p0547_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-06/p0547_source.png",
+    "sheet_sha256": "9be1a1ff5a68b2e9f0778a3992317949dfe3d43d2acd6ceb63276b54e66379a0",
+    "source_sha256": "ed053656e867acf5140fc35979e930c701b8f130db4c84fa09576be0a5827e45"
+  },
+  {
     "id": "p0601",
     "category": "Woman",
     "source_id": "v13_048681",
@@ -5198,6 +5262,22 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0646_source.png",
     "sheet_sha256": "24b6908e835264fb76336b127137dc39424a8ac08a6a7088805b08cb9900a540",
     "source_sha256": "f03cf8ef7693e3a804513790eb29f5b1529d5654e20ebad39cc035a52f970922"
+  },
+  {
+    "id": "p0647",
+    "category": "Girl",
+    "source_id": "v13_043919",
+    "author": "Brenda Annerl",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm2.staticflickr.com/3147/2351369395_7d5e4d12fa_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/89e35566e2a3b531_342c2e6a.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task07",
+    "sheet": "task07/sheets/p0647.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0647_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-07/p0647_source.png",
+    "sheet_sha256": "50089eeb9fa98866027f7ee6fe7a9295b74c2e75d766a63d9661200532713130",
+    "source_sha256": "920a29a690b2d5ada4aea4a3593466e93e9d6401bc9c08c26655e37cf7af74cc"
   },
   {
     "id": "p0701",
@@ -5936,6 +6016,22 @@
     "source_sha256": "7a618c4dc3b1cf36812be3ec1f9004964b62eca04f905284b773ddc2c4dc2810"
   },
   {
+    "id": "p0747",
+    "category": "Girl",
+    "source_id": "v13_042820",
+    "author": "Dottie Day",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm2.staticflickr.com/7327/16484953015_40baae05dd_o.jpg",
+    "source_path": "final_images/people/Girl/segmented_image_1024px/1adc3150a95eb6b1_15f8762d.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task08",
+    "sheet": "task08/sheets/p0747.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-08/p0747_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-08/p0747_source.png",
+    "sheet_sha256": "c9c627ca2d8b996997dbd873a752ccecf6d3c4307cf35268f41043c318d5d900",
+    "source_sha256": "33a39be947c8c93296d9e670fabd05cc9ca5be0bf756ffff8a48763552fc2d2e"
+  },
+  {
     "id": "p0801",
     "category": "Man",
     "source_id": "v13_047270",
@@ -6672,6 +6768,22 @@
     "source_sha256": "b2472861fb8a10ee9bf0eb96f4f122a3a5527a2404445e17cf027e1277a99258"
   },
   {
+    "id": "p0847",
+    "category": "Woman",
+    "source_id": "v13_047827",
+    "author": "FaceMePLS",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://c3.staticflickr.com/3/2148/2335075375_ca3165612e_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/24707a9dc0dd24ba_590b4948.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task09",
+    "sheet": "task09/sheets/p0847.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-09/p0847_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-09/p0847_source.png",
+    "sheet_sha256": "1b4953316074e55dfe04896dd8d43e605e23fb14ed2a29493bbc7bae695baa17",
+    "source_sha256": "7facdec2702b963888944ff6bb6c7c1614aa0e4f364fd2aea3a945c6ffa71df9"
+  },
+  {
     "id": "p0901",
     "category": "Woman",
     "source_id": "v13_047591",
@@ -7406,5 +7518,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0946_source.png",
     "sheet_sha256": "161d147cdfd2c3a72fce6c4fcd661bca3cbfe40aeb59307aa7bfe35fcd95e80f",
     "source_sha256": "83e0272190f00e6c2d5f8bcd25b5f4294d5d5776b2cf7c1763c03875431dd498"
+  },
+  {
+    "id": "p0947",
+    "category": "Woman",
+    "source_id": "v13_049543",
+    "author": "Eva Blue",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm2.staticflickr.com/8200/8181183550_1ab87e7ccd_o.jpg",
+    "source_path": "final_images/people/Woman/segmented_image_1024px/cde17b788aad5611_ff37c345.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task10",
+    "sheet": "task10/sheets/p0947.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0947_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0947_source.png",
+    "sheet_sha256": "972ed30d273813e00b318ac1aed6785a3659055c07f7e5c790f6804ce86cfb3f",
+    "source_sha256": "f41e774a5d6de7e89f8331f3186d74b54b7a85dc77bb636ba4972d7802c3db94"
   }
 ]
