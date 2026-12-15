@@ -7662,5 +7662,21 @@
     "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0947_source.png",
     "sheet_sha256": "972ed30d273813e00b318ac1aed6785a3659055c07f7e5c790f6804ce86cfb3f",
     "source_sha256": "f41e774a5d6de7e89f8331f3186d74b54b7a85dc77bb636ba4972d7802c3db94"
+  },
+  {
+    "id": "p0948",
+    "category": "Boy",
+    "source_id": "v13_042254",
+    "author": "aeneastudio",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm8.staticflickr.com/3331/3563771325_c3bae0b250_o.jpg",
+    "source_path": "final_images/people/Boy/segmented_image_1024px/e161b0ea1b9e1537_724dbcd2.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task10",
+    "sheet": "task10/sheets/p0948.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0948_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-10/p0948_source.png",
+    "sheet_sha256": "fc32765d23f04f494f93c8ec66e7c722bbc26e11e86e3c4eb00535bb30edb231",
+    "source_sha256": "fcabcdb1e334ef6e7878c341e950db31543261948d66e6c7e9c65f793fbd9f66"
   }
 ]
