@@ -10,6 +10,7 @@ from pathlib import Path
 
 import requests
 from filelock import FileLock, Timeout
+from batch_control import pause_at
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".work"
@@ -77,18 +78,22 @@ def supervise():
     last_publish_error = 0
     while not (WORK / "finished.json").exists():
         try:
+            ready = sum(1 for _ in (WORK / "completed").glob("*/complete.json"))
+            limit = pause_at(WORK)
+            paused = limit is not None and ready >= limit
             for name, (finish, lock, cmd) in workers.items():
+                if paused and name == "generation":
+                    continue
                 if not finish.exists() and not busy(lock) and time.monotonic() - last_launch.get(name, -999) > 90:
                     logging.info("Launching %s", name)
                     start(cmd, LOGS / (name + "-process.log"))
                     last_launch[name] = time.monotonic()
             selected = sum(1 for _ in (WORK / "selected").glob("p*.json"))
-            ready = sum(1 for _ in (WORK / "completed").glob("*/complete.json"))
             state = read(WORK / "publication.json") if (WORK / "publication.json").exists() else {}
             published = state.get("published", 0)
             finished = all(marker.exists() for marker, _, _ in workers.values())
             batch_size = 3 if published < 10 else 8
-            if ready > published and (published == 0 or finished or ready-published >= batch_size or time.time()-state.get("updated_epoch",0) >= 1200):
+            if ready > published and (published == 0 or finished or paused or ready-published >= batch_size or time.time()-state.get("updated_epoch",0) >= 1200):
                 if time.monotonic() - last_publish_error > 60:
                     with (LOGS / "publication.log").open("ab") as log:
                         result = subprocess.run([sys.executable, "-u", "pipeline/publish.py", "--repo", cfg["repo"]],
@@ -100,7 +105,19 @@ def supervise():
                     published = state["published"]
             progress = {"selected": selected, "completed": ready, "published": published,
                         "updated_epoch": int(time.time()), "pid": os.getpid()}
+            if limit is not None:
+                progress.update(pause_at=limit, status="syncing" if paused else "running")
             save(WORK / "progress.json", progress)
+            if paused and ready == published and not busy(workers["generation"][1]):
+                rows = read(ROOT / "manifest.json")
+                if len(rows) != ready:
+                    raise RuntimeError("Incomplete local manifest at pause point")
+                remote_ready(cfg, rows)
+                if pause_at(WORK) == limit:
+                    progress.update(status="paused", commit=state["commit"], pages=cfg["pages"])
+                    save(WORK / "progress.json", progress)
+                    logging.info("Paused with all completed sheets online: %s", progress)
+                    return
             if finished and published == ready == selected == read(workers["selection"][0])["accepted"] == read(workers["generation"][0])["completed"]:
                 rows = read(ROOT / "manifest.json")
                 if len(rows) != selected:

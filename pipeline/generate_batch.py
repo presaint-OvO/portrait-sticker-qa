@@ -12,6 +12,7 @@ from pathlib import Path
 
 from PIL import Image, ImageFont, ImageOps
 
+from batch_control import pause_at
 from renderer import comfy, imaging
 from renderer.storage import WorkerBusy, checkpoint, fingerprint, group_order, lock, now, png, read, sha, valid, write
 
@@ -215,6 +216,17 @@ def generate(work, comfy_path, namespace, ident, config, font, appearance):
     logging.info("%s sheet ready %s", ident, digest)
 
 
+def pause_if_ready(work, completed):
+    limit = pause_at(work)
+    if limit is None or len(completed) < limit:
+        return False
+    status = {"worker_pid": os.getpid(), "status": "paused", "pause_at": limit,
+              "completed": len(completed), "updated_at": now()}
+    write(work / "generation" / "status.json", status)
+    logging.info("Paused after %s complete sheets", len(completed))
+    return True
+
+
 def run(work, runtime, font_path):
     comfy_path = runtime / ".runtime/ComfyUI"
     if not (comfy_path / "main.py").is_file():
@@ -222,6 +234,11 @@ def run(work, runtime, font_path):
     state = work / "generation"
     state.mkdir(exist_ok=True, parents=True)
     with lock(comfy_path / "psqa-gpu.lock"):
+        # This worker is the sole writer of complete.json while holding the GPU lock.
+        # Count existing sheets even when checkpoint verification is still in progress.
+        completed = {p.parent.name for p in (work / "completed").glob("*/complete.json")}
+        if pause_if_ready(work, completed):
+            return
         instance = state / "instance.json"
         if not instance.exists():
             write(instance, {"namespace": uuid.uuid4().hex[:12]})
@@ -236,6 +253,8 @@ def run(work, runtime, font_path):
         done, retry = {}, {}
         last_wait_status = 0
         while True:
+            if pause_if_ready(work, completed):
+                return
             selected = sorted((p for p in (work / "selected").glob("*.json") if ID.fullmatch(p.stem)),
                               key=group_order)
             for info in selected:
@@ -256,9 +275,12 @@ def run(work, runtime, font_path):
                     write(state / "status.json", {"worker_pid": os.getpid(), "status": "processing",
                                                   "id": ident, "completed": len(done), "updated_at": now()})
                     generate(work, comfy_path, namespace, ident, config, font, read(appearance_path))
+                    completed.add(ident)
                     done[ident] = signature
                     retry.pop(ident, None)
                 except Exception:
+                    if not (work / "completed" / ident / "complete.json").is_file():
+                        completed.discard(ident)
                     logging.exception("%s failed; checkpoint retry in 45 seconds", ident)
                     retry[ident] = time.monotonic() + 45
                 break

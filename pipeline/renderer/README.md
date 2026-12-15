@@ -34,3 +34,9 @@ $sheets | Sort-Object LastWriteTime -Descending | Select-Object -First 1 FullNam
 每人的 .work/completed/pNNNN 目录中保留输入照片的白底版本、锚点输入、中性锚点、十五张单表情 PNG、每阶段 JSON 证据，以及完整联系表 pNNNN_4x4.png。全部阶段和整图通过校验后，生成端清理当前样本在 ComfyUI 中的已核验临时副本，最后原子写入 complete.json。整图尺寸为 2082×2282。
 
 瞬时故障会写入日志。生成端会继续处理可用样本，约 45 秒后可重试故障项。机器或客户端重启后可依据作业 ID 接续已提交任务，依据上游指纹、文件及证据哈希复用已完成阶段。所有入选样本均具备可校验成品时才写 .work/generation/finished.json，其中 completed 为全批完成数。
+
+## 按成品总数暂停
+
+例如，要在第 500 张成品通过校验后暂停，在本机 `.work/generation/pause_at.json` 中保存 `{"sheets": 500}`。数量包含此前已完成的整图。生成端在每个人物完成后检查上限，监督程序会上传余下的成品，核对在线标注页，然后将 `.work/progress.json` 的 `status` 设为 `paused` 并退出。仅运行生成器时可查看 `.work/generation/status.json`，发布仍需单独执行。
+
+上限只对本机有效。保留该文件时，重新启动也会遵守同一上限。需要续跑时，调高上限或移除该文件，再启动原来的流程。已筛选的原图、生成记录和标注分组保持不变。
