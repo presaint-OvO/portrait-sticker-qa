@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import time
+from datetime import datetime, timezone
 from pathlib import Path
 
 import requests
@@ -17,6 +18,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".work"
 DEFAULT_REPO = "presaint-OvO/portrait-sticker-qa"
+PUBLISH_BATCH_SIZE = 25
 FIELDS = ["id", "task", "category", "source_id", "author", "license", "original_url",
           "source_path", "revision", "source_sha256", "sheet", "sheet_png", "input_png", "sheet_sha256"]
 
@@ -79,10 +81,26 @@ class Releases:
 
     def upload(self, tag, name, path, sha):
         upload_url, assets = self.release(tag)
-        if name in assets and assets[name]["state"] == "starter" and assets[name]["size"] == 0:
-            # GitHub can leave an empty placeholder after an interrupted binary upload.
-            self.session.delete(assets[name]["url"], timeout=40).raise_for_status()
-            del assets[name]
+        if name in assets and assets[name]["state"] == "starter":
+            # A failed upload can retain the entire advertised Content-Length.
+            # Recheck the exact asset before clearing a stale, uncommitted upload.
+            asset_url = f"{self.url}/releases/assets/{assets[name]['id']}"
+            latest = self.session.get(asset_url, timeout=40)
+            if latest.status_code == 404:
+                del assets[name]
+            else:
+                latest.raise_for_status()
+                asset = latest.json()
+                if asset["name"] != name or asset["id"] != assets[name]["id"]:
+                    raise ValueError("Release asset changed during recovery: " + name)
+                assets[name] = asset
+                if asset["state"] == "starter" and not asset.get("digest"):
+                    updated = datetime.fromisoformat(asset["updated_at"])
+                    if (datetime.now(timezone.utc) - updated).total_seconds() < 180:
+                        raise RuntimeError("Upload still pending: " + name)
+                    self.session.delete(asset_url, timeout=40).raise_for_status()
+                    del assets[name]
+                    print("Recovered interrupted upload:", name, flush=True)
         if name not in assets:
             with path.open("rb") as f:
                 r = self.session.post(upload_url, params={"name": name}, data=f,
@@ -122,6 +140,9 @@ def prepare_row(info, releases):
         except OSError:
             shutil.copyfile(sheet, temp_link)
         temp_link.replace(local_png)
+    tag = f"sheets-v2-{task:02d}"
+    sheet_url = releases.upload(tag, sheet.name, sheet, info["sheet_sha256"])
+    source_url = releases.upload(tag, sample + "_source.png", original, info["source_sha256"])
     preview = group / "sheets" / (sample + ".webp")
     preview.parent.mkdir(exist_ok=True, parents=True)
     with Image.open(sheet) as im:
@@ -133,9 +154,6 @@ def prepare_row(info, releases):
             # Keep the static site within the Pages size budget. The release keeps the full PNG.
             im.resize((1041, 1141), Image.Resampling.LANCZOS).save(temp, format="WEBP", quality=84, method=5)
     preview.with_suffix(".tmp").replace(preview)
-    tag = f"sheets-v2-{task:02d}"
-    sheet_url = releases.upload(tag, sheet.name, sheet, info["sheet_sha256"])
-    source_url = releases.upload(tag, sample + "_source.png", original, info["source_sha256"])
     return {**{k: src[k] for k in ["id", "category", "source_id", "author", "license", "original_url", "source_path", "revision"]},
             "task": f"task{task:02d}", "sheet": preview.relative_to(ROOT).as_posix(),
             "sheet_png": sheet_url, "input_png": source_url, "sheet_sha256": info["sheet_sha256"],
@@ -143,16 +161,47 @@ def prepare_row(info, releases):
 
 
 def publish(repo):
-    from build_pages import build_pages
     manifest = ROOT / "manifest.json"
     rows = read(manifest) if manifest.exists() else []
     by_id = {r["id"]: r for r in rows}
     releases = Releases(repo)
+    receipt = WORK / "publication.json"
+    published = read(receipt)["published"] if receipt.exists() else 0
+    if len(rows) > published:
+        # Finish a previous interrupted push before attempting any more uploads.
+        publish_snapshot(by_id, releases)
     ready = sorted((WORK / "completed").glob("*/complete.json"))
+    pending = 0
+    errors = []
+    network_failures = 0
     for marker in ready:
-        info = read(marker)
-        if by_id.get(info["id"], {}).get("sheet_sha256") != info["sheet_sha256"]:
+        try:
+            info = read(marker)
+            if by_id.get(info["id"], {}).get("sheet_sha256") == info["sheet_sha256"]:
+                continue
             by_id[info["id"]] = prepare_row(info, releases)
+        except (ValueError, RuntimeError, OSError) as exc:
+            print(f"Deferred {marker.parent.name}: {exc}", flush=True)
+            errors.append(marker.parent.name)
+            if isinstance(exc, requests.RequestException):
+                network_failures += 1
+                if network_failures >= 3:
+                    break
+            continue
+        network_failures = 0
+        pending += 1
+        if pending >= PUBLISH_BATCH_SIZE:
+            publish_snapshot(by_id, releases)
+            pending = 0
+    if pending or not receipt.exists():
+        publish_snapshot(by_id, releases)
+    if errors:
+        raise RuntimeError("Retry required for " + ", ".join(errors))
+
+
+def publish_snapshot(by_id, releases):
+    from build_pages import build_pages
+    manifest = ROOT / "manifest.json"
     rows = sorted(by_id.values(), key=lambda r: r["id"])
     build_pages(ROOT, rows)
     write_json(manifest, rows)
