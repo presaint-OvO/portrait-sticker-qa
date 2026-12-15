@@ -2240,6 +2240,22 @@
     "source_sha256": "56fb7c9945594449f6c1c16cace4dde5e192ccfe86d4e3a226111403675e5f8c"
   },
   {
+    "id": "p0247",
+    "category": "Man",
+    "source_id": "v13_047360",
+    "author": "Secretaría de Movilidad de Medellín",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "original_url": "https://farm1.staticflickr.com/7496/15746878007_f4303fcb0a_o.jpg",
+    "source_path": "final_images/people/Man/segmented_image_1024px/f03b88f92e10bfe0_24db1245.png",
+    "revision": "b3c8039f7cf4ece67217d288a0263d534c360650",
+    "task": "task03",
+    "sheet": "task03/sheets/p0247.webp",
+    "sheet_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0247_4x4.png",
+    "input_png": "https://github.com/presaint-OvO/portrait-sticker-qa/releases/download/sheets-v2-03/p0247_source.png",
+    "sheet_sha256": "01ae232bb96cb1f0ce32361726a66eabb5a5c57e6491aa55d985d9bf57bfa428",
+    "source_sha256": "9c24f1a0b81ef9ad67f22f743d424c440c6e4dbef76ac8f2c5239f1cb5548edf"
+  },
+  {
     "id": "p0301",
     "category": "Man",
     "source_id": "v13_045878",
